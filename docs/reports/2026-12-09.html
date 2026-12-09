@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天文论文日报 2026-12-09</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #eef3fb;
+      --panel: #ffffff;
+      --panel-soft: #f8fbff;
+      --text: #172033;
+      --muted: #65758b;
+      --line: #dce6f2;
+      --blue: #2563eb;
+      --blue-dark: #1e40af;
+      --cyan: #0891b2;
+      --amber: #d97706;
+      --shadow: 0 18px 50px rgba(30, 64, 175, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.16), transparent 32rem),
+        radial-gradient(circle at top right, rgba(8, 145, 178, 0.12), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    a { color: var(--blue); text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; word-break: break-word; }
+    a:hover { color: var(--blue-dark); }
+    .page { max-width: 1080px; margin: 0 auto; padding: 32px 18px 56px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, #12213f 0%, #1d4ed8 52%, #0891b2 100%);
+      color: #fff;
+      box-shadow: var(--shadow);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -150px auto;
+      width: 320px;
+      height: 320px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .report-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 18px 0 0; }
+    .report-nav a,
+    .report-nav span { flex: 1; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, 0.86); box-shadow: 0 10px 24px rgba(30, 64, 175, 0.08); text-decoration: none; font-weight: 700; }
+    .report-nav .home { text-align: center; }
+    .report-nav .next { text-align: right; }
+    .report-nav span { color: var(--muted); background: rgba(248, 251, 255, 0.78); }
+    .eyebrow { margin: 0 0 10px; color: rgba(255, 255, 255, 0.78); font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 { position: relative; margin: 0; max-width: 760px; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
+    .subtitle { position: relative; max-width: 760px; margin: 16px 0 0; color: rgba(255, 255, 255, 0.86); font-size: 1.05rem; }
+    main {
+      margin-top: 22px;
+      padding: 28px;
+      border: 1px solid rgba(220, 230, 242, 0.9);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+    main > p:first-child,
+    main > p:nth-child(2) { color: var(--muted); }
+    h2 {
+      margin: 2.4rem 0 1rem;
+      padding: 0.8rem 1rem;
+      border: 1px solid var(--line);
+      border-left: 6px solid var(--blue);
+      border-radius: 16px;
+      background: linear-gradient(90deg, #eff6ff, #ffffff);
+      font-size: 1.45rem;
+      line-height: 1.35;
+    }
+    h2:first-child { margin-top: 0; }
+    h3 {
+      margin: 2rem 0 1rem;
+      padding: 1.15rem 1.25rem;
+      border: 1px solid #bfdbfe;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #f8fbff, #eef6ff);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.08);
+      font-size: 1.18rem;
+      line-height: 1.45;
+    }
+    h4 { margin: 1.25rem 0 0.5rem; color: #0f3b7a; font-size: 1.02rem; }
+    ul, ol { padding-left: 1.35rem; }
+    li { margin: 0.3rem 0; }
+    main > ul {
+      padding: 1rem 1.2rem 1rem 2.2rem;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel-soft);
+    }
+    strong { color: #0f2f5f; }
+    blockquote {
+      margin: 1rem 0;
+      padding: 0.9rem 1rem;
+      border: 1px solid #fed7aa;
+      border-left: 5px solid #f97316;
+      border-radius: 12px;
+      background: #fff7ed;
+      color: #7c2d12;
+    }
+    code { background: #eaf1fb; padding: 0.12rem 0.3rem; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; overflow: hidden; border-radius: 12px; }
+    th, td { padding: 0.75rem; border: 1px solid var(--line); vertical-align: top; }
+    th { background: #eff6ff; }
+    mjx-container { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: 0.25rem 0; }
+    .math-display { margin: 1rem 0; overflow-x: auto; padding: 0.75rem 1rem; border: 1px solid #dbeafe; border-radius: 14px; background: #f8fbff; }
+    main p { overflow-wrap: anywhere; }
+    main img { max-width: 100%; height: auto; display: block; margin: 1rem auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 24px rgba(15, 47, 95, 0.12); }
+    main img[src$=".svg"] { width: min(100%, 650px); }
+    details.paper-detail {
+      margin: 1.25rem 0 1.9rem;
+      border: 1px solid #b9d7ff;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #fbfdff, #f3f8ff);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.08);
+      overflow: hidden;
+    }
+    details.paper-detail[open] { border-color: #60a5fa; }
+    details.paper-detail > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 1rem 1.15rem;
+      background: linear-gradient(90deg, #dbeafe, #ecfeff);
+      color: #173b73;
+      font-weight: 800;
+    }
+    details.paper-detail > summary::-webkit-details-marker { display: none; }
+    details.paper-detail summary::before { content: "展开"; display: inline-block; margin-right: 0.65rem; padding: 0.12rem 0.5rem; border-radius: 999px; background: #2563eb; color: #fff; font-size: 0.78rem; }
+    details.paper-detail[open] summary::before { content: "收起"; background: #0891b2; }
+    details.paper-detail > *:not(summary) { margin-left: 1.15rem; margin-right: 1.15rem; }
+    details.paper-detail > :last-child { margin-bottom: 1.2rem; }
+    details.paper-detail h4 {
+      margin-top: 1.15rem;
+      padding-top: 1rem;
+      border-top: 1px dashed #bfdbfe;
+    }
+    details.paper-subdetail {
+      margin: 1rem 1.15rem 1.35rem;
+      border: 1px solid #d8e8ff;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.72);
+      overflow: hidden;
+    }
+    details.paper-subdetail[open] { border-color: #93c5fd; }
+    details.paper-subdetail > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 0.75rem 0.9rem;
+      background: #f1f7ff;
+      color: #234d83;
+      font-weight: 750;
+    }
+    details.paper-subdetail > summary::-webkit-details-marker { display: none; }
+    details.paper-detail details.paper-subdetail > summary::before { content: "展开"; display: inline-block; margin-right: 0.55rem; padding: 0.08rem 0.42rem; border-radius: 999px; background: #64748b; color: #fff; font-size: 0.74rem; }
+    details.paper-detail details.paper-subdetail[open] > summary::before { content: "收起"; background: #2563eb; }
+    details.paper-subdetail > *:not(summary) { margin-left: 0.95rem; margin-right: 0.95rem; }
+    details.paper-subdetail > :last-child { margin-bottom: 1rem; }
+    @media (max-width: 720px) {
+      .page { padding: 18px 10px 36px; }
+      .hero { padding: 24px 20px; border-radius: 22px; }
+      .report-nav { flex-direction: column; }
+      .report-nav .home { text-align: left; }
+      .report-nav .next { text-align: left; }
+      main { padding: 18px 14px; border-radius: 20px; }
+      h2 { font-size: 1.25rem; }
+      h3 { font-size: 1.05rem; }
+    }
+  </style>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="eyebrow">Astro Daily</p>
+      <h1>天文论文日报 2026-12-09</h1>
+      <p class="subtitle">面向天文与物理专业读者的每日论文筛选、中文解读与延伸阅读。</p>
+    </header>
+    <!-- REPORT_NAV_START -->
+    <nav class="report-nav" aria-label="日报前后导航" data-report-date="2026-12-09">
+      <a class="previous" href="2026-12-08.html">← 上一期：2026-12-08</a>
+      <a class="home" href="../index.html">⌂ 返回主页</a>
+      <span class="next">没有更新的报告 →</span>
+    </nav>
+    <!-- REPORT_NAV_END -->
+    <main>
+      <p>生成时间：2026-12-09T15:14:52+08:00<br />
+今日保留论文数：12<br />
+内容构成：今日新文 12 篇；补充推荐 0 篇；经典旧文精读 0 篇<br />
+阅读分层：重点精读 2 篇；相关简报 10 篇。精读依据科学贡献筛选，简报保留方法、结论及局限。</p>
+<h2 id="_1">数据源警告</h2>
+<ul>
+<li>本次有 2 个数据源访问异常；完整错误已保留在运行日志中，日报只显示摘要。</li>
+<li>其他来源：2 个异常。</li>
+<li>主要错误类型：其他 2 次。</li>
+</ul>
+<h2 id="_2">高能天体物理重点</h2>
+<h3 id="1-formation-of-a-corona-dominated-thin-disk-in-a-two-temperature-general-relativistic-radiation-magnetohydrodynamics-simulation">1. Formation of a Corona-Dominated Thin Disk in a Two-temperature General Relativistic Radiation Magnetohydrodynamics Simulation</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.11886</li>
+<li>作者：Christopher J. Bambic, Matthew T. P. Liska</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：重点精读</li>
+<li>评分：novelty 8/10，importance 8/10，relevance 9/10，final 9.35/10</li>
+<li>推荐理由：双温辐射 GRMHD 高分辨率计算在约 0.005 Eddington 质量吸积率形成 H/R 约 0.01 的磁支撑冷盘，给出多相冕、内区过量辐射及约 87% 的非喷流冕功率估算，连接硬态内盘和喷流供能。阈值和冕归因仍须核对模拟轨迹、辐射处理及合成谱证据。</li>
+</ul>
+<p><strong>中文题目</strong>：硬态黑洞周围，热双温流如何凝结成薄盘并留下明亮的冕</p>
+<p><strong>做了什么</strong>：黑洞 X 射线双星在亮度上升时常先保持硬态，出现高能连续谱和紧致射电喷流，部分系统同时还有冷盘的热辐射或反射迹象。作者从一个热、离子和电子温度分离的厚吸积流出发，用 H-AMR 做三维广义相对论辐射磁流体模拟。沿计算轨迹缓慢提高用于辐射和库仑交换的物理密度归一化，并自适应加密迅速变薄的中面。供分析的末态质量吸积率约为爱丁顿率的 0.005 倍。密度较高的区域里，离子可把能量经库仑碰撞交给快速辐射的电子，形成磁支撑冷薄盘，而约十个引力半径以内依然保留热、稀薄的双温流。冷斑与热流在那里互穿，最内稳定轨道附近仅约千分之一的气体质量属于冷相。</p>
+<p>作者用辐射源项和能流线估计中心 $30R_g$ 的能量去向。扣除数值密度下限主导的物质并估计黑洞俘获后，约 87% 的外逃离子—电子等离子体辐射来自其划定的冕。$3R_g$ 外的非喷流净发射剖面接近标准相对论薄盘，内侧额外的冕发射在该算法中大多被黑洞捕获。末态仍有功率约 $0.0071L_{\rm Edd}$ 的电磁喷流，所依赖的有序地平线磁通在早期厚流阶段积累。</p>
+<p><strong>为什么重要</strong>：盘截断模型常用一个自由半径来连接冷外盘和热内流。这里能沿同一数值演化看见库仑交换、湍流加热和磁支撑的相互作用，并用测得的时间尺度交叉解释过渡为何落在约十个引力半径。稀薄磁支撑与密度起伏还容许内区冷物质和占主导的热冕同时存在，使连续冷盘边界、冷斑内缘和热冕主要发射位置成为三个可分别核查的量。</p>
+<p><strong>理论 / 观测 / 仪器方法价值</strong>：可迁移的诊断是把吸积流同时按相态、光深和物质来源取样。先用离子温度及磁化度划相，比较密度加权的厚度和能量交换时间。再给数值补入的漏斗物质打标签，把流体给辐射的能量与径向外逃能流对账。这样可以定位高温低密度喷流漏斗的数值发射，并量化同一冕份额在不同分母下如何变化。对薄结构有效的网格判据应同时说明压力尺度、密度尺度和仍未充分解析的热尺度。</p>
+<p><strong>为什么应该关注</strong>：在硬态双星里，冷斑的存在影响反射线可从多内侧产生，热冕决定种子光子还有多少机会被散射，早期厚流留下的磁通则可以在凝结之后继续供给喷流。对高能辐射模型而言，应该分别约束这三处的气体、软光子和磁能。该算例的冕多数位置散射光深较小，且采用灰辐射。要把几何用于预测硬 X 射线截止、反射或更高能辐射，还需做频率依赖的辐射输运和观察者视角的预测。</p>
+<details class="paper-detail">
+<summary>展开详细解读：文章讲解、背景、理论、重点章节、图表与相关工作</summary>
+<h4 id="_3">文章详细讲解</h4>
+<p>硬态中有冷盘迹象的源提出一个热平衡问题。只要离子保留相当多的热能，流体就能靠热压在垂直方向保持厚度，辐射效率也偏低。若电子能快速把热量辐射掉，碰撞是否足以冷却离子，便决定冷相能否从热流析出，以及薄盘是否与硬态喷流相容。</p>
+<p>模拟从一个高自旋黑洞周围的磁化厚环面开始。作者随时间改变密度尺度，联动修改库仑交换和不透明度，逐步增加物理吸积率。随着中面降温和变薄，自适应网格继续加密，末态的冷相密度尺度高度跨约 44 个网格单元。后处理把热相、冷相及高磁化喷流分开，检查时间尺度、压强和发射分布。</p>
+<p>盘外侧的离子和电子渐趋同温，冷相形成薄结构。在 $8$–$12R_g$ 一带进入热而磁支撑的多相内流。热离子的能量交换时间大致与热时间相当，电子辐射时间则短得多。中面仍有足够致密的冷斑，约 $2.04R_g$ 的最内稳定轨道附近只剩少量冷物质，体积图中可见的低温结构因此难以自动形成明显的热谱或反射信号。能量诊断进一步发现，冕在内区甚至可在中面主导净发射。</p>
+<p>物理解释的边界来自单一演化轨迹和短平均窗口。末态外侧还在松弛，热尺度高度只分到约四格，强环向场的长期存活未定。灰辐射矩闭合无法分辨相交的光束，也未生成观察者的 X 射线谱。能流积分记录的俘获比例是该近似下的结果，频率依赖的射线追踪可测试最内侧额外辐射是否会被看到。</p>
+<h4 id="_4">关键结果是怎么做出来的</h4>
+<p>初始程序借鉴低分辨率的双温流演化，但放大初始环面、改变磁场的径向加权，并从更高的物理归一化开始提升密度。大环面减弱耗尽带来的非物理归一化磁通增长，初始极向场则给后来的黑洞喷流提供磁通储备。附录 A 的图 6 区分了因重标定而上升的物理吸积率和流动本身的代码单位入洞率。</p>
+<p>最先发生的是由外向内的能量损失。当库仑交换比物质流入更快时，离子能在当地放出较多热量，原先部分抵挡引力的径向热压梯度随之减弱，入洞率上升。正文给出约 40、30、20 个引力半径依次跨过此条件的例子。随后在约 $10R_g$ 处，时间平滑的吸积率接近 0.003 时，库仑交换时间降到热时间以下，图 6 的厚度随之陡减。约 0.005 对应末期用于结构和辐射分析的状态。</p>
+<p>图 1 和图 2 给出凝结后的空间与温度证据。作者取 $10^8$ K 的离子温度区分冷热，给定末态下该指标准确识别了绝大多数热双温体积。内侧冷物质密度高，数量却有限。图 3 在约 $3$–$5R_g$ 给出冷相 $H_{\rho}/R\approx0.03$，再向里冷相质量占比低到不足以给出可靠的厚度剖面。这也解释了为何冷物质能延至轨道内缘附近，而具有可观光深的连续冷盘未延至那里。</p>
+<p>再对照图 3 的径向时间尺度和磁场。低密度内区由磁压支撑，库仑交换赶不上持续给离子的热供给，因而仍可保持很高的离子温度。电子通过辐射失能的时间明显更短。由图 2 压强分解可检查热相在约 $10R_g$ 内转向磁支撑，而外侧热相主要受气压支撑。热相的净流向为内流，未见强冕风对角动量的持续抽取。</p>
+<p>随后用图 4 检查辐射份额。原始净辐射源积分约 $9.36\times10^{-3}L_{\rm Edd}$，由辐射能流账本得约 $4.31\times10^{-3}L_{\rm Edd}$ 穿过视界，约 $4.95\times10^{-3}L_{\rm Edd}$ 穿过 $30R_g$ 的球面。近似流线归因与外球面直接通量相差约 3.7%。在该外逃归因中，冕占包括数值下限成分在内的总光度约 69%，离子—电子等离子体合计约 79%，由两者之比得到约 87%。发射账本的约 1% 爱丁顿和出边界的约 0.5% 爱丁顿须采用相应口径。</p>
+<p>最后用图 5 和附录 A 分别检查局域输运和黑洞磁通。6 和 $10R_g$ 处的湍动 Maxwell 应力在冷盘表面层较强，较内处的热流深入中面并主导发射。电流平方可定位可能的耗散结构，定量辐射仍来自代码的能量交换项。地平线归一化磁通后来降至约 25，中面磁通远弱于参照薄磁阻塞盘，并且未见强磁通抛出。明亮冕、薄盘与持续喷流可以在这条演化轨迹共存。</p>
+<details class="paper-subdetail">
+<summary>展开背景、理论、公式、模型和章节导读</summary>
+<h4 id="_5">背景知识</h4>
+<p>黑洞双星内部的硬谱通常解释为热电子把低能种子光子逆康普顿散射到更高能。随光子多次散射，辐射在较宽能区形成幂律样连续谱，电子温度和光深一起控制谱斜率和截断。冷盘辐射与反射随之提供互补信息。它们表明有冷物质被照亮，却仍需知道哪一段半径的物质足够厚，有多大的覆盖面积。</p>
+<p>标准薄盘设想垂直厚度远小于半径，局部释放的能量大多由辐射带走。热厚流则可以把热量随气体向内带走，离子是重要的热库。两者混合时，由截断半径将冷盘和热流连接的简化图像便于解释观测，但负担落在一个很难单独测量的参数上。找到物理上能定出转变位置的过程，是此次模拟的主要动机。</p>
+<p>在足够稀的等离子体里，辐射迅速冷却电子，离子和电子之间的库仑能量传递较慢，于是两者的温度能长期分离。流体密度一旦升高，单位体积每秒的离子—电子碰撞能量交换增加很快。局部压缩可由此触发进一步冷却，垂直热支撑下降之后就能形成比周围热流薄得多的冷层。</p>
+<p>磁场有两个作用。盘内缠绕的磁场提供压强并通过 Maxwell 应力传输角动量，穿过黑洞的有序极向场可把旋转能带走形成喷流。冷盘薄而仍有强磁支撑，与黑洞磁通已达到磁阻塞状态之间没有直接等价关系。喷流所需磁通也可能在吸积盘的早期状态就已堆到黑洞周围，读末态时须保留这段历史。</p>
+<h4 id="_6">基础理论 / 方法脉络</h4>
+<p>局部垂直平衡提供厚度的起点。离中面不远时，垂直重力近似与高度成正比，压强梯度分摊气体、辐射和磁场的竖直支撑。冷却主要移除热压，剩余磁压能使盘变薄后保持一定厚度。模拟以有效总压尺度选择加密等级，后处理再用质量分布的竖直矩估计实际密度厚度。</p>
+<p>离子和电子分别演化熵。不可逆加热按一个电子加热份额分配，库仑碰撞在两者之间搬移热量，辐射能量交换直接进入电子账本。离子热量可以穿过库仑通道，再由电子辐射离开。若电子辐射时间短于交换时间，这个通道的瓶颈就在离子失能过程，温度分离也因此可以保持。</p>
+<p>区分两个交叉尤为重要。交换时间与流入时间相比，告诉我们离子来不来得及在物质被带至内区前失热。交换时间与热时间相比，告诉我们失热是否足以抵消局地持续加热。论文的由外向内冷却涉及第一个比较，$10R_g$ 附近快速变薄的诊断更依赖第二个比较。电子辐射时间比两者短是冕继续带有双温性质的重要条件。</p>
+<p>热流中的密度和湍动并不均匀。密度高的冷斑里，单位体积库仑能量交换随粒子数密度大致按平方增强，中面比高层更容易凝结。稀薄热相仍可由磁压支持并深入冷材料附近，因而用几何高度切割冕与盘会混淆不同相。作者再用离子温度、散射光深和数值注入示踪量划定辐射来源。</p>
+<p>归一化磁通衡量给定入洞率下黑洞上磁场的相对强度。早期厚盘可运来大量极向磁通，后来即使实际磁通相近，代码单位的入洞率上升也会压低这个无量纲比值。结合中面磁通分布、是否爆发和地平线磁通，才能判断有序场供能的喷流与盘的磁阻塞状态。</p>
+<h4 id="_7">公式与推导</h4>
+<p>先固定单位。引力半径 $R_g$ 给出长度标尺，爱丁顿质量率由论文采用的薄盘效率 $\eta_{\rm NT}=0.179$ 固定：</p>
+<div class="math-display">\[R_g=\frac{GM}{c^2},\qquad \dot M_{\rm Edd}=\frac{L_{\rm Edd}}{\eta_{\rm NT}c^2},\qquad L_{\rm Edd}=1.26\times10^{38}(M/M_\odot)\,\mathrm{erg\,s^{-1}} .\]</div>
+<p>$G$ 为引力常数，$M$ 为黑洞质量，$c$ 为光速，$\dot M_{\rm Edd}$ 为质量每时间。这里用固定参考效率作单位，模拟的实际辐射效率由能量预算另算。</p>
+<p>从薄层垂直力平衡出发，教学近似在距中面高度 $z$ 较小时写成</p>
+<div class="math-display">\[\partial_z P_{\rm tot}\simeq-\rho\Omega^2z,\qquad H_P\simeq\frac{c_s}{\Omega}.\]</div>
+<p>$P_{\rm tot}$ 为总压，$\rho$ 为质量密度，$\Omega$ 为轨道角频率，$c_s$ 是有效等温声速。若 $P_{\rm tot}$ 随密度近似线性，积分给出高斯尺度 $H_P$。这说明失热会缩小高度，而非热压仍可支撑冷层。</p>
+<p>作者的加密诊断式 (A5) 在 $G=c=1$ 的单位下具体采用</p>
+<div class="math-display">\[H_P=\frac{1}{\Omega}\sqrt{\frac{P_{\rm gas}+P_{\rm rad}+P_{\rm mag}}{w}},\qquad P_{\rm mag}=\frac{b^2}{2}.\]</div>
+<p>$P_{\rm gas}$ 与 $P_{\rm rad}$ 是气压与辐射压，$b^2$ 为流体系磁场四矢量的范数平方，$w$ 为包含内部、磁和辐射贡献的焓密度。根号为无量纲声速，$1/\Omega$ 在几何单位给出长度。冷薄盘压强主要由磁场给出，所以采用只含气压的尺度会要求不同的网格细化。</p>
+<p>取附录 C 的束缚区平均，热能差除以库仑传热率得到交换时间，电子热能除以净发射率得到辐射冷却时间：</p>
+<div class="math-display">\[t_{\rm eq}=\frac{\langle\mathcal E_i-\mathcal E_e\rangle_{\rm bound}}{\langle q_{ie}\rangle_{\rm bound}},\qquad
+t_{\rm cool}=\frac{\langle\mathcal E_e\rangle_{\rm bound}}{\langle G_t\rangle_{\rm bound}} .\]</div>
+<p>$\mathcal E_i,\mathcal E_e$ 是离子、电子内能密度，$q_{ie}$ 是离子传给电子的能量率密度，$G_t$ 取净发射为正的论文约定。两比值均为时间。对固定组成及近似固定温度，碰撞交换率密度随 $\rho^2$ 变化、热能密度随 $\rho$ 变化，所以增密缩短 $t_{\rm eq}$。这是读相变的局部标度，论文实际用含相对论温度依赖的碰撞率。</p>
+<p>与之竞争的热时间由磁应力诊断，附录 C 写为</p>
+<div class="math-display">\[\alpha_{\rm Max}\equiv\frac{\mathcal T^{r}_{\varphi,\rm Max}}{P_{\rm gas}+P_{\rm rad}},\qquad
+t_{\rm thm}\equiv\frac{1}{\alpha_{\rm Max}\Omega}.\]</div>
+<p>$\mathcal T^{r}_{\varphi,\rm Max}$ 为径向输运角动量的 Maxwell 应力，和压强同量纲。计算时分母压强取密度尺度高度内平均，分子应力取束缚区平均。$t_{\rm eq}\lesssim t_{\rm thm}$ 标记离子失热足以抗衡热输入的区域，$t_{\rm cool}\ll t_{\rm eq}$ 则允许热相持续双温。</p>
+<p>磁几何以地平线归一化磁通量化。按附录 A 的单位，</p>
+<div class="math-display">\[\Phi_{\rm BH}=\frac{\sqrt{4\pi}}{2}\int_{r=R_H}|B^r|\sqrt{-g}\,d\theta\,d\varphi,\qquad \phi_{\rm BH}=\frac{\Phi_{\rm BH}}{\sqrt{\langle\dot M\rangle_{\Delta t}}}.\]</div>
+<p>$R_H$ 是地平线半径，$B^r$ 是径向磁场，$\sqrt{-g}$ 是度规积分因子，$\Delta t$ 是平滑入洞率的窗口。几何代码单位中长度标度已吸收，恢复物理单位分母写为 $\sqrt{\langle\dot M\rangle_{\Delta t}R_g^2c}$。相近磁通下，提高入洞率就可降低 $\phi_{\rm BH}$。</p>
+<p>用图 3 的上面板联系厚度与可见性。在对称平板且以电子散射为主的估算下，</p>
+<div class="math-display">\[\tau_{\rm es}\simeq \frac{\kappa_{\rm es}\Sigma}{2}.\]</div>
+<p>$\Sigma$ 为上下两侧合计质量面密度，$\kappa_{\rm es}$ 为单位质量散射不透明度。乘积无量纲，因子 2 把全层换成从中面穿到一侧，局部划冕实际还包括沿极角积分及离子示踪权重。几何冷薄并不保证散射厚，盘能否显著反射要独立判断。</p>
+<p>附录 B 的定量发射使用净能量交换的角积分，</p>
+<div class="math-display">\[\frac{dL_{\rm i-e}}{dr}=\int\chi_{\rm ion}G_t\sqrt{-g}\,d\theta\,d\varphi,\qquad
+\frac{d\eta}{dr}=\frac{1}{\langle\dot M c^2\rangle_t}\frac{dL}{dr}.\]</div>
+<p>$\chi_{\rm ion}$ 为给离子物质来源的权重，$dL/dr$ 的量纲为功率每长度，$d\eta/dr$ 为每长度。对被分类为冕的网格作子集积分，并乘上流线估计的外逃掩膜。归一化使图 4 能直接同理论盘效率分布比较。</p>
+<p>对从地平线到 $30R_g$ 的控制体，近稳态时积分守恒可简化为</p>
+<div class="math-display">\[L_{\rm esc}\simeq L_{\rm src}-L_{\rm capt},\qquad
+f_{\rm cor|\ i-e,esc}\equiv\frac{L_{\rm cor,esc}}{L_{\rm i-e,esc}}\simeq\frac{0.69}{0.79}\simeq0.87 .\]</div>
+<p>$L_{\rm src}$ 为净辐射源项体积积分，$L_{\rm capt}$ 为被黑洞截获的辐射功率，$L_{\rm esc}$ 为穿过外球面的功率。比例的两个小数先以全部外逃辐射归一，再相除得到所选离子—电子等离子体中属于冕的份额。这是宽频能量通量账本。</p>
+<h4 id="_8">模型拟合 / 应用方法</h4>
+<p>本文完成的是演化模拟及诊断，没有对某一双星的数据拟合盘截断半径。初始黑洞自旋为 0.9375，环面内缘为 $12.5R_g$，压强峰为 $25R_g$。随着密度重标定而升高的物理吸积率为时间序列，磁通和灌入黑洞的质量同时受内禀流体演化影响。与低分辨率前作相比还改变了初始环面、磁场及康普顿处理，因而两者差异不能单独归功于分辨率变化。</p>
+<p>数值检验以网格覆盖和不稳定性质量因子为主。细化目标为每压力高度约 19 格，末态冷相密度高度约 44 格，附录 A 中方位和极向磁转动不稳定性质量因子达参考阈值。相比之下，热尺度高度约只跨四格。强磁盘的竖直浮力、环向场留存及最终光深可能依赖这一差别。此检验支持对薄结构形成的定性解释，支撑不了一次跨参数网格的普适阈值。</p>
+<p>结果对取样窗口有具体依赖。正文重点分析最后约 $5000R_g/c$，但图 2、3 径向诊断是末端约 $150R_g/c$ 的短平均，发射预算只用了有示踪和辐射源项输出的 $175R_g/c$。在 $30R_g$ 的流入时间约与整个末期分析段相当。边界以内的能流收支可以进行核对，盘剖面在更长时间后会怎样松弛仍不确定。</p>
+<p>净发射来源按独立的温度、光深及示踪口径确定。离子示踪权重主动削弱数值补入物质。离子温度高于约 $10^9$ K 的物质记为冕，$10^8$–$10^9$ K 的物质还需散射光深不大于一。再凭流线归因决定是否外逃，改变俘获指标阈值只使外逃估计在约 $5.07$–$5.21\times10^{-3}L_{\rm Edd}$ 间波动。这个内部敏感性检验仍使用同一个 M1 辐射场。</p>
+<p>最内区的关键系统误差是辐射场的角闭合与能谱。M1 演化辐射矩，近视界的交叉光束可发生数值上的相互偏折。简化康普顿处理和灰辐射也无法计算作为观测判据的光子指数、截断和反射强度。把真实观测接到这项计算上还需要丰度和配对等离子体、光子散射次数、能量依赖传输与可靠的长期时间采样。</p>
+<h4 id="_9">重点章节 / 结果段落怎么读</h4>
+<p>先读 §II 和附录 A.1 的图 6，把物理单位的吸积率、代码单位的吸积率以及地平线归一化磁通分开。借右列可定位薄盘出现的时间段，并从左列理解喷流磁通在早期厚流中已经积累。</p>
+<p>再读 §III 的图 1–3，先用切片辨识冷热共存，后读密度加权剖面及冷相质量筛选。对照图 3 约 $10R_g$ 处的热与库仑时间，从热压向磁支撑的变化解释内区为什么留有热相。</p>
+<p>接着读 §IV 及附录 B 的式 (B6)、(B9)–(B10)，依次核对源项、地平线捕获、外球面通量及发射分类。图 4 的插图和积分框给出不同口径，应先明确是局地还是积分，以及分母是否去掉喷流漏斗的数值成分。</p>
+<p>最后用 §V 的应力图和 §VI.1–4 的适用边界收束。中面电流和应力刻画了输运候选机制，频谱、冷盘光深以及稳态喷流寿命仍需要后续计算检验。</p>
+</details>
+<h4 id="_10">关键图表与解读</h4>
+<p><strong>图 1</strong></p>
+<p><img alt="图 1" src="../assets/figures/2026-12-09/2612.11886/S2.F1-1.png" /></p>
+<p>图注：在质量吸积率约为爱丁顿率 0.005 倍时，左图展示薄盘的密度体绘制（单位 $\mathrm{g\,cm^{-3}}$），白线追踪黑洞地平线发出的喷流磁场。右侧自上而下是同一子午面切片的密度、离子温度和电子温度（温度用 K），坐标以引力半径 $R_g$ 计。内侧约 $10R_g$ 有低密度区，热双温冕夹住并局部穿入冷而致密的盘。图中可见冷物质延伸至最内稳定圆轨道附近。</p>
+<p><strong>怎么看这张图</strong>：将右侧两个温度面板对齐。中面两侧热离子的温度远高于电子，而中面冷区两种温度接近；内侧同一高度可同时见到热区和冷斑。图像揭示空间结构，冷物质的质量占比要结合图2的定量剖面。 直接展示薄盘、多相冕、内侧低密度区与喷流的共存形态。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11886v1/Figure1_Thin_SANE.png</p>
+<p><strong>图 3</strong></p>
+<p><img alt="图 3" src="../assets/figures/2026-12-09/2612.11886/S3.F3-1.svg" /></p>
+<p>图注：横轴为半径 $r/R_g$。自上而下分别给出表面密度（$\mathrm{g\,cm^{-2}}$）、密度尺度高度与半径之比、用秒计的流入及热过程时间、无量纲中面极向磁通。黑色理论曲线为 Shakura–Sunyaev 模型气压与辐射压支。在第三面板，橙线为库仑交换时间，绿线为热时间，蓝线为辐射冷却时间，紫线为 $2R_g/c$ 的光穿越时间。底面板将本模型与供比较的薄磁阻塞盘曲线并列。</p>
+<p><strong>怎么看这张图</strong>：先看第三面板约 $10R_g$ 的橙、绿相交，再看第二面板冷相厚度和第四面板中面磁通。温度转变与时间尺度竞争相符。最内区冷相质量太少，图中省去该相的厚度曲线。 将径向相变诊断、结构厚度和磁通状态放到同一坐标。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11886v1/Figure3_Timescales.svg</p>
+<p><strong>图 4</strong></p>
+<p><img alt="图 4" src="../assets/figures/2026-12-09/2612.11886/S4.F4-1.svg" /></p>
+<p>图注：非数值注入主导的离子—电子等离子体按半径分解的净发射。横轴为 $r/R_g$，纵轴是辐射效率的径向分布 $d\eta/dr$。红线为离子—电子等离子体合计，橙线为其中的冕，蓝线为冷盘分类，黑线为 Novikov–Thorne 理论。实线统计按辐射能流线估计能外逃的发射，虚线统计全部局地产生的发射。右上给出积分至 $30R_g$ 的光度预算，括号内为未扣除俘获的值，插图给出冕的局部发射份额。</p>
+<p><strong>怎么看这张图</strong>：先比较 $3R_g$ 外的红线、橙线和理论黑线，再看更靠内处净发射与估计外逃发射的分离。逃逸账本里的 0.69 和 0.79 相除得到约 87%，两者分别以总外逃光度为分母并对应冕和离子—电子等离子体。 同时验证发射半径、捕获依赖和冕贡献的分母。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11886v1/Figure4_Coronal_Heating_Efficiency.svg</p>
+<p><strong>图 6</strong></p>
+<p><img alt="图 6" src="../assets/figures/2026-12-09/2612.11886/A1.F6-1.svg" /></p>
+<p>图注：模拟的时间演化与按平滑吸积率重排的诊断。(a) 黑、灰线分别给出按爱丁顿率和代码单位归一的入洞率，插图标出自适应网格加密。(b) 为无量纲地平线磁通，紫线为薄磁阻塞盘的参考饱和值约 32。(c) 为 $10R_g$ 处流入、库仑交换和热时间，单位秒。(d) 为同一半径的厚度。右列横轴为时间平滑的质量吸积率与爱丁顿率之比。</p>
+<p><strong>怎么看这张图</strong>：在右列对齐 (c) 的热、库仑时间相交与 (d) 的厚度陡降，并在左列区分强磁通的早期厚流和末期薄盘。约 0.003 的平滑转变点与末期约 0.005 的状态取值属于不同诊断。 展示凝结沿演化轨迹发生以及喷流磁通的历史来源。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11886v1/Time_Series_Appendix.svg</p>
+<h4 id="_11">强相关工作</h4>
+<p>Esin、McClintock 与 Narayan 的 X 射线双星谱态模型将冷外盘、热内流和状态演化连起来，给出了变化的截断半径如何影响种子光子。这项模拟在相似的盘冕结构下用库仑交换与湍流热时间的竞争产生过渡，进而将内区冷斑和连续冷盘区分别讨论。Liu 等对低硬态内侧冷盘的凝结计算提供了机制对照，可比较其冷相维持条件与本文由磁场支撑的稀薄多相流。</p>
+<p>Liska 等的双温 GRRMHD 前作已经观察到随密度归一化升高发生热塌缩，但成盘阶段开始欠解析。本文用自适应细化延续这段演化，同时应考虑初始磁通和辐射处方的变化。Sądowski 等的双温辐射框架给出库仑交换与电子辐射处理，Novikov–Thorne 则提供可比的相对论薄盘发射剖面。后者与本文在约三个引力半径外的剖面相似，其假设也使内区俘获和冕额外发射成为有意义的比较对象。</p>
+<p><strong>同一事件 / 同类源线索</strong>：</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.11886">https://arxiv.org/abs/2612.11886</a></li>
+</ul>
+<p><strong>相似工作</strong>：</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2309.15926">https://arxiv.org/abs/2309.15926</a></li>
+<li><a href="https://arxiv.org/abs/0709.0143">https://arxiv.org/abs/0709.0143</a></li>
+</ul>
+<p><strong>基础理论 / 方法工作</strong>：</p>
+<ul>
+<li><a href="https://arxiv.org/abs/astro-ph/9705237">https://arxiv.org/abs/astro-ph/9705237</a></li>
+<li><a href="https://arxiv.org/abs/1605.03184">https://arxiv.org/abs/1605.03184</a></li>
+</ul>
+<p><strong>相反观点 / 张力线索</strong>：</p>
+<p>（未提供）</p>
+</details>
+<h3 id="2-black-hole-spin-down-via-the-blandford-znajek-mechanism-in-binary-neutron-star-merger">2. Black-hole spin-down via the Blandford-Znajek mechanism in binary neutron star merger</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.11885</li>
+<li>作者：Kenta Kiuchi, Joaquin Pelle, Alexis Reboul-Salze, Yuichiro Sekiguchi, Masaru Shibata</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：重点精读</li>
+<li>评分：novelty 8/10，importance 8/10，relevance 8/10，final 9.00/10</li>
+<li>推荐理由：12.5 米全广义相对论中微子辐射磁流体计算追踪并合后的磁场放大、黑洞地平线角动量流出和相对论坡印廷流，并与 Blandford–Znajek 估算作三项通量核对。解析量级一致仍有约 2–4 倍差异，需核读有效分辨率、地平线通量和初始条件。</li>
+</ul>
+<p><strong>中文题目</strong>：双中子星合并后黑洞如何通过磁场失去角动量</p>
+<p><strong>做了什么</strong>：双中子星合并后若留下黑洞和吸积环，喷流有可能由穿过黑洞视界的大尺度磁场从黑洞旋转中取能。检验这条路径需要同时看清磁场如何长成、向外电磁通量从哪里来，以及吸积还在加进角动量时黑洞的角动量是否仍下降。作者以含中微子辐射输运的全广义相对论磁流体模拟，将同一对各 $1.35M_\odot$ 的中子星演化到并合后约 200 ms。最细网格 12.5 m 用于早期不稳定性，后续以 25 和 50 m 的计算比较。暂态大质量中子星约在 25 ms 坍缩，留下质量约 $2.57M_\odot$、无量纲自旋约 0.69 的黑洞及吸积环。</p>
+<p>切变先放大小尺度磁场，坍缩后的环内磁湍流继续把能量送入较大尺度的径向和极向场。约 65 ms 出现向外坡印廷流，100–200 ms 视界角动量确实下降。两种自旋测法的下降率相差约 25%，两种晚期分辨率测得的下降率又高于估计的数值伪下降。视界的正向电磁能流、正向净角动量流及自旋下降量级共同支持 Blandford–Znajek（BZ）取能解释，解析净下降率和模拟仍差约四倍。结果对应这一套并合模拟与有限演化时间。</p>
+<p><strong>为什么重要</strong>：并合遗迹中形成狭窄磁化外流，可能由黑洞取能，也可能只反映吸积流自身的磁能释放。本文让强有序场从并合过程生成，并在视界核对真正的角动量损失，为区分这两种贡献提供直接的数值诊断。对短伽马暴而言，发动机可调用的黑洞自旋储能很大，真正能送出多少还取决于磁通能维持多久。</p>
+<p><strong>理论 / 观测 / 仪器方法价值</strong>：可移植的方法是在同一演化时刻核对三组证据。先用细致的视界几何量测黑洞自旋。然后分开算流体与电磁角动量穿越视界的份额，再用独立无磁模拟拟合数值耗散底线。将喷流远处的通量和视界通量分开，可以防止把开角、向外传输或视界面上的短时效应混为一种能量损失。</p>
+<p><strong>为什么应该关注</strong>：高能观测常根据短暴起始、各向同性等效亮度和余辉开角反推喷流。模拟里原始坡印廷功率在喷流出现后近似持平，等效亮度却随张角增加而下降，提示亮度衰减本身对发动机衰减的约束有限。结合引力波、千新星和照射方向，才有条件区分发动机供能变化与束射几何变化。</p>
+<details class="paper-detail">
+<summary>展开详细解读：文章讲解、背景、理论、重点章节、图表与相关工作</summary>
+<h4 id="_12">文章详细讲解</h4>
+<p>短伽马暴喷流需要在并合后的致密物质外形成一束低重子负荷、电磁能占优的外流。旋转的黑洞有足够能库，关键是并合前局限在恒星内的磁力线怎样变成贯穿视界并能把能量送到较远处的磁结构。当吸积环不断补充质量和角动量时，单看喷流亮或黑洞自旋参数变小都会有歧义，视界物质和电磁通量能将不同过程分开。</p>
+<p>作者在同一个全广义相对论演化里追踪接触界面、暂态中子星、黑洞和吸积环。用 16 层 2:1 网格覆盖不同尺度，早期解析接触面剪切及磁旋转不稳定性，随后退去最内层以有能力跟踪到 200 ms，并用延长细层的一组计算检查退层影响。并合前磁场被置于两颗星内部，初始峰值 $10^{15}$ G，作者借助另一项更细网格弱种子场模拟说明剪切可以很快将场推至这个量级。</p>
+<p>约 3 ms 电磁能增长到 $5\times10^{49}$ erg。约 25 ms 坍缩后，吸积环的径向与极向磁场继续向大尺度增长。作者在附录 C 用局地剪切盒诊断发现，波数空间输入区和输出区共存，符合磁旋转湍流的横向级联参与再生大尺度场。约 65 ms 出现外流。100–200 ms 视界上的电磁净向外力矩超过流体向内输入，黑洞角动量本身也下降。这里用量纲上相互一致的通量到账与几何量的变化来辨认取能路径。</p>
+<p>证据约束的是等质量、SFHo 状态方程和这一组种子磁场的短寿命遗迹。赤道面对称约束和理想磁流体设定可能影响湍流及后期的磁场重联。磁通指标与电磁效率给出的磁阻塞盘判定不同。直接将 200 ms 内的功率读作某次短暴的总伽马辐射，需要另行考虑喷流穿出、辐射效率和模型能否持续。</p>
+<h4 id="_13">关键结果是怎么做出来的</h4>
+<ol>
+<li>
+<p><strong>先在早期看磁能与空间尺度。</strong> 图1的总电磁能在并合头几毫秒上升到约 $5\times10^{49}$ erg。这个时段是两星接触的 Kelvin–Helmholtz 剪切不稳定性先发，湍流的 Kazantsev 型磁能谱支撑小尺度动力学放大。磁能达到量级和形成贯穿视界的大尺度磁通是两步，前者需要继续寄存和重组，才能接上后面的取能判断。</p>
+</li>
+<li>
+<p><strong>把磁场生成按坍缩前后分开。</strong> 原暂态星寿命约 25 ms，与早期 $\alpha\Omega$ 发电机周期量级接近。磁场生成迹象来得及出现，电磁喷流尚未启动。环形成后，图9没有清晰的周期反号，但极向谱仍移向低波数。在尺度 $L=67.5$ km 的归一化单位下，图1中相应模式的增长率约 $0.09\,\mathrm{ms}^{-1}$，快于文中比较的环内均场发电机速率。附录 C 的两个局部半径均出现横向谱传递的正负区，给出湍流机制线索。</p>
+</li>
+<li>
+<p><strong>从磁几何过渡到外流。</strong> 图2显示场线穿过旋转黑洞附近。500 km 球面从并合后约 65 ms 开始测得坡印廷流。约 75 ms 时开角约 $14^\circ$、等效各向同性功率达约 $10^{52}\,\mathrm{erg\,s}^{-1}$。其后的真实外流功率约为 $10^{50}$–$10^{51}\,\mathrm{erg\,s}^{-1}$，等效值到约 100 ms 后下行，与外流张开共同演化。</p>
+</li>
+<li>
+<p><strong>在视界检验角动量是否流失。</strong> 自旋约从 0.692 降到 0.690 的时间段内，质量从约 $2.5720M_\odot$ 升到 $2.5728M_\odot$。质量上升会让自旋参数的分母变大，所以附录 F 另看视界的角动量曲线。附录 G 的平均电磁角动量通量为向外约 $1.2\times10^{48}\,\mathrm{erg\,s/s}$，加上向内物质项后仍向外，净约 $7.3\times10^{47}\,\mathrm{erg\,s/s}$。</p>
+</li>
+<li>
+<p><strong>将三种误差放回相同口径。</strong> 同一 25 m 算例的两套自旋估计给出约 25% 的速率差，25 和 50 m 的下降率均比对应的伪下降估计高约一个至两个数量级。用视界场强和有效磁力线转速输入理想 BZ 模型，加入吸积增旋后净下降约 $5\times10^{-3}\,\mathrm{s}^{-1}$，模拟约为其数倍。附录 G 的平均视界电磁能流约 $8.6\times10^{50}\,\mathrm{erg\,s}^{-1}$，与解析功率的差距也在同样量级，留出了磁结构近似与有限分辨率的误差空间。</p>
+</li>
+</ol>
+<details class="paper-subdetail">
+<summary>展开背景、理论、公式、模型和章节导读</summary>
+<h4 id="_14">背景知识</h4>
+<p>引力波 GW170817 和短暴 GRB 170817A 将短伽马暴的一个来源同双中子星并合联系起来。但并合后先形成寿命很短的超大质量中子星、长期残留磁星，还是立刻变成黑洞，取决于总质量和高密物质状态方程。瞬变的存在并不能单独确定是哪一种遗迹驱动了喷流。</p>
+<p>如果形成旋转黑洞，吸积环会让一部分物质和角动量落入视界。磁场的特殊作用在于，它可以让视界上的电磁压力与旋转产生扭矩，将角动量和部分可用能量带到外部。在等效上，这类似转动中的导体通过磁场给负载供能，但物理量应从弯曲时空里的电磁应力和能流定义。</p>
+<p>自由跌落并合的两个星核在接触时沿切向有很大的速度差，Kelvin–Helmholtz 剪切不稳定性可把种子场拉伸缠绕，先填充小尺度。转动已经差速化的遗迹还可借助磁旋转不稳定性，使相邻流体元通过磁张力交换角动量而形成湍流。磁能提高并不保证有可以长时间贯穿视界的有序磁通。</p>
+<p>几何与时序也会影响能量的账。经典解析 BZ 模型常假定近稳态轴对称磁层，磁力线参与转动的速率给出功率与力矩的比例。并合形成的吸积环持续落入、磁场结构又随时间变化，直接比较理论和仿真必须同时限制位置、时段、磁几何与吸积贡献。</p>
+<h4 id="_15">基础理论 / 方法脉络</h4>
+<p>合并时的剪切层把速度差转化为旋涡。足够小的网格能表示窄剪切层的伸展与折叠，场强在动力学饱和前可以快速上升。粗网格相当于人为把剪切层抹宽，并会产生额外的数值耗散。作者设置早期 12.5 m 网格，目的是减少最初磁能放大的损失。</p>
+<p>差速自转盘内，内侧流体轨道角速度更高。跨越两圈的磁力线张力把角动量从内圈传给外圈，两流体元因轨道变化而进一步分离，使原来的扰动继续长大。磁旋转不稳定性（MRI）饱和后留下磁湍流，输运角动量并改变磁力线结构。</p>
+<p>组织大尺度场可能有多种方式。均场 $\alpha\Omega$ 发电机由湍流的净电动势与剪切互相转化极向和环向场，时空上的有序反号是其中一个辨认线索。本文算例的环内增长快却缺少清楚反号，局地剪切盒里的相邻波数方位间能量交换更吻合，磁浮力和盘分层仍可能影响磁通的实际组织。</p>
+<p>当磁力线横过旋转视界向远处延伸，其转速小于视界转速时，视界向远处传递角动量。黑洞质量和无量纲自旋会同时对吸积和这种电磁扭矩作出响应，因此需分开比较绝对角动量、视界净通量及可提取功率。即使外部场携带强力矩，也只有对应于磁力线转速的那一部分机械作功能形成向外有序能流。</p>
+<h4 id="_16">公式与推导</h4>
+<p><strong>1. 原文定义与 Kerr 转速。</strong> 记黑洞总质量为 $M$、轴向角动量为 $J$，以下 Kerr 和附录 F 的表达使用 $G=c=1$。物理量换成 CGS 时，$M$ 在半径式中换为 $GM/c^2$，在时间式中换为 $GM/c^3$。$\chi$ 和 $\hat r_+$ 无量纲，$\Omega_{\rm H}$ 用 $\mathrm{s}^{-1}$。</p>
+<div class="math-display">\[\chi=\frac{J}{M^2},\qquad \hat r_+=1+\sqrt{1-\chi^2},\qquad \Omega_{\rm H}=\frac{\chi}{2M\hat r_+}.\]</div>
+<p>$M$ 为 $2.57M_\odot$、$\chi=0.69$ 时，$\Omega_{\rm H}$ 约 $1.58\times10^4\,\mathrm{s}^{-1}$，这是归一化磁力线旋转速度的基准。</p>
+<p><strong>2. 原文转动能及其物理单位。</strong> Kerr 的不可约质量由面积决定，从总质量减去它得到转动能库。下式还原普通质量单位，乘 $c^2$ 后是能量。取参考 $M,\chi$，能库约 $3.3\times10^{53}$ erg。这只给最大可用储量，不给输出率。</p>
+<div class="math-display">\[E_{\rm rot}=Mc^2\left[1-\sqrt{\frac{1+\sqrt{1-\chi^2}}{2}}\right].\]</div>
+<p><strong>3. 附录 H 对磁力线转速的有效估计。</strong> 在近定常和轴对称条件下用 Faraday 张量 $F_{\mu\nu}$ 的时角分量比确定转速。$A$ 为圆柱径向 $R$ 或竖直 $z$。实际演化对两种关系在漏斗内联合做最小二乘，得到一个有效值再与视界相除。</p>
+<div class="math-display">\[\Omega_{\rm F}=-F_{tA}/F_{\varphi A},\qquad f=\Omega_{\rm F}/\Omega_{\rm H}.\]</div>
+<p>图15在后期给 $f\simeq0.025\pm0.004$。参考积分域为半径 6–15 km，极角 $10^\circ$–$60^\circ$、磁化度至少 1。离开该域后，分层和非定常性会改变平均。</p>
+<p><strong>4. 原文附录 F 的 BZ 能量与力矩。</strong> $B^r$ 取自视界平均径向场，在几何单位下 $B^r$ 的量纲为逆长度。$\dot M$、$\dot J$ 仅表示 BZ 贡献，分别取负，与向外能流和角动量流一致。两式的比值给出 $\Omega_{\rm F}$，连接了取功和减速。</p>
+<div class="math-display">\[\dot M_{\rm BZ}=-\frac{f(1-f)}{3}(B^r)^2M^2\chi^2(\hat r_++2).\]</div>
+<div class="math-display">\[\dot J_{\rm BZ}=-\frac{2(1-f)}{3}(B^r)^2M^3\chi\hat r_+(\hat r_++2).\]</div>
+<p><strong>5. 原文自旋速率。</strong> 对第一式的 $J/M^2$ 用乘积法则求导，保留质量项，就能区分真正力矩与分母变化。代入前两条 BZ 通量即为附录 F 式(23)。参考参数的约 $1.8\times10^{15}$ G 径向场给 $\dot\chi_{\rm BZ}\approx-9.3\times10^{-3}\,\mathrm{s}^{-1}$。功率含 $f(1-f)$，力矩主要含 $1-f$，这有助于理解低 $f$ 时二者对转速比的不同响应。</p>
+<div class="math-display">\[\dot\chi_{\rm BZ}=\frac{\dot J_{\rm BZ}}{M^2}-\frac{2\chi\dot M_{\rm BZ}}{M}=-\frac{2(1-f)}{3}(B^r)^2M\chi(\hat r_++2)(\hat r_+-f\chi^2).\]</div>
+<p><strong>6. 原文吸积增旋估计。</strong> 在时段内吞入的质量 $\Delta m\ll M$，若流体带入单位质量角动量 $\ell$，则将 $M,J$ 各加一次并展开到一阶。$\ell$ 在几何单位下有长度量纲。用最内稳定圆轨道的约 $2.6M$ 作代理。100 ms 内 $\Delta m\simeq8\times10^{-4}M_\odot$，导出约 $+4\times10^{-3}\,\mathrm{s}^{-1}$，加到上式得到净值约 $-5\times10^{-3}\,\mathrm{s}^{-1}$。</p>
+<div class="math-display">\[\Delta\chi_{\rm acc}\simeq\chi\frac{\Delta m}{M}\left(\frac{\ell}{M\chi}-2\right).\]</div>
+<p><strong>7. 原文视界通量诊断。</strong> $\sqrt{-g}$ 为四维度规体积因子，$T^r_{\ \varphi}$ 是径向流过的轴向角动量密度项，对视界 $\mathcal{H}$ 积分给单位时间的角动量，文中用 $\mathrm{erg\,s/s}$。对电磁张量与流体张量分别积分，正的净输出和模拟的 $J$ 下降相互补证，超出质量只进入分母的解释。</p>
+<div class="math-display">\[\mathcal L_{\rm EM}+\mathcal L_{\rm HD}=\oint_{\mathcal H}\sqrt{-g}\left[(T^r_{\ \varphi})^{\rm EM}+(T^r_{\ \varphi})^{\rm HD}\right]d\theta\,d\varphi.\]</div>
+<p><strong>8. 原文磁阻塞诊断。</strong> 视界磁通 $\Phi_B$ 用 $M$ 和重子吸积率 $\dot M_{\rm acc}$ 归一化，得到无量纲磁通。在普通单位下，$\eta$ 比较电磁光度和吸积的静质能供给。两式对瞬变盘分别强调磁通与能量出口，本文越过约 50 的前者参考值，末段后者仍约 $10^{-2}$。</p>
+<div class="math-display">\[\phi_B=\frac{\Phi_B}{\sqrt{M^2\dot M_{\rm acc}}},\qquad \eta=\frac{L_{\rm Poy}}{\dot M_{\rm acc}c^2}.\]</div>
+<p>作为教学上的读数顺序，先看几何自旋和视界力矩对齐，再比较这两种盘诊断，避免用磁通大小替代能量传输效率。</p>
+<h4 id="_17">模型拟合 / 应用方法</h4>
+<p>这是数值验证与标定。作者固定状态方程 SFHo、初始质量、近圆轨道和封闭的种子场，演化中同时求解爱因斯坦方程、磁流体和中微子辐射。全局能量和 ADM 类角动量用遗迹、引力波和中微子等分项检查，附录 B 图7分别在约 1% 和 2% 内闭合。这是总预算可靠性的检查，晚期的小斜率另需局部误差验证。</p>
+<p>自旋用两种表观视界几何诊断交叉评估。在 25 m 模型中，两法自旋值相差约 1.5%，导数相差约 25%，表明微分放大了估计差异。用无磁的 SFHo 对照、150–250 m 分辨率，对伪变慢率随极半径网格点数的变化做四阶收敛拟合，再外推到 25 和 50 m。该对照的质量比与吸积环不同，外推应理解为数值扩散底线估计。</p>
+<p>解析比较由模拟给定 $M,\chi,B^r$ 与有效 $f$，再用近 ISCO 的流体比角动量补上增旋。$f$ 由漏斗内电磁张量关系的两个分量共同拟合，并用径向、极角与磁化度切法检查稳定性。这种处理保留了环内不定常磁结构导致的误差，理论和模拟的数倍差距不能用很窄的 $f$ 误差带消去。</p>
+<p>退网格收敛的诊断要看不同物理量是否一致。附录 E 的质量、能量和外流曲线用于排除突然退层造出伪突变，附录 G 在视界分开物质和电磁通量。未来若用全三维无赤道对称或耗散性磁流体计算，仍应在同一物理时段比较视界能流与角动量，而且要检查磁通积累是否依赖种子场和环的初始密度结构。</p>
+<h4 id="_18">重点章节 / 结果段落怎么读</h4>
+<ol>
+<li>
+<p><strong>Numerics, model, and grid setup。</strong> 先记下 12.5 m 的适用时段、两次退网格时刻和 25 m 尾部运行持续时间，再比自旋图中各条曲线的有效分辨率。</p>
+</li>
+<li>
+<p><strong>Results，图1–2与附录 C。</strong> 看并合初期的剪切放大是否先于磁谱向低波数移动，接着找环内无明显周期反号及局部谱传递的证据。</p>
+</li>
+<li>
+<p><strong>Results，图3及附录 B、D、F。</strong> 对齐自旋导数与无磁伪下降带，再查 $J$ 的独立下降。这里解决的是质量增长能否单独解释自旋参数下降。</p>
+</li>
+<li>
+<p><strong>图4、附录 G–H 与 Discussion。</strong> 把磁通越阈、低电磁效率、流体向内力矩和电磁向外力矩并读，才可判断为何强外流不等于高效率磁阻塞盘。</p>
+</li>
+</ol>
+</details>
+<h4 id="_19">关键图表与解读</h4>
+<p><strong>图 3</strong></p>
+<p><img alt="图 3（原图第1面板）" src="../assets/figures/2026-12-09/2612.11885/S0.F3-1.svg" /></p>
+<p><img alt="图 3（原图第2面板）" src="../assets/figures/2026-12-09/2612.11885/S0.F3-2.svg" /></p>
+<p>图注：左图为并合后黑洞无量纲自旋随时间的演化，内图放大晚期变化。右图为自旋下降率，单位为每秒。蓝线持续使用 12.5 m，青线由 12.5 m 转为 25 m，绿线由 25 m 转为 50 m。符号标出网格退层时刻。青绿阴影是对应 25、50 m 的数值伪下降估计，红带为传播磁力线转速比例不确定性后的 Blandford–Znajek 估计。</p>
+<p><strong>怎么看这张图</strong>：对照左图百毫秒后的微小斜率与右图，两条晚期实测下降率高于各自伪下降估计。解析估计低于模拟约数倍，给出的是量级上的机制检验。 数值自旋值与电磁扭矩可由两个独立量核对，解析窄红带只传播了转速比例不确定性。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11885v1/BNS_spin_SFHo_135_135-crop.svg；https://arxiv.org/html/2612.11885v1/BNS_spin_down_rate_SFHo_135_135-crop.svg</p>
+<p><strong>图 4</strong></p>
+<p><img alt="图 4（原图第1面板）" src="../assets/figures/2026-12-09/2612.11885/S0.F4-1.svg" /></p>
+<p><img alt="图 4（原图第2面板）" src="../assets/figures/2026-12-09/2612.11885/S0.F4-2.svg" /></p>
+<p>图注：左图为无量纲视界磁通量，水平线是磁阻塞盘参考阈值。右图青、蓝、绿为黑洞重子吸积率（太阳质量每秒），橙线为 500 km 处的原始坡印廷光度（$10^{51}$ erg/s），黑斜线为时间的负三次幂标度。横轴为并合后时间，竖灰线标黑洞形成。</p>
+<p><strong>怎么看这张图</strong>：约 100 ms 归一化磁通越过参考阈值，继续升至约 150–200。右图吸积率持续下降，橙色的外流光度却维持在相近量级。末端光度只占吸积静质能率约百分之一。 磁通量和吸积效率这两种磁阻塞盘判据对此瞬变给出的分类不同。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11885v1/BNS_PhiB_SFHo_135_135-crop.svg；https://arxiv.org/html/2612.11885v1/BNS_Mdot_SFHo_135_135-crop.svg</p>
+<h4 id="_20">强相关工作</h4>
+<p>Blandford 与 Znajek 的 1977 年工作用贯穿旋转黑洞的磁层说明如何产生外向电磁功率。本文的模型继承磁力线转速和视界转速之比，但实算时将有效转速拟合于随时间变化的漏斗，并单独加上吸积增旋，保留解析稳态条件与瞬变仿真的差别。可沿“spin energy extraction、horizon angular momentum flux”对照。https://doi.org/10.1093/mnras/179.3.433</p>
+<p>Kiuchi 等关于短寿命遗迹的前序全广义相对论模拟以相同 SFHo 状态方程考察不等质量并合，重点核对盘环如何在一秒尺度抛出中子丰度不同的物质。本文转向等质量系统，加密早期网格，分辨磁放大、喷流出现和视界自旋下降。直接比较二者时需同时考虑质量比、磁场分辨率和遗迹寿命的变化。https://arxiv.org/abs/2211.07637</p>
+<p><strong>同一事件 / 同类源线索</strong>：</p>
+<p>（未提供）</p>
+<p><strong>相似工作</strong>：</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2211.07637">https://arxiv.org/abs/2211.07637</a></li>
+</ul>
+<p><strong>基础理论 / 方法工作</strong>：</p>
+<ul>
+<li><a href="https://doi.org/10.1093/mnras/179.3.433">https://doi.org/10.1093/mnras/179.3.433</a></li>
+</ul>
+<p><strong>相反观点 / 张力线索</strong>：</p>
+<p>（未提供）</p>
+</details>
+<h2 id="_21">相关简报</h2>
+<h3 id="1-lorentz-invariance-violation-search-with-flaring-active-galactic-nuclei-observations-of-the-first-large-sized-telescope-of-ctao">1. Lorentz invariance violation search with flaring active galactic nuclei observations of the first Large-Sized Telescope of CTAO</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.13063</li>
+<li>作者：Cyann Plard, Sami Caroff</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 10/10，final 9.05/10</li>
+<li>推荐理由：用32个有红移AGN的LST-1数据统一寻找快速变光，并将同一BL Lac的五个耀发夜联合检验确定性及随机的洛伦兹不变性破缺。95%下限可比较，同源同红移仍受源内时滞退化限制。</li>
+</ul>
+<p><strong>中文题目</strong>：LST-1 联合五次 BL Lac 耀发约束光速的能量色散</p>
+<p><strong>问题、方法与结论</strong>：洛伦兹不变性破缺的一类模型预言，伽马光子的传播速度取决于能量，因而同一次耀发在不同能段可能整体错位或额外展宽。LST-1 从 2021 年 1 月至 2025 年 5 月的 32 个有红移活动星系核、507 小时观测中，选出五个日内变光达到 A 级的 BL Lac 观测夜。作者用样本能量中位数以下的光变拟合发射时间模板，再联合每个事例的到达时刻和重建能量做最大似然分析，并用 1000 组模拟校准。两类模型均无显著信号。95% 置信水平下，确定性亚光速型的一阶、二阶能标下限分别为 $2\times10^{17}$ 和 $10^{10}$ GeV，随机展宽型下限分别为 $5\times10^{16}$ 和 $6\times10^9$ GeV。</p>
+<p><strong>意义与贡献</strong>：这五次耀发给 LST-1 建立了一套同仪器、同筛选口径的联合时域检验。确定性模型利用能量相关的峰位偏移，随机模型利用高能光子时间分布的变宽。两种观测特征在同一管线内分别校准，为以后合并其他切伦科夫望远镜的亮耀发提供了可比较的起点。</p>
+<p><strong>可借鉴之处</strong>：可以借用文章的两个校准步骤。先用蟹状星云观测重标定不同源的期望信号并优化伽马事例分类阈值，再把稳定源的光变作为常流量拒绝检验的参照。耀发强度、低能时间模板与全能段事件似然各自有不同用途，分开建立有助于定位某个观测夜在联合约束中影响偏大的原因。</p>
+<p><strong>局限与关注点</strong>：五夜均来自同一源和同一红移，联合可减轻一次耀发的特异性，系统性的源内能量延迟仍可混入传播项。宇宙传播核的选取也会改变能标换算。不同红移源的可比模板、对时间展宽的仪器模拟和跨仪器一致性，将决定现有约束能否进一步收紧。</p>
+<p><strong>图 3</strong></p>
+<p><img alt="图 3" src="../assets/figures/2026-12-09/2612.13063/S4.F3-1.svg" /></p>
+<p>图注：不同切伦科夫实验对确定性亚光速洛伦兹不变性破缺的能标下限，横轴为源红移，纵轴为修正能标下限（GeV）。上图是一次项并画出普朗克能标，下图是二次项。蓝色点标出 LST-1 的五夜联合结果，向上箭头表示下界。</p>
+<p><strong>怎么看这张图</strong>：上下两图的能标量级不同，应分别沿各自纵轴比较。LST-1点代表五夜联合约束，同一能阶的点也采用了各研究的传播假设。 图中收录确定性亚光速情形，随机展宽的下限另见表2。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.13063v1/fig_lim.svg</p>
+<h3 id="2-a-radio-quiet-seyfert-2-galaxy-as-a-possible-counterpart-to-icecube-220303a">2. A radio-quiet Seyfert 2 galaxy as a possible counterpart to IceCube-220303A</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.13414</li>
+<li>作者：Nur Schettino, Felicia McBride, Ava Biasotti, Alexis Coleiro, Alessandra Corsi, Derek B. Fox, Wilder Harwood, Kohta Murase</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 10/10，final 9.05/10</li>
+<li>推荐理由：为 IceCube-220303A 误差区内的射电宁静 Seyfert 2 取得首个光谱红移及分类，用宽波段谱能分布和强子模型估计事例数。单事例候选关联受背景巧合、角定位和模型先验限制，需复核外流证据及关联统计。</li>
+</ul>
+<p><strong>中文题目</strong>：IceCube-220303A 天区内一颗射电宁静塞弗特 2 型星系</p>
+<p><strong>问题、方法与结论</strong>：IceCube-220303A 是一例沉积能量约 398 TeV 的径迹事例。Swift/XRT 在随访拼图中找到 X 射线源 W1750，位置落在中微子 50% 定位误差区域内。NuSTAR 和稍晚的 XRT 测得相近的 X 射线通量水平。VLT/X-Shooter 的窄发射线给出光谱红移 $z=0.0784345$，并支持塞弗特 2 型分类。VLA 四波段均探测到射电辐射，但射电响度归入安静类。作者把电磁谱能分布外推至高能端，先假定高能光子由强子过程产生，再折算到探测器有效面积。两种谱形和两种中微子谱指数下，4110 天期望约 0.15–0.31 个事例，乘上示例性的强子缩减因子后为 0.016–0.031。</p>
+<p><strong>意义与贡献</strong>：该随访把误差区里原先分类不清楚的一颗星系确定为带活动核的窄线系统，扩大了单事例候选的光谱类型。电磁观测证实了源的性质和亮度，低计数估算则说明现有数据对预期中微子产额的约束仍很宽。</p>
+<p><strong>可借鉴之处</strong>：实用流程是先画有效曝光与定位误差的覆盖关系，再用光谱分类、射电响度和高能光变检验候选。把假定的中微子谱按能量折叠进有效面积，能清楚显示强子份额和谱指数如何共同改变可探测事例数。</p>
+<p><strong>局限与关注点</strong>：定位拼图覆盖有限，90% 区域内还有其他候选，IceCube 的后续分析未找到显著超额。源的高能谱外推和强子份额主导事例数估计，给定候选的泊松计数概率不能用于估计它就是源的概率。疑似射电核心位置随频率移动也仍需长基线成像检验。</p>
+<p><strong>图 1</strong></p>
+<p><img alt="图 1" src="../assets/figures/2026-12-09/2612.13414/S2.F1-1.png" /></p>
+<p>图注：Swift/XRT 十指向拼图，经自适应平滑处理。坐标为赤经和赤纬（度），颜色为计数。黑圈标出唯一探测的点源，中央十字为中微子事例最佳拟合位置，白圈为 50% 定位误差区。东南畴受地球边缘升高的背景影响，出现弥散亮斑。</p>
+<p><strong>怎么看这张图</strong>：比较白圈、黑圈与拼图边缘，能看出 W1750 位于本次搜索窗口内，但曝光并不均匀，东南亮区来自背景。 定位重合是追踪这个候选的理由，关联检验须另计搜索覆盖和其他候选。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.13414v1/smooth_xrt_mosaic.png</p>
+<h3 id="3-fourier-frequency-dependent-inter-band-x-ray-time-lags-in-the-blazar-mrk-421-using-astrosat">3. Fourier Frequency-Dependent Inter-Band X-ray Time Lags in the Blazar Mrk 421 Using AstroSat</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.11845</li>
+<li>作者：Agniva Roychowdhury, Susmita Das, Ritaban Chatterjee, Gulab C. Dewangan</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 9/10，final 8.70/10</li>
+<li>推荐理由：AstroSat的两期X射线时间序列中，Mrk 421于2017年未见可靠非零滞后，2019年两组含最硬能带的互相关滞后约3小时。傅里叶相干与相位局限明确；原图和正文对一组配对的趋势归属不一致，保留有共同依据的中—硬趋势。</li>
+</ul>
+<p><strong>中文题目</strong>：AstroSat 揭示 Mrk 421 的跨能段 X 射线时滞随观测期变化</p>
+<p><strong>问题、方法与结论</strong>：AstroSat 的软 X 射线望远镜与大面积比例计数器在 2017 年 1 月和 2019 年 4 月分别监测 Mrk 421。作者将 0.7–2、2–7、7–20 keV 的计数率统一到 1800 秒一格，比较离散互相关、傅里叶交叉谱和硬度—强度轨迹。2017 年没有可靠的非零时滞。2019 年，含最硬波段的两组互相关质心滞后约 3.46 小时和 2.95 小时。软—中能段的时域质心仍与零相容。傅里叶分析中，中—硬组呈低频硬滞后、高频趋近零的趋势，论文给出的趋势证据约为 $2\sigma$。</p>
+<p><strong>意义与贡献</strong>：同一亮源的软硬 X 射线可以保持高度相关，跨能段延迟却随观测期和时间尺度变化。硬光子较晚到达与电子需要时间加速到更高能相容，为解释 2019 年硬度轨迹提供了独立的时序约束。时序变化也提示，用单个时滞概括整段耀发会丢掉可辨的尺度差异。</p>
+<p><strong>可借鉴之处</strong>：时域互相关对不均匀采样较实用，交叉谱可按频率追踪相位和相干度。用模拟无滞后的光变标出互相关基线，再用硬度—强度轨迹查看谱和亮度变化方向，能把某一项统计量的表观时滞放回完整时间序列中核对。</p>
+<p><strong>局限与关注点</strong>：交叉谱依赖均匀采样，论文对缺口做线性插补，高频端相干度下降。可能的符号翻转也有相位绕回或低信噪比解释。2019 年图例把第二组明显趋势标为软—硬，正文却写软—中。两者均支持中—硬组的趋势，其他配对的频率依赖有待核对，速度分层只是候选解释。</p>
+<p><strong>图 3</strong></p>
+<p><img alt="图 3（原图第1面板）" src="../assets/figures/2026-12-09/2612.11845/S3.F3-1.svg" /></p>
+<p><img alt="图 3（原图第2面板）" src="../assets/figures/2026-12-09/2612.11845/S3.F3-2.svg" /></p>
+<p>图注：Mrk 421 三对 X 射线能带计数率的傅里叶时滞谱。左为 2017 年，右为 2019 年。横轴为频率的对数（Hz），纵轴为时滞（小时）。点位略错开以展示误差条，粉色阴影为任一能带对相干度降至 0.5 以下后的频域，曲线图例标出拟合类型。</p>
+<p><strong>怎么看这张图</strong>：先看阴影以外的频段。2017 年整体接近零。2019 年中—硬两带在低频的延迟为正，随后减弱。第二组随频率变化的能带对在正文与原图图例间有出入，逐对结论以可相互印证者为限。 图形提供和时域互相关不同的尺度信息。阴影内的符号变化缺乏可靠相干性，不能据此认定喷流分层。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11845v1/phspec_mrk421_2seg_2017_2.svg；https://arxiv.org/html/2612.11845v1/phspec_mrk421_2seg_2019_2.svg</p>
+<h3 id="4-high-energy-neutrino-signatures-of-cosmic-ray-transport-in-galaxy-clusters">4. High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.13571</li>
+<li>作者：S. Adduci Faria, R. Alves Batista, E. M. de Gouveia Dal Pino</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 9/10，final 8.70/10</li>
+<li>推荐理由：在同一总注入功率下比较中心与按气体密度分布的宇宙线源，得约四倍中微子微分通量差异，并给出在相近总量时仍不同的角形态。用途在源模板和堆叠权重，倍数和可辨性受扩散、磁场及有限星系团情形约束。</li>
+</ul>
+<p><strong>中文题目</strong>：相同宇宙线功率下，中央注入可增强星系团的中微子辐射</p>
+<p><strong>问题、方法与结论</strong>：星系团的高能中微子可来自宇宙线质子与团内气体的碰撞。作者把质子在三种磁流体环境中的轨迹差异转为稳态质子分布，再用气体密度和质子碰撞产额逐格计算中微子发射。在同一弛豫团、相同总注入功率和谱形下，将注入集中在团心，比按气体密度分布的扩展注入得到高 3.3–3.8 倍的地球通量。三种环境都采用扩展注入时，合并中和合并后的团低于弛豫团，差异小于改换注入位置所致变化。模型中的最亮配置具有最弱的外球面偶极，表明积分亮度和方向对比度携带不同信息。</p>
+<p><strong>意义与贡献</strong>：仅用总通量反推宇宙线功率会混入粒子在哪注入、传播时采样了多少靶气体的问题。中央源把较多质子送进稠密核心，在其余参数固定的计算中可显著提高碰撞机会。这可解释为何用相同注入功率得到的单团中微子预报仍可能相差几倍。</p>
+<p><strong>可借鉴之处</strong>：复算时可以先在同一磁流体快照上只改注入几何，再让不同快照使用同一种体积分布和质子谱。分步控制能避免把气体结构变化全算进源位置效应。投影强度图和穿过团外球面的通量图也应各自建模，偏偶极的方向结构不能直接当作地球天空上的图样。</p>
+<p><strong>局限与关注点</strong>：四个配置都被放到 Coma 的红移 $0.0234$ 做可比实验。绝对通量仍受注入功率、最高能量、稳态传播和磁场快照影响。模型在 1 PeV 处得到的能量加权通量约为 $2.6\times10^{-12}$ 至 $1.2\times10^{-11}$ GeV cm$^{-2}$ s$^{-1}$，作者尚未用同一质子分布计算可与 Fermi-LAT 上限直接比较的伽马通量。</p>
+<p><strong>图 5</strong></p>
+<p><img alt="图 5" src="../assets/figures/2026-12-09/2612.13571/S4.F5-1.svg" /></p>
+<p>图注：在相同弛豫团中比较中央注入（REL-C，深蓝）与跟随气体密度的扩展注入（REL-D，绿色）。上图以地球处观测能量（eV）为横轴，纵轴为能量平方乘中微子和反中微子的微分通量，单位 eV cm$^{-2}$ s$^{-1}$。下图为扩展与中央配置的通量比。积分半径 2 Mpc，注入指数 2.0，质子截止能量 $10^{16}$ eV。</p>
+<p><strong>怎么看这张图</strong>：上图中两条谱形随能量近似平行，下面的比值始终约 0.26–0.30。受控比较只改变质子注入位置，所以相对归一化直接显示几何如何改变质子与稠密气体的重叠。 该图对应同一环境与固定功率，不宜据此把不同星系团之间的通量差都归因于注入位置。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.13571v1/neutrino_geometry_ratio_REL-D_REL-C_R2.svg</p>
+<h3 id="5-a-cross-sample-consistency-test-of-baryonic-feedback-with-fast-radio-burst-dispersion-measures-and-the-kinematic-sunyaev-zeldovich-effect">5. A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.12200</li>
+<li>作者：Kritti Sharma, Elisabeth Krause, Simone Ferraro, Boryana Hadzhiyska, Dhayaa Anbajagane, Pranjal R. S., Daisuke Nagai, Frank J. Qu</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 8/10，importance 8/10，relevance 7/10，final 8.65/10</li>
+<li>推荐理由：用交叉样本一致性检验和留出的 X 射线数据审查 FRB 色散量与运动学 SZ 联合推断，识别约 2.3σ 星系样本张力后约束物质功率谱抑制。检验设计可迁移到多探针合并，张力仍属温和且依赖重子化及晕占据模型。</li>
+</ul>
+<p><strong>中文题目</strong>：用快速射电暴和运动学 SZ 效应检验多样本反馈推断的一致性</p>
+<p><strong>问题、方法与结论</strong>：作者联合检验 114 个可靠定位的快速射电暴色散量与三个 DESI 星系样本在 ACT 温度图上的运动学 Sunyaev–Zel’dovich（kSZ）堆叠。前者约束视线电子柱密度涨落，后者测量星系晕附近的电子动量信号。用其余数据的后验预测留出的明亮红星系（LRG）时，实测剖面幅度约为预测的 0.66，幅度检验偏低约 2.3σ。两套重子反馈模型的全剖面预测检验给出 p 值 0.13、0.10。剔除 LRG 后，在红移零和波数 $k=1\,h\,\mathrm{Mpc}^{-1}$ 处，物质功率相对纯引力计算的比值分别为 0.92±0.04、0.94±0.03。</p>
+<p><strong>意义与贡献</strong>：四组数据单独都能得到可接受的拟合。加入 LRG 后，两个模型的功率比都降至约 0.87，倾向更强反馈，整体拟合仍可接受。由此可见，全样本拟合的残差大小和某一子样本改变物理推断的程度需要分别检验。</p>
+<p><strong>可借鉴之处</strong>：先用留出样本的预测分布检验共享参数，再以留一整组的对数预测密度评估模型。每次都对训练样本重新拟合，并平均后验抽样下对整组留出数据的预测。剔除 LRG 后，两模型的预测分数没有明显区别。X 射线气体质量分数全程只作外部预测检验。</p>
+<p><strong>局限与关注点</strong>：幅度不足也可能涉及速度重建归一化、晕占据和 LRG 宿主选择。发射线样本的角尺度裁切对基准结果影响小，但它的平均晕质量与卫星比例协方差尚未传播，两种模型也没有覆盖反馈模型族的不确定性。</p>
+<p><strong>图 3</strong></p>
+<p><img alt="图 3（原图第1面板）" src="../assets/figures/2026-12-09/2612.12200/S4.F3-1.png" /></p>
+<p><img alt="图 3（原图第2面板）" src="../assets/figures/2026-12-09/2612.12200/S4.F3-2.svg" /></p>
+<p>图注：将快速射电暴色散量或一个星系 kSZ 样本留出，用其余样本预测。原图第一面板是 S19 模型，第二面板是 S25 模型。由左至右依次为色散量—红移样本、亮星系、明亮红星系和发射线星系。第一列横轴为源红移，其余横轴为补偿孔径半径（角分），各纵轴除以本样本单独拟合的中位剖面。方块和误差棒为数据和总协方差给出的误差。曲线、色带分别表示预测中位数和 68% 可信区间，青色和灰色分别表示条件样本含有和不含明亮红星系。</p>
+<p><strong>怎么看这张图</strong>：重点看第三列 LRG。小孔径的灰色预测在数据上方，表示其他探针预期的内区电子动量信号更强。水平线是各样本自己的拟合基准，比较预言与数据时还须看误差棒及整条剖面的预测 p 值。 同图用两套模型展示留出样本的具体偏差和不确定性。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.12200v1/held_out_prediction_S19.png；https://arxiv.org/html/2612.12200v1/held_out_prediction_S25.svg</p>
+<h3 id="6-multi-phase-gas-emission-in-cool-core-clusters-evidence-for-cosmic-ray-dominated-cool-cores">6. Multi-Phase Gas Emission in Cool Core Clusters: Evidence for Cosmic Ray-Dominated Cool Cores</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.12048</li>
+<li>作者：Philip F. Hopkins, Emily M. Silich, Jack Sayers, Sam B. Ponnada, Isabel S. Sands</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 8/10，final 8.35/10</li>
+<li>推荐理由：将老年宇宙线晕假说延伸到冷核多相气体，用低能宇宙线的大穿透柱深解释深层电离并联系浮力和冷却流。原摘要缺少独立宇宙线压强与电离谱的鉴别，需检查模型对谱线数据和竞争热源的区分能力。</li>
+</ul>
+<p><strong>中文题目</strong>：英仙座星系团冷核的深层电离能否由宇宙线维持</p>
+<p><strong>问题、方法与结论</strong>：英仙座星系团中心的冷原子气体和分子气体在很深的气体柱内仍有明显激发。作者比较两种球对称稳态背景，一种把软 X 射线视为热辐射并采用银河系局部水平的宇宙线背景，另一种允许中心射电星系注入的老年宇宙线轻子晕通过逆康普顿散射贡献软 X 射线。计算表明热电子主要电离薄外层，宇宙线在约 $10^{24}$–$10^{25}\,\mathrm{cm^{-2}}$ 的深柱内仍能沉积能量。后者与原子线和暖分子氢的推断电离率较为吻合，也允许不同热压的冷相共存。</p>
+<p><strong>意义与贡献</strong>：该模型把同一批粒子的两种作用联系起来。连续谱中的逆康普顿份额会改变从 X 射线反演的热气体密度，深入云内的宇宙线则改变冷气体的离化和加热。若只让热电子照射表皮，作者估计要以很快的循环把气体从受遮蔽深层搬到外层，才能维持多条谱线所指示的激发。</p>
+<p><strong>可借鉴之处</strong>：可以把可观测的线比、电离率和柱密度画在同一张图上，再比较不同粒子谱的衰减曲线。这样可用热电子能否抵达谱线所在的深度来检验机制，并进一步用独立压强测量校对由同一模型推得的宇宙线支撑。</p>
+<p><strong>局限与关注点</strong>：两条曲线是两套参照模型，宇宙线谱及输运采用前作的拟合，多个观测电离率依赖谱线反演。热辐射占优且存在更强宇宙线背景的中间情形仍有检验空间。分辨的软 X 射线谱、独立热压或电子柱密度及低频射电可检验假说，深层电离的一致性只给出间接支持。</p>
+<p><strong>图 5</strong></p>
+<p><img alt="图 5（原图第1面板）" src="../assets/figures/2026-12-09/2612.12048/S3.F5-1.svg" /></p>
+<p><img alt="图 5（原图第2面板）" src="../assets/figures/2026-12-09/2612.12048/S3.F5-2.svg" /></p>
+<p>图注：距团心 25 kpc 处，模型预测的电离率随云内氢柱密度变化。左为无宇宙线逆康普顿情形，右为宇宙线晕情形。横轴为柱密度的十进对数（每平方厘米），纵轴为电离率的十进对数（每秒）。橙或红曲线为热气体电子，右图蓝色为宇宙线，细线为其他宇宙线晕模型。彩色区域标出各冷暖相的柱密度和有估计时的电离率，浅蓝带为形成分子气体的最低柱密度。</p>
+<p><strong>怎么看这张图</strong>：比较约 $10^{22}\,\mathrm{cm^{-2}}$ 右侧，热电子路径已陡降，宇宙线曲线仍穿过暖分子氢和冷原子线所对应的区域。冷中性氢和冷 CO 的色带主要表达柱深范围。 直接对应不同粒子能否到达发射谱线的深层。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.12048v1/onion_vs_obs_noCRIC.svg；https://arxiv.org/html/2612.12048v1/onion_vs_obs_wCRIC.svg</p>
+<h3 id="7-late-radio-flares-from-tidal-disruption-jets-as-probes-of-magnetized-disks-and-black-hole-spin">7. Late Radio Flares from Tidal Disruption Jets as Probes of Magnetized Disks and Black Hole Spin</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.13000</li>
+<li>作者：Rin Oikawa, Yuri Sato</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 8/10，final 8.35/10</li>
+<li>推荐理由：用磁阻塞盘的 Blandford–Znajek 喷流解释潮汐瓦解晚期射电耀发，提出约千秒磁通爆发可作同步检验，并对 AT2019teq 示范自旋下限。下限依赖喷流、辐射和盘态解释，存在竞争来源模型。</li>
+</ul>
+<p><strong>中文题目</strong>：潮汐瓦解事件的晚期射电耀发能否揭示黑洞磁通与自旋</p>
+<p><strong>问题、方法与结论</strong>：作者选取 13 个在发现约 400 天后达到晚期射电峰、有黑洞质量估计的潮汐瓦解事件，检验厚吸积流状态下由 Blandford–Znajek 机制供能的延迟喷流。对喷流内部耗散和外激波两种同步辐射模型，基准自旋与吸积率下，用约 30–90 的无量纲地平线磁通可覆盖观测的射电峰值。若进入磁阻塞盘状态，作者预计磁重联驱动的磁通抛出可伴随千秒量级的多波段耀发。</p>
+<p><strong>意义与贡献</strong>：射电峰值的强度由磁通、自旋和辐射效率共同决定，单独使用它时多种组合都可成立。磁通达到爆发门槛又对应一条随自旋变化的条件。作者将这两条条件合用，对 AT 2019teq 得到约 $a\gtrsim0.5$ 的示例下限。</p>
+<p><strong>可借鉴之处</strong>：在已有晚期射电监测的阶段加入高时间分辨率 X 射线观测，可以检验重联闪耀的持续时间、间隔和亮度是否与吸积状态转变一致。射电甚长基线成像若能分辨外流，也有助于区分内部耗散和外激波的发射位置。</p>
+<p><strong>局限与关注点</strong>：AT 2019teq 的千秒准周期特征是试探性证据，自旋下限取决于该特征的磁通爆发归因及给定吸积速度、磁几何和射电转换效率。两种同步辐射模型均可重现样本量级，现有峰值本身也不能排除其他迟发成分。预测的高能谱与真实短闪耀可达灵敏度仍需用匹配曝光核对。</p>
+<p><strong>图 4</strong></p>
+<p><img alt="图 4" src="../assets/figures/2026-12-09/2612.13000/S4.F4-1.png" /></p>
+<p>图注：AT 2019teq 的自旋约束示例。横轴为无量纲黑洞自旋，纵轴为无量纲地平线磁通。灰带是吸积速度为光速 0.1–0.2 倍时磁通爆发允许区域。上图红色为内部喷流耗散能复现射电光度的区域，采用 $f_{\rm rad}\lesssim1$。下图绿色为外激波情形，采用 $f_{\rm radio}\lesssim10^{-4}$。</p>
+<p><strong>怎么看这张图</strong>：从低自旋往右找有色区域和灰带开始相交的位置。下限由耀发解释、转换效率和爆发门槛共同决定，因而会随着灰带或色带的移动而改变。 显示射电条件与磁通爆发条件怎样共同限制自旋。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.13000v1/TDE_spin.png</p>
+<h3 id="8-the-efficiency-of-energy-release-in-super-eddington-accretion-flows">8. The efficiency of energy release in super-Eddington accretion flows</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.12942</li>
+<li>作者：Xiao-Hong Yang, Zhe-hong You, De-Fu Bu</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 8/10，importance 7/10，relevance 7/10，final 8.30/10</li>
+<li>推荐理由：在超宽吸积率范围的辐射流体模拟中量化风内光子俘获、热辐射与动能分配对薄厚盘反馈估计的影响。效率平台约 0.003 只在所用模型成立，磁场、广义相对论与辐射输运简化限制其定量普适性。</li>
+</ul>
+<p><strong>中文题目</strong>：极端超爱丁顿吸积中，风如何重新分配辐射与动能</p>
+<p><strong>问题、方法与结论</strong>：作者用二维轴对称辐射流体模拟追踪十太阳质量黑洞周围的吸积与风，五组实际入洞率约为爱丁顿率的 40 倍至 2 万倍。流量低于约 250 倍时，模拟的辐射比苗条盘预言弱。超过约 4000 倍时趋势反向，作者解释为厚风夹带部分盘内产生的光子向外传播，待光学深度下降后才扩散逃逸。在大半径，最高吸积率的风以动能为主。约 260 倍及以上的模拟中，辐射加风动能约占入洞静质量能的 0.3%。</p>
+<p><strong>意义与贡献</strong>：超临界盘用光子俘获解释辐射增亮缓慢，但俘获的结果还取决于气体流向。入流会把辐射带向黑洞，出流可以搬运辐射并在较低光深处释放，也可以在加速中取得动能。因此以辐射推断黑洞生长或环境得到的反馈时，需追踪风中的能量通道。</p>
+<p><strong>可借鉴之处</strong>：作者在模拟中分别记录辐射扩散、辐射的平流搬运和风动能，并沿半径比较它们。这个能量核算可用于判别两个模型的分歧来自盘内产热、光子逃逸还是对风的做功。归一时须用内边界入洞质量率，外部注入率因大量失质量而高得多。</p>
+<p><strong>局限与关注点</strong>：模型采用流量限制扩散、灰不透明度、伪牛顿引力和黏性处方，省略真实磁流体湍流和磁浮力。当辐射转向自由传播时，闭合近似也会影响角分布。最高吸积率附近的趋势由少量计算点给出，分辨率对照只覆盖 R2，因此应把 0.3% 及约 4000 倍交叉处用于量级比较。</p>
+<p><strong>图 6</strong></p>
+<p><img alt="图 6（原图第1面板）" src="../assets/figures/2026-12-09/2612.12942/S3.F6-1.png" /></p>
+<p><img alt="图 6（原图第2面板）" src="../assets/figures/2026-12-09/2612.12942/S3.F6-2.png" /></p>
+<p>图注：左为能量流率，按爱丁顿光度归一，右为除以入洞静质量能流率后的无量纲效率。横轴均为黑洞吸积率与爱丁顿吸积率之比。红方块为辐射，蓝空心圆为动能，黑三角为两者之和，黑虚线给出苗条盘的辐射预测。</p>
+<p><strong>怎么看这张图</strong>：左图最高吸积率的蓝圈靠近黑三角，显示动能主导。右图同时显示红方块随吸积率增大而下移、黑三角近水平。平台指总释放效率，对照虚线只描述辐射。 以同样的入洞率坐标对照能量组成、量级和效率。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.12942v1/figs/fig4_Lkin_Mdot.png；https://arxiv.org/html/2612.12942v1/figs/fig4_Lkinefficiency.png</p>
+<h3 id="9-constraining-einstein-scalar-gauss-bonnet-with-population-inference-and-single-events">9. Constraining Einstein scalar Gauss Bonnet with Population Inference and Single Events</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.13577</li>
+<li>作者：Shaun Swain, Geraint Pratten</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 8/10，importance 8/10，relevance 6/10，final 8.30/10</li>
+<li>推荐理由：理论专用波形以共同EsGB耦合关联多阶相位修正，比较群体后验预测与直接的普适常数约束。GW250114的单阶映射可越出弱耦合有效域；GW190814作为双黑洞加入会收紧群体预测上界，同时使群体弱耦合诊断越界。</li>
+</ul>
+<p><strong>中文题目</strong>：用双黑洞群体验证高阶引力波相位对 EsGB 耦合的约束</p>
+<p><strong>问题、方法与结论</strong>：在平移对称的爱因斯坦–标量–高斯–博内引力（EsGB）中，额外标量辐射会改变双黑洞绕转的相位演化。同一耦合 $\sqrt{\alpha}$ 与每个系统的质量、自旋共同决定多个后牛顿阶的修正。作者对 GWTC-4.0 选定并合事例联合拟合相位，纳入已知至 1.5 阶及部分的 2 阶修正。以 O3 和 O4a、含质量自旋分布及选择效应的主模型为例，允许事件间有分布宽度时，新事例的后验预测 90% 上界为 1.69 km。预先假定所有事件共享同一常数时，对耦合直接约束为 1.15 km。高信噪比事件 GW250114 的多阶联合直接上界为 8.85 km。</p>
+<p><strong>意义与贡献</strong>：GW250114 接近等质量、低自旋，标量偶极减弱，因此单阶 −1PN 的通用相位限制很难转化为 EsGB 耦合限制。多个高阶项由物理理论相关联，联合拟合得到的结果反而是群体样本对该理论更敏感。这个比较说明信号强度之外，源参数和理论对各阶的响应也决定检验能力。</p>
+<p><strong>可借鉴之处</strong>：可借鉴的做法是把弱耦合有效性放进诊断，同时传播耦合和较小成员质量的不确定度。论文的单事件与群体诊断都使用无量纲弱耦合量，群体取逐次抽样中最小的次级质量。另把“下一事件的预测区间”和“普适常数的后验”分读，才能把先验假设与真正的数据收紧区分开。</p>
+<p><strong>局限与关注点</strong>：若把 GW190814 的次级天体当成低质量黑洞并放宽质量先验下限，预测上界从 1.69 降到 1.34 km，弱耦合量的 90% 上界却升到 0.811，超过 0.5 判据。主模型的探测选择函数借用广义相对论注入实验，波形系统差异及缺失的完整 2 阶修正仍影响该结果的适用范围。</p>
+<p><strong>图 5</strong></p>
+<p><img alt="图 5" src="../assets/figures/2026-12-09/2612.13577/S6.F5-1.svg" /></p>
+<p>图注：蓝线为含天体物理和选择效应的 O3 与 O4a 分层后验预测，红线为 O1 至 O4a 分层后验预测，黑线为 O1 至 O4a 共同耦合的似然乘积后验，橙线为 GW250114 的多阶后验。横轴为耦合长度（km），纵轴为概率密度，各色实竖线为对应的 90% 上界。</p>
+<p><strong>怎么看这张图</strong>：群体约束的高耦合尾部比 GW250114 短，蓝线的临界值是 1.69 km，橙线是 8.85 km。两条分层曲线给下一事件做预测，似然乘积和单事件分别在其假设下约束共同耦合。 以原图图例和表2核对蓝线为 EsGB+Astro。正文图注左侧对该蓝线的简写略去了天体物理模型。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.13577v1/ppd_alpha_v_GW250114.svg</p>
+<h3 id="10-constraining-jet-parameters-in-m87-with-multi-frequency-very-long-baseline-interferometry-images">10. Constraining jet parameters in M87 with multi-frequency very long baseline interferometry images</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.11939</li>
+<li>作者：Hendrik Mueller, Saurabh, Maciek Wielgus, Sebastiano von Fellenberg, Andrei Lobanov</li>
+<li>公告 / 来源日期：2026-12-09</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 7/10，final 8.00/10</li>
+<li>推荐理由：联合 22–230 GHz 喷流宽度、反喷流比与阴影等观测，在七维模型扫描中把视发射层限制到热的抛物线鞘层及约 1.5 的洛伦兹因子。结论限于稳态轴对称模型和多历元拼接，极端自旋排除依赖合并阴影约束。</li>
+</ul>
+<p><strong>中文题目</strong>：四个射电频段共同约束 M87 喷流的发射鞘层</p>
+<p><strong>问题、方法与结论</strong>：M87 的 230 GHz 视界尺度环与 22–86 GHz 可分辨喷流之间，仍有一段难以直接成像的内区。作者对 Kerr 黑洞周围的半解析吸积流和双侧喷流做广义相对论同步辐射射线追踪，扫描七个参数，用喷流横宽、EHT 中等基线上的延展发射上限、毫米总流量、紧致环数据及喷流与反喷流的通量比分步筛选。全部条件共同偏好近抛物面准直、约 44°–48° 的模型开角和体洛伦兹因子约 1.5 的热、低密度发射鞘层。</p>
+<p><strong>意义与贡献</strong>：横宽随离核距离的变化主要约束外形，进退两侧的相对亮度主要约束视线方向上的多普勒增亮。联合后可剔除能单独拟合宽度、却会把反喷流压得过暗或使其过亮的参数，给讨论 M87 高能辐射起点时提供一套有观测约束的内区几何。</p>
+<p><strong>可借鉴之处</strong>：稀疏基线也能参与建模。先用长基线构造与紧致环相容的图像，再利用中等基线可见度振幅的最大剩余量限制未分辨喷流，最后检验预测图像是否触碰该上限。跨频率分析还应保留各项宽度和通量测量的离核范围，以免把不同空间尺度的参数混为一谈。</p>
+<p><strong>局限与关注点</strong>：结果针对模型中的辐射鞘层，图中通过比例由采样网格和筛选规则定义。固定速度和视角、纯环向磁场、固定电子分布及多历元拼接会影响剩余区间。吸积湍流、喷流加速和更快的暗脊未被此模型直接检验。摘要列出亮度不对称，正文 §2.1 明说未用该量打分，因此极端自旋的排除只应在所用紧致环和喷流条件下理解。</p>
+<p><strong>图 6</strong></p>
+<p><img alt="图 6" src="../assets/figures/2026-12-09/2612.11939/S4.F6-1.png" /></p>
+<p>图注：七个模型参数取不同值时的模型通过比例。横轴依次为自旋、准直指数、外侧开角（度）、喷流基部密度（每立方厘米）、温度（以 $10^{11}$ K 计）、温度下降指数与体洛伦兹因子，纵轴为通过比例。绿、蓝、红、黑逐次加入 22–86 GHz 喷流、230 GHz 喷流、黑洞阴影和喷流与反喷流通量比的约束。</p>
+<p><strong>怎么看这张图</strong>：先比较 (b)、(c) 的绿色高柱，再看 (g) 加入反喷流后留下的黑色格点。几何窗口先由宽度确定，速度窗口在亮度比加入后大幅收缩。 同图展示逐项约束的筛选作用，比例是参数网格统计。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.11939v1/Figures/all_parameters.png</p>
+<h2 id="_22">说明</h2>
+<p>评分由 LLM 给出初评，再由本地阈值策略过滤；IACT、TeV 伽马射线和高能中微子天文学按重点方向处理。</p>
+    </main>
+  </div>
+</body>
+</html>
