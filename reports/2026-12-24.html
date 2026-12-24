@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天文论文日报 2026-12-24</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #eef3fb;
+      --panel: #ffffff;
+      --panel-soft: #f8fbff;
+      --text: #172033;
+      --muted: #65758b;
+      --line: #dce6f2;
+      --blue: #2563eb;
+      --blue-dark: #1e40af;
+      --cyan: #0891b2;
+      --amber: #d97706;
+      --shadow: 0 18px 50px rgba(30, 64, 175, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.16), transparent 32rem),
+        radial-gradient(circle at top right, rgba(8, 145, 178, 0.12), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    a { color: var(--blue); text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; word-break: break-word; }
+    a:hover { color: var(--blue-dark); }
+    .page { max-width: 1080px; margin: 0 auto; padding: 32px 18px 56px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, #12213f 0%, #1d4ed8 52%, #0891b2 100%);
+      color: #fff;
+      box-shadow: var(--shadow);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -150px auto;
+      width: 320px;
+      height: 320px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .report-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 18px 0 0; }
+    .report-nav a,
+    .report-nav span { flex: 1; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, 0.86); box-shadow: 0 10px 24px rgba(30, 64, 175, 0.08); text-decoration: none; font-weight: 700; }
+    .report-nav .home { text-align: center; }
+    .report-nav .next { text-align: right; }
+    .report-nav span { color: var(--muted); background: rgba(248, 251, 255, 0.78); }
+    .eyebrow { margin: 0 0 10px; color: rgba(255, 255, 255, 0.78); font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 { position: relative; margin: 0; max-width: 760px; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
+    .subtitle { position: relative; max-width: 760px; margin: 16px 0 0; color: rgba(255, 255, 255, 0.86); font-size: 1.05rem; }
+    main {
+      margin-top: 22px;
+      padding: 28px;
+      border: 1px solid rgba(220, 230, 242, 0.9);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+    main > p:first-child,
+    main > p:nth-child(2) { color: var(--muted); }
+    h2 {
+      margin: 2.4rem 0 1rem;
+      padding: 0.8rem 1rem;
+      border: 1px solid var(--line);
+      border-left: 6px solid var(--blue);
+      border-radius: 16px;
+      background: linear-gradient(90deg, #eff6ff, #ffffff);
+      font-size: 1.45rem;
+      line-height: 1.35;
+    }
+    h2:first-child { margin-top: 0; }
+    h3 {
+      margin: 2rem 0 1rem;
+      padding: 1.15rem 1.25rem;
+      border: 1px solid #bfdbfe;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #f8fbff, #eef6ff);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.08);
+      font-size: 1.18rem;
+      line-height: 1.45;
+    }
+    h4 { margin: 1.25rem 0 0.5rem; color: #0f3b7a; font-size: 1.02rem; }
+    ul, ol { padding-left: 1.35rem; }
+    li { margin: 0.3rem 0; }
+    main > ul {
+      padding: 1rem 1.2rem 1rem 2.2rem;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel-soft);
+    }
+    strong { color: #0f2f5f; }
+    blockquote {
+      margin: 1rem 0;
+      padding: 0.9rem 1rem;
+      border: 1px solid #fed7aa;
+      border-left: 5px solid #f97316;
+      border-radius: 12px;
+      background: #fff7ed;
+      color: #7c2d12;
+    }
+    code { background: #eaf1fb; padding: 0.12rem 0.3rem; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; overflow: hidden; border-radius: 12px; }
+    th, td { padding: 0.75rem; border: 1px solid var(--line); vertical-align: top; }
+    th { background: #eff6ff; }
+    mjx-container { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: 0.25rem 0; }
+    .math-display { margin: 1rem 0; overflow-x: auto; padding: 0.75rem 1rem; border: 1px solid #dbeafe; border-radius: 14px; background: #f8fbff; }
+    main p { overflow-wrap: anywhere; }
+    main img { max-width: 100%; height: auto; display: block; margin: 1rem auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 24px rgba(15, 47, 95, 0.12); }
+    main img[src$=".svg"] { width: min(100%, 650px); }
+    details.paper-detail {
+      margin: 1.25rem 0 1.9rem;
+      border: 1px solid #b9d7ff;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #fbfdff, #f3f8ff);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.08);
+      overflow: hidden;
+    }
+    details.paper-detail[open] { border-color: #60a5fa; }
+    details.paper-detail > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 1rem 1.15rem;
+      background: linear-gradient(90deg, #dbeafe, #ecfeff);
+      color: #173b73;
+      font-weight: 800;
+    }
+    details.paper-detail > summary::-webkit-details-marker { display: none; }
+    details.paper-detail summary::before { content: "展开"; display: inline-block; margin-right: 0.65rem; padding: 0.12rem 0.5rem; border-radius: 999px; background: #2563eb; color: #fff; font-size: 0.78rem; }
+    details.paper-detail[open] summary::before { content: "收起"; background: #0891b2; }
+    details.paper-detail > *:not(summary) { margin-left: 1.15rem; margin-right: 1.15rem; }
+    details.paper-detail > :last-child { margin-bottom: 1.2rem; }
+    details.paper-detail h4 {
+      margin-top: 1.15rem;
+      padding-top: 1rem;
+      border-top: 1px dashed #bfdbfe;
+    }
+    details.paper-subdetail {
+      margin: 1rem 1.15rem 1.35rem;
+      border: 1px solid #d8e8ff;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.72);
+      overflow: hidden;
+    }
+    details.paper-subdetail[open] { border-color: #93c5fd; }
+    details.paper-subdetail > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 0.75rem 0.9rem;
+      background: #f1f7ff;
+      color: #234d83;
+      font-weight: 750;
+    }
+    details.paper-subdetail > summary::-webkit-details-marker { display: none; }
+    details.paper-detail details.paper-subdetail > summary::before { content: "展开"; display: inline-block; margin-right: 0.55rem; padding: 0.08rem 0.42rem; border-radius: 999px; background: #64748b; color: #fff; font-size: 0.74rem; }
+    details.paper-detail details.paper-subdetail[open] > summary::before { content: "收起"; background: #2563eb; }
+    details.paper-subdetail > *:not(summary) { margin-left: 0.95rem; margin-right: 0.95rem; }
+    details.paper-subdetail > :last-child { margin-bottom: 1rem; }
+    @media (max-width: 720px) {
+      .page { padding: 18px 10px 36px; }
+      .hero { padding: 24px 20px; border-radius: 22px; }
+      .report-nav { flex-direction: column; }
+      .report-nav .home { text-align: left; }
+      .report-nav .next { text-align: left; }
+      main { padding: 18px 14px; border-radius: 20px; }
+      h2 { font-size: 1.25rem; }
+      h3 { font-size: 1.05rem; }
+    }
+  </style>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="eyebrow">Astro Daily</p>
+      <h1>天文论文日报 2026-12-24</h1>
+      <p class="subtitle">面向天文与物理专业读者的每日论文筛选、中文解读与延伸阅读。</p>
+    </header>
+    <!-- REPORT_NAV_START -->
+    <nav class="report-nav" aria-label="日报前后导航" data-report-date="2026-12-24">
+      <a class="previous" href="2026-12-23.html">← 上一期：2026-12-23</a>
+      <a class="home" href="../index.html">⌂ 返回主页</a>
+      <span class="next">没有更新的报告 →</span>
+    </nav>
+    <!-- REPORT_NAV_END -->
+    <main>
+      <p>生成时间：2026-12-24T17:25:03+08:00<br />
+今日保留论文数：9<br />
+内容构成：今日新文 9 篇；补充推荐 0 篇；经典旧文精读 0 篇<br />
+阅读分层：重点精读 0 篇；相关简报 9 篇。精读依据科学贡献筛选，简报保留方法、结论及局限。</p>
+<h2 id="_1">相关简报</h2>
+<h3 id="1-neutrinos-from-magnetized-seyfert-coronae-probing-magnetic-reconnection-with-icecube">1. Neutrinos from magnetized Seyfert coronae: Probing magnetic reconnection with IceCube</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.39446</li>
+<li>作者：Jose Maria Sanchez Zaballa, Despina Karavola, Alessandra Azzollini, Damiano Fiorillo, Maria Petropoulou, Georgios Vasilopoulos, Annette Bremer, Sara Buson</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 10/10，final 9.05/10</li>
+<li>推荐理由：将82个Seyfert目标的物理重联谱经公开IceCube响应前向模拟，以回收和非回收共同限制群体磁化度；保留零事例后，高磁化度10^5/10^6成分的作者2σ近似上限约17%/12%。这是有用的模型内人口约束，未产生显著群体超额（试验校正p=0.063）；NGC 1068基准模板失配，需调亮冕并改变质子谱才能相容。既有重联模型和2008–2018公开数据均非新增独立证据，固定源输入及比例边界的渐近似然限制结论普适性，保留相关简报。</li>
+</ul>
+<p><strong>中文题目</strong>：Seyfert日冕的磁重联中微子：非探测限制高磁化度源的比例</p>
+<p><strong>问题、方法与结论</strong>：作者按本征X射线亮度选出BASS DR2北天82个Seyfert目标，把磁重联日冕预言谱与2008–2018年IceCube公开响应卷积，模拟每源能否在空间检验中被回收。NGC 1068作为建模原型不参加群体检验。实际有5个目标落入候选热点簇，但群体扫描校正后概率为0.063，未形成显著总体超额；这些候选也不是5个确认的中微子源。</p>
+<p><strong>意义与贡献</strong>：新增价值是让非探测也约束加速环境。质子磁化度$\sigma_p$衡量磁能相对上游质子静能，并控制加速谱折断；若82源全有$\sigma_p=10^5$或$10^6$，模型预言回收数远多于实际，因而不被允许。$10^3$、$10^4$则与数据相容。这约束指定重联模板的群体普遍性，没有证明重联就是中微子机制。</p>
+<p><strong>可借鉴之处</strong>：可借鉴逐源物理谱前向注入、再把各源不同回收率合成计数检验的做法。作者先限定至少注入一个信号，再补回零信号的概率；采用后者时，混合族群中$10^5$和$10^6$磁化度成分的上限约17%和12%（作者标为$2\sigma$），比摘要的15%和9%更保守，不能混用两种注入口径。</p>
+<p><strong>局限与关注点</strong>：NGC 1068的基准模型不能同时再现事例数和软谱，调亮日冕并采用更陡、装载更高的质子谱后，低磁化度才可相容。族群上限依赖固定X射线光度、黑洞质量、质子模板及源间独立性；比例边界使用渐近轮廓似然，未见专门覆盖率校准。既有日冕重联模型与公开数据重析早已有之，本篇应作为条件性人口约束阅读，后续需更新事件样本和源参数误差传播。</p>
+<p><strong>图4</strong></p>
+<p><img alt="图4" src="../assets/figures/2026-12-24/2612.39446/S4.F4-complete.png" /></p>
+<p>图注：82个样本源在不同模型下的回收源数分布。横轴$n$为位于保留热点簇轮廓内的源数，纵轴$P(D=n)$为该源数的概率。灰线为纯背景，蓝、橙、绿、红线依次为全体源共同具有$\sigma_p=10^3$、$10^4$、$10^5$、$10^6$时的泊松二项分布。黑色竖虚线标出实际数据中回收的$D=5$个目标。</p>
+<p><strong>怎么看这张图</strong>：高磁化度的绿色和红色分布远在5的右侧，展示共用高磁化度模板为何预言过多回收。这里的回收是空间分析规则，不是确认发现；图示采用至少注入一事例的条件模拟，正文表2另补回零事例。17%/12%的无条件混合占比来自后续检验，不能直接从这张图读出。 一张图直接展示本篇核心证据：已回收与未回收的源数共同约束重联模板的群体普遍性；保留完整坐标、概率和全部模型图例。</p>
+<p>来源与置信度：arXiv original PDF figure；source PDF full-frame visually verified；https://arxiv.org/pdf/2612.39446</p>
+<h3 id="2-diffuse-galactic-gamma-ray-and-neutrino-emission-in-a-model-with-slow-cosmic-ray-diffusion-in-the-galactic-disk">2. Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.39605</li>
+<li>作者：Z. F. Zhu, S. Koldobskiy, M. Kachelrieß, A. Neronov, D. Semikoz</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 10/10，final 9.05/10</li>
+<li>推荐理由：在薄盘慢扩散框架中，用统一平均CR谱拟合内外银盘伽马数据，给出0.13PV折断并预测与IceCube模板通量相容的全味中微子；增量是具体成分/谱约束，非首次局域谱不代表全局。电子10TeV截止约束松后固定，未分辨源不必需和中微子10TeV弯折均为模型条件结论。</li>
+</ul>
+<p><strong>中文题目</strong>：不用局域宇宙线谱硬套全银河：弥散伽马拟合与中微子预言</p>
+<p><strong>问题、方法与结论</strong>：地球附近少数近期源可能主导局域宇宙线，使其能谱不能直接代表全银河。作者在薄盘慢扩散、晕内快扩散的框架中，以统一的平均刚度折断谱、四种径向分布和气体/光场计算强子伽马、电子辐射及中微子。拟合内外银盘的Fermi-LAT与LHAASO弥散谱，得到折断前后指数2.63±0.02、3.09±0.12及折断刚度0.13±0.03 PV；联合拟合χ²=87.7/76。随后预言的全味中微子通量与IceCube已发表估计相容，并非重新进行中微子事件级联合拟合。</p>
+<p><strong>意义与贡献</strong>：局域谱不代表平均银河谱已有理论基础；这里的增量是把它落实为可比较的伽马成分及中微子预言。在本模型中，提高平均强子谱和电子IC贡献可以减少额外未分辨源成分的需求，但不等于观测排除了这类源；近源宇宙线本来就被计入所定义的平均人口。</p>
+<p><strong>可借鉴之处</strong>：可借鉴的是统一源掩膜、天区、核增强因子和电子成分后再比较多信使。LHAASO掩膜外推采用Planck尘埃模板比例，源通量又由总量减估计弥散量定义，二者不能当成独立测量重复约束。对LACT，源与弥散背景应在匹配响应下共同检验。</p>
+<p><strong>局限与关注点</strong>：模型固定盘/晕扩散系数比100、尺度150 pc/3 kpc，并采用全盘统一谱；电子截止能量约10 TeV约束较松，后续被固定。平滑参数撞到下界，核增强因子和径向分布影响归一，150°–210°经度还见偏离。约10 TeV的中微子折断是待检验预言，不能把现有模板通量相容当作独立发现或慢扩散的唯一证明。</p>
+<p><strong>图3</strong></p>
+<p><img alt="图3" src="../assets/figures/2026-12-24/2612.39605/S4.F3-complete.png" /></p>
+<p>图注：内银河（上）与外银河（下）的伽马能谱及成分。横轴为伽马能量Eγ（GeV），纵轴为Eγ²乘微分强度（GeV cm⁻² s⁻¹ sr⁻¹）。圆点为Fermi-LAT，方点为LHAASO；灰/黑数据为总量，红数据为源掩膜后的弥散量。黑线为总模型，蓝/红线及阴影分别为未掩膜/掩膜后的弥散模型，棕色为源贡献；绿色为IC、黄色为电子轫致辐射（虚线掩膜、实线未掩膜），品红为π⁰分量，紫色为各向同性背景。误差棒和模型不确定带按原图保留。</p>
+<p><strong>怎么看这张图</strong>：先看同一种掩膜的红数据与红模型，再比较两天区的电子与强子成分。可接受的谱拟合说明本组假设可行；图中源通量的构造和尘埃掩膜修正仍有模型依赖，不能据此排除未分辨源族。 同时展示真正拟合的数据、两天区与主要辐射成分。</p>
+<p>来源与置信度：arXiv original PDF figure；source PDF full-frame visually verified；https://arxiv.org/pdf/2612.39605</p>
+<p><strong>图6</strong></p>
+<p><img alt="图6" src="../assets/figures/2026-12-24/2612.39605/S4.F6-complete.png" /></p>
+<p>图注：伽马拟合所预言的全味银河中微子强度。左为内银河|b|&lt;15°、|l|&lt;20°，右为全天；横轴能量（GeV），纵轴Eν²乘全味微分强度（GeV cm⁻² s⁻¹ sr⁻¹）。蓝线/蓝阴影为最佳模型及其不确定带；灰色线带为IceCube不同空间模板的通量估计，左图转换比例按图例保留。灰色模板共享观测，不能算多份独立探测。</p>
+<p><strong>怎么看这张图</strong>：蓝模型在约10 TeV附近弯折，而灰带来自既有模板下的通量估计。两者相容尚不检验这种折断形状，需要对事件及对应空间/能量响应重新拟合。 分开模型预言与已发表中微子模板结果，防止把对照误写为联合新发现。</p>
+<p>来源与置信度：arXiv original PDF figure；source PDF full-frame visually verified；https://arxiv.org/pdf/2612.39605</p>
+<h3 id="3-evidence-for-a-tev-halo-around-b061122-from-hawc-observations-of-the-ic-443-region">3. Evidence for a TeV Halo around B0611+22 from HAWC Observations of the IC 443 Region</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.37881</li>
+<li>作者：A. Andrés, E. Anita-Rangel, M. Araya, J.C. Arteaga-Velázquez, H.A. Ayala Solares, R. Babu, P. Bangale, A. Bernal</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 6/10，importance 7/10，relevance 10/10，final 8.75/10</li>
+<li>推荐理由：对既有HAWC J0615+2213及B0611+22晕假说，以3070天更新重建、Geminga/弥散背景联合建模和物理扩散模板替代先前尺寸量级估计；径向亮度相容并给出模型条件下的扩散与注入效率，为扩展源分析提供有用增量。前作已提出同一晕解释且曝光大量重叠，不能算新源发现；固定100 TeV截止与各向同性传播限制参数解释，Fermi上限和位置不同的LHAASO C1也不构成同一晕的独立确认。</li>
+</ul>
+<p><strong>中文题目</strong>：B0611+22周围的TeV晕候选：用物理扩散模型复核IC 443邻近扩展辐射</p>
+<p><strong>问题、方法与结论</strong>：作者重分析HAWC在2015–2024年的3070天数据，将IC 443点源、Geminga及银河弥散背景联合拟合，再用球对称电子扩散模型描述邻近扩展成分。相对二维高斯模型，晕模型的BIC改善30.1；径向亮度与模型相容。取距离3.5 kpc、电子截止100 TeV，拟合得到100 TeV处扩散系数约10²⁸ cm²/s、扩散半径56 pc，注入效率为17%±5%（统计误差）。</p>
+<p><strong>意义与贡献</strong>：这是既有HAWC J0615+2213的物理解释增量：2025年前作已发现扩展成分、提出B0611+22晕假说并估计慢扩散。本次以更新重建和联合空间—谱拟合替代尺寸量级估计，为晕候选提供更具体的参数与背景检验，仍未确证其身份。</p>
+<p><strong>可借鉴之处</strong>：可借鉴同时拟合邻近亮源与弥散背景，再比较气体模板、高斯及物理输运模板的流程。径向亮度检验给出χ²/自由度=10.2/8、p=0.25；另以2886天能量重建样本提取SED，将分箱方案差异计入系统误差，适合扩展源重叠分析。HI4PI气体模板拟合后仍有残差，说明所试气体分布不足以解释全部辐射；这项比较并未穷尽所有强子输运或未分辨源方案。</p>
+<p><strong>局限与关注点</strong>：扩散推断采用各向同性传播、3 μG磁场和给定自转演化；电子指数0.6±0.4与固定截止退化，截止变化未纳入表列系统误差，效率也依赖该假设。Fermi-LAT只有上限，相容不等于独立检出；LHAASO C1质心相差约0.8°，两者空间模板不同，不能直接视作同一晕的重复确认。极硬电子指数主要描述截止附近曲率，不宜直接解释为低能注入规律。背景建模与分箱选择主导部分系统包络，今后还需更高能形态和多波段限制来检验该身份。</p>
+<p><strong>图2</strong></p>
+<p><img alt="图2" src="../assets/figures/2026-12-24/2612.37881/S4.F2-complete.png" /></p>
+<p>图注：减去IC 443点源贡献后的源区天图。采用光子谱指数−2.5，左、右图分别以0.5°和1.0°平滑；坐标为赤经α和赤纬δ（度），颜色表示√TS，绿色等高线为3、4、5σ。右图叠加先前HAWC测量（点线）、LHAASO测量（虚线）及本次二维高斯结果（点划线）的位置与范围。新的高斯中心更接近脉冲星B0611+22。</p>
+<p><strong>怎么看这张图</strong>：先看两种平滑下，减去IC 443后仍保留的宽广辐射，再比较右图三个扩展分量的中心和范围。本次HAWC中心靠近B0611+22，但LHAASO C1并不重合；形态支持进一步检验晕模型，不能单凭位置接近认定脉冲星供能。 完整两面板直接展示邻近源分离、本次与既有测量的关系及空间混叠，支撑本文的模型增量和身份限制。</p>
+<p>来源与置信度：arXiv original PDF figure；source PDF full-frame visually verified；https://arxiv.org/pdf/2612.37881</p>
+<h3 id="4-binary-neutron-star-formation-channels-connecting-stellar-evolution-to-gravitational-wave-observations">4. Binary neutron star formation channels: connecting stellar evolution to gravitational-wave observations</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.38913</li>
+<li>作者：Mathieu Venet, Irina Dvorkin</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 6/10，importance 7/10，relevance 8/10，final 8.05/10</li>
+<li>推荐理由：沿用作者既有72组、20个金属丰度的COSMIC模拟，新增按演化事件顺序拆成六条子通道，并系统比较分通道并合率及其对共同包层、反冲与宇宙化学史的依赖；该细分有助于解释形成史的退化，但两类前身及总率退化已有先例，模型平均份额也不是观测通道概率，适合增量明确的相关简报。</li>
+</ul>
+<p><strong>中文题目</strong>：双中子星形成的六条子通道：共同包层与宇宙化学史怎样改变排序</p>
+<p><strong>问题、方法与结论</strong>：作者重分析此前发表的72组COSMIC双星演化模型，每组覆盖20个金属丰度，以十类标记记录稳定传质、共同包层和超新星的先后关系，归并出六条形成子通道。它们在模型网格中平均覆盖97.4%的双中子星及98.6%的可在哈勃时间内并合系统。较低质量前身主要靠晚期剥离、电子俘获爆发或较弱出生反冲避免解体；较高质量前身更依赖共同包层收紧轨道。</p>
+<p><strong>意义与贡献</strong>：新增部分是对既有两类前身进一步拆分，并把各子通道连接到形成效率和宇宙并合率。通过当前本地并合率区间筛选的模型主要由两条高质量通道贡献：H1在两次爆发之间经历单次共同包层，H2在首次爆发前经历双核共同包层。哪条更强随金属丰度随红移演化的假设改变，表明符合总率不等于辨明形成史。</p>
+<p><strong>可借鉴之处</strong>：可借鉴用少量物理事件及其时序编码模拟，而非只按初始质量分组；再分别计算通道形成效率、延迟时间，并与恒星形成史和金属丰度分布卷积。十类标记能增加或替换，但归组仍依赖所选规则。方法有既有事件标记分类先例，本研究的价值在于对这一网格作系统细分及比较，不是独立建立新观测样本。</p>
+<p><strong>局限与关注点</strong>：同一大类的子通道形成的中子星质量和轨道大幅重叠，不能把单个并合可靠地指派给某条路径。网格平均与占优模型比例把不同演化处方等权处理，并非观测推断的通道概率；匹配本地并合率也没有排除其它模型族。金属丰度特征、包层生存和爆发时序依赖修改版COSMIC的单星演化及反冲处方，需跨代码检验。未来射电脉冲星与引力波样本探测不同轨道区域，应连同各自选择效应共同分析。</p>
+<p><strong>图8</strong></p>
+<p><img alt="图8" src="../assets/figures/2026-12-24/2612.38913/A6.F8-1.png" /></p>
+<p>图注：双中子星宇宙并合率对金属丰度—红移关系的依赖。两面板固定共同包层效率alpha=0.5、KICKFLAG=2、QCFLAG=5、\(CE_KICKFLAG=2\)，仅改变金属丰度演化：左为Madau_pw解析积分处方，右为Linear处方。横轴为红移z，纵轴为并合率密度，单位Gpc⁻³ yr⁻¹，对数标度。H1与H2分别为橙、红曲线，低质量通道L1、L2为绿、蓝曲线（颜色按同文图4通道图例）；黑虚线为所有BNS总率，黑点线为六通道之和，低红移灰块为LVK率区间。Linear下本地H1、H2近乎相等，Madau_pw下H2比H1高超过50%；该模型中H2在较低金属丰度更强，Madau_pw也赋予形成系统较低的金属丰度。</p>
+<p><strong>怎么看这张图</strong>：两图只改变宇宙化学史，最左端H1/H2的相对高低随之变化，说明即使总率落在同一观测区间，形成路径排序仍可能改变。彩线是模拟通道贡献，不是从观测独立分解出的事件率；本图原件没有颜色图例，中文图注补充了同文图4已标明的对应关系。 控制其它演化参数后直观展示化学史与通道排序的退化，是本brief最直接的方法和局限证据。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.38913v1/plots/Merger_rates_Z_z.png</p>
+<h3 id="5-quark-matter-phase-boundary-propagation-in-neutron-star-mergers">5. Quark Matter Phase Boundary Propagation in Neutron Star Mergers</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.37996</li>
+<li>作者：Mark G. Alford, Liam Brodie, Alexander Haber, Jiazhen Shao</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 7/10，final 8.00/10</li>
+<li>推荐理由：在既有弱反应—扩散相变框架上，新增热并合条件下密度/温度的系统数值扫描、等温与绝热极限及解析近似，给出模型内约10²–10³ m/s的典型最大速率，为检验瞬时转化近似提供有用约束。有限相变速率与压驱界面耗散已有前作；当前仍是纯中子/无质量夸克、平面稳态缓燃模型，未含反向转化、有限热传导或完整并合动力学，不能将其直接写成引力波信号已被修正。</li>
+</ul>
+<p><strong>中文题目</strong>：核物质转为夸克物质有多快：热并合条件下的相界传播速率</p>
+<p><strong>问题、方法与结论</strong>：作者将纯中子物质与三味夸克物质之间的压驱相界近似为一维稳态平面，联立重子守恒、弱反应和奇异味扩散，分别求解等温与绝热极限，并选择有利于快速传播的边界条件。典型并合及超新星条件下，所得最大速度约为每秒数百至上千米；绝热示例在3.5倍核饱和密度、10 MeV时为189 m/s。它是特定微观模型中的速率估计，并非完整并合模拟。</p>
+<p><strong>意义与贡献</strong>：这一速度慢于常被假定的、随临界压力面即时移动的相界，提示毫秒动力学中的相组成可能近似冻结，而长寿命并合遗迹仍可能逐渐转化。有限速率和相变滞后耗散在2015年前作已有讨论；本次增加热条件下的参数扫描及热输运两极限比较，为模拟闭合提供具体约束。</p>
+<p><strong>可借鉴之处</strong>：可借鉴将边界速度作为本征值求解：固定入流状态，要求下游恢复味平衡，再用热力学允许的初始组成寻求最大速率。解析近似与数值等高线互相核对，有助于判断哪些温度、密度和压缩振幅下可使用冻结近似，而不是直接在计算中预设零速或无限速。</p>
+<p><strong>局限与关注点</strong>：模型采用单一核物态方程和无质量夸克袋模型，零温相变点人为设在三倍核饱和密度；只处理需要弱反应的缓燃支路。更高压力下保持原味组成的直接转化属于图外区域，不能套用慢速结论。电子、中微子辐射、有限热传导、反向相变及界面不稳定均未闭合；约一微米的振幅判据也依赖等温、小压缩等条件，尚不能据此给出真实引力波模式的统一阻尼量。</p>
+<p><strong>图7</strong></p>
+<p><img alt="图7" src="../assets/figures/2026-12-24/2612.37996/S5.F7-1.svg" /></p>
+<p>图注：绝热情况下，由完整数值解得到的相界最大传播速度（m/s）随入流中子物质重子密度和温度的变化。横轴为密度相对于核饱和密度$n_0$的比值，纵轴为温度（MeV）；设刚形成的夸克物质温度为0.1 MeV，零温临界密度为$3n_0$。白色带是本模型可存在移动界面的区域；左下蓝区不利于所假定的转化，右上米色区允许直接转为相同味组成的夸克物质，超出本文弱相互作用限速支路。等高线为50、100、200、500、1000、2000和5000 m/s；星号为图5剖面所用参数。</p>
+<p><strong>怎么看这张图</strong>：沿固定温度横向看，只有白色带内的速度才属于本文所求缓燃解；接近右侧边界时速度升高，并不意味着所有并合环境都遵循同一上限。星号处约189 m/s直观展示慢速，但该图没有包含界面不稳定、反向转化或真实热输运。 在一张图中同时呈现速度量级与两侧失效边界，直接支撑主结论及适用条件。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.37996v1/adiabatic_numerical_contour.svg</p>
+<h3 id="6-3d-mhd-simulations-of-rotating-and-magnetized-core-collapse-supernovae-with-the-gpu-accelerated-gamer-code">6. 3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.38160</li>
+<li>作者：He-Feng Hsieh, Inhyeok Song, Hsi-Yu Schive, Kuo-Chuan Pan</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 7/10，final 8.00/10</li>
+<li>推荐理由：同一40太阳质量前身星的17组三维MHD模拟对转动、初场和分辨率作具体对照，分辨出单位质量磁能的不同增长时段与磁反馈下的条件性引力波频率变化，有助于比较吸积、转动与磁场对原中子星演化的相对作用。近表面磁通积累已有前作；最快MRI仍未被最高250米网格充分解析，中微子泄漏、有效GR及单前身星限制外推，不能据此宣称普遍磁驱爆炸或真实网络中的引力波可探测性。</li>
+</ul>
+<p><strong>中文题目</strong>：GAMER三维超新星模拟：转动、磁通内流与两阶段磁能增长</p>
+<p><strong>问题、方法与结论</strong>：作者用GAMER计算同一颗40太阳质量前身星的17组三维磁流体模型，改变初始转动、磁场和网格，将演化跟踪至反弹后300毫秒。原中子星内单位质量磁能先在转动模型中更快增长，随后约70–120毫秒进入更陡增长段，作者将后者归因于增益区放大的磁场向内平流。多数模型约120毫秒后达到每克10¹⁶ erg量级；快速转动爆炸模型的增益区磁能约为湍流能的百分之一。</p>
+<p><strong>意义与贡献</strong>：近原中子星表面的磁通积累、平流和湍流扩散已有非转动模拟先例。本次通过转动与初场的对照，展示相似最终磁能可对应不同增长历史，并提出磁反馈可能改变原中子星结构及引力波振荡频率。该结果提供条件性机制诊断，没有建立普遍磁星形成规律或磁驱爆炸机制。</p>
+<p><strong>可借鉴之处</strong>：单位质量能量减少了持续吸积对总能比较的干扰；计算湍流能时还扣除平均径向流和平均方位转动，避免将有序转动当作湍流。分辨率与单、双精度对照显示，原中子星整体量和主要振荡较稳定，而激波复活与SASI变化更随机，适合作为数值稳健性分项报告的参考。</p>
+<p><strong>局限与关注点</strong>：最高250米网格仍大于最快磁转动不稳定性波长10–200米，不能称已充分解析MRI。只用一颗前身星、近似中微子泄漏和有效相对论势，加热还乘以0.75的校准因子；后期平流解释也未给出逐项磁能通量预算。爆炸主要由中微子加热维持，没有准直磁喷流。10 kpc引力波预测只是与给定噪声曲线的比较，未经过真实网络搜索，磁场越强是否延迟爆炸也受随机扰动限制。</p>
+<p><strong>图9</strong></p>
+<p><img alt="图9" src="../assets/figures/2026-12-24/2612.38160/S4.F9-complete.png" /></p>
+<p>图注：最高分辨率磁化模型的单位质量能量随反弹后时间（毫秒）的演化。上排左、右分别为原中子星内和增益区内的平均磁能；下排左为增益区平均湍流能，右为增益区磁能与湍流能之比。能量单位为erg/g，纵轴采用对数刻度。蓝、橙分别表示初始磁场10¹⁰和10¹¹ G；点线、虚线和实线分别为初始角速度0、0.5和1.0 rad/s。模型后缀H表示最细网格约250米。</p>
+<p><strong>怎么看这张图</strong>：左上先比较不同转动下的增长斜率，再看约120毫秒后趋于相近磁能；右下显示快速转动爆炸模型后期可达百分之一量级。曲线是各次模拟轨迹，没有统计置信带；两阶段的出现和归因不等于最快MRI模式已收敛，也不能把某个能量比当成普适爆炸阈值。 完整四面板同时保留磁能增长、湍流背景及其比例，是两阶段增长与有限反馈的直接图证据。</p>
+<p>来源与置信度：arXiv original PDF figure；source PDF full-frame visually verified；https://arxiv.org/pdf/2612.38160</p>
+<h3 id="7-dark-matter-thermodynamics-decides-whether-accretion-collapses-stable-neutron-stars">7. Dark Matter Thermodynamics Decides Whether Accretion Collapses Stable Neutron Stars</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.38945</li>
+<li>作者：Asim kumar Saha, Ritam Mallick</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 7/10，final 8.00/10</li>
+<li>推荐理由：双流相对论模拟在相同守恒静质量下区分平衡失稳与快速供质触发的坍缩，并用只给暗物质加热压的对照确定冲击压力响应的作用；0.02太阳质量基准云的临界热指数约1.03—1.04，更重或更快云需更高值。该数值条件有参考价值，但限于极高密度球形云、指定状态方程和至多25毫秒，未模拟真实冷却、云形成率或显式视界，适合受条件限制的理论简报。</li>
+</ul>
+<p><strong>中文题目</strong>：暗物质吸积能否压垮中子星，取决于冲击热量能否提供压力</p>
+<p><strong>问题、方法与结论</strong>：存在稳定平衡解，不保证遭遇快速吸积的中子星能到达它。作者用球对称广义相对论双流模拟，让高密度暗物质壳层落向中子星；两流只通过引力耦合，暗物质自身可碰撞成激波。若冲击内能不提供热压，0.02太阳质量的云可压垮普通物质重子质量距平衡失稳点尚差0.025—0.043太阳质量的星，较快供质通常更危险。若保留暗物质热压，它会反弹成延展包层、减少中央堆积，从而避免本次模拟中的坍缩。</p>
+<p><strong>意义与贡献</strong>：新增约束是把平衡失稳与有限振幅动力学分开，并通过只给单个流体加热压确认：决定结局的是暗物质的压力响应，普通物质热压在这些只引力耦合的算例中不起同样作用。静止0.02太阳质量基准云的临界热指数在1.03—1.04之间；更重云需约1.14，最快云需约1.20，不能把1.04当成普遍分界。</p>
+<p><strong>可借鉴之处</strong>：可借鉴先固定各流守恒的静质量，在同粒子数的稳定/不稳定平衡间定义比较基准，再改变供质时间、云速度和热压。作者以25米与50米网格、替代普通物质和暗物质状态方程检查主要结局，并把临界值上端延伸至25毫秒；这些是受控数值实验的稳健性检查，没有测定真实暗物质热性质。</p>
+<p><strong>局限与关注点</strong>：云密度约为每立方厘米140亿克，其形成与遭遇率未知，所需暗物质量远超平滑银河晕捕获；不能据此直接限制暗物质或预言事件率。无热压模型仍让冲击内能参与引力，未模拟能量辐射冷却。25毫秒未坍缩不等于长期稳定；坐标也未跟踪到显式视界，黑洞由中央时间膨胀与紧致度增长推断。旋转、磁场、多维流动和真实暗物质加热冷却仍待加入。</p>
+<p><strong>图4</strong></p>
+<p><img alt="图4" src="../assets/figures/2026-12-24/2612.38945/S0.F4-1.png" /></p>
+<p>图注：阻止坍缩所需的热指数。(a) 横轴为从静止释放的暗物质壳层静质量，单位太阳质量；初始普通物质重子质量距各自平衡转折点0.03太阳质量，最轻0.02太阳质量云则距0.025太阳质量，两流采用同一热指数。红线为经验形式1+a[1−exp(−M_DM/M0)]的拟合。(b) 横轴为0.02太阳质量参考壳层的向内速度变量v^r，单位c，普通物质重子质量为2.3700太阳质量，仅暗物质加入热压；红线连临界区间中点、灰带为区间。两面板实心点表示6毫秒内坍缩，空心点表示6毫秒内未坍缩；临界上端续跑至25毫秒仍未坍缩，区间杆给临界值范围，红/蓝底色分别示坍缩/趋于平衡区域。</p>
+<p><strong>怎么看这张图</strong>：先看(a)临界值随云质量升高，再看(b)快速入流把所需热指数抬高：摘要中的约1.04只适用于静止最轻云。点与区间来自有限时长、指定几何的模拟，红线是经验插值，不能读作暗物质微观参数的普适边界。 一张完整双面板直接支撑热压力响应和供质速度共同决定结局，能防止把单一基准的1.04推广到所有云。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.38945v1/prl_fig4_gamma_th.png</p>
+<h3 id="8-ptablox-joint-bayesian-inference-of-pulsar-timing-and-noise-parameters-using-a-delayed-acceptance-architecture">8. PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.39174</li>
+<li>作者：Golam M. Shaifullah</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 7/10，final 8.00/10</li>
+<li>推荐理由：把完整非线性计时与噪声的分块联合推断、精确纠偏及区间稳定性检查落为单脉冲星工具；40维对照中值相近而区间宽36%–45%。0.2%是含不同任务的核时分配比，且参考实现相对似然仍有差异，不能当500倍同精度提速或采样器优劣证明。</li>
+</ul>
+<p><strong>中文题目</strong>：PTABlox联合计时与噪声：保留精确后验，分开检查算力与误差</p>
+<p><strong>问题、方法与结论</strong>：长期红噪声可与脉冲星自转减速混淆，先固定噪声会漏掉参数协方差。PTABlox在固定模型内按相关参数分块提议，用二次近似先筛一部分计时提议，再以完整Tempo2/Enterprise似然纠偏。对J0030+0451，22维拟合的四个计时量区间端点在采样窗口间最多移动0.054个后验标准差；22维拟合中，160个状态的独立似然/先验在记录精度内一致。40维DR2full测试中，两条单核链各约2.85小时，十个计时中值与TempoNest相近，但68%区间宽36%–45%。</p>
+<p><strong>意义与贡献</strong>：实质价值是让计时和噪声共同传播到误差，并区分中值稳定、尾部稳定和模型正确三个问题。长周期红噪声功率最高与最低四分位内，自转减速的68%区间宽度相差44%；它提示派生能损、距离或质量也应逐个联合后验样本传播，而非只使用最佳噪声参数。</p>
+<p><strong>可借鉴之处</strong>：可复用的是预热学习相关方向、正式采样冻结提议，以及用精确第二阶段修正近似筛选。固定且覆盖后验支撑的筛选才能保持目标；近似遗漏交叉项仍会妨碍链移动。应同时报告有效样本量、独立链和区间端点的稳定性，不能只看一个收敛数。</p>
+<p><strong>局限与关注点</strong>：两条链总5.7核小时约为参考TempoNest分配核时的0.2%，但后者还计算证据，不能称同精度提速500倍。40维对照中，两程序的对数似然之差在12个状态间变化0.53，区间差不能只归因采样器；22维仍有噪声尾限不稳，44维在40万次链段中最差Rhat约1.053，60万次只有各链摘要。这里只是单脉冲星测试，尚未验证整个PTA或证明更复杂噪声模型正确。</p>
+<p><strong>图4</strong></p>
+<p><img alt="图4" src="../assets/figures/2026-12-24/2612.39174/S5.F4-complete.png" /></p>
+<p>图注：J0030+0451在DR2full数据上的十个计时参数边缘后验：蓝实线为PTABlox，橙虚线为TempoNest，使用相同分箱且各密度归一为1。各面板依次涉及位置、自转频率及其导数、色散量及其导数、视差与自行；横轴单位见各面板，带Δ的量是相对共同参考解的偏移，纵轴为后验密度。中值接近时，区间宽度仍可不同。</p>
+<p><strong>怎么看这张图</strong>：比较峰的位置与两侧尾部，蓝分布普遍更宽。正文表2量化为中央68%区间宽36%–45%；由于两个实现的相对似然还不完全一致，这张图不能单独证明某采样器一定更正确。 直接展示本文计时误差比较的主要结果及其解释边界。</p>
+<p>来源与置信度：arXiv original PDF figure；source PDF full-frame visually verified；https://arxiv.org/pdf/2612.39174</p>
+<h3 id="9-bayesian-phase-coherent-timing-of-the-bex-ray-pulsar-2s-1553-542-a-16-yr-orbital-ephemeris-and-a-spin-up-rate-scaling-as-astro_math_18">9. Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.39665</li>
+<li>作者：Subhadeep Dutta, Sabyasachi Pal</li>
+<li>公告 / 来源日期：2026-12-24</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 7/10，final 8.00/10</li>
+<li>推荐理由：以2008年285个TOA相干重分析及四次爆发的轨道历元连接，将轨道周期精化至31.36636±0.00011天，并在统一BAT代理和相关噪声下得到扭矩指数1.30±0.07，提供实用的新约束。旧研究已有相同2008资料及2015/2021 GBM扭矩关联，本篇增量是长基线、统一标定与积分拟合；PINT同数据复核非独立观测。快度依赖的既有扭矩模型同样可拟合、宽带校准跨爆发散布16%，不据此宣布新机制或更精确独立距离，维持相关简报。</li>
+</ul>
+<p><strong>中文题目</strong>：2S 1553−542的四次爆发：连接16年轨道历表并检验吸积扭矩</p>
+<p><strong>问题、方法与结论</strong>：作者重析2008年RXTE的285个脉冲到达时刻，用开普勒轨道、自旋多项式和高斯过程计时噪声分开轨道多普勒变化与吸积自旋增长，再连接2015、2021和2024年GBM测得的轨道历元。得到轨道周期$31.36636\pm0.00011$天，较既有单次爆发解精确约百倍。这里连接的是轨道历元，并未把16年的自转脉冲连续编号。</p>
+<p><strong>意义与贡献</strong>：新增价值是减少单次爆发中自旋变化与轨道的退化，为按轨道相位安排观测提供可靠时钟。2008年资料及2015/2021的扭矩关联已有研究；本篇用统一BAT亮度代理和四次爆发的积分频率拟合，得到$\dot\nu\propto L_X^{1.30\pm0.07}$，主要贡献是约束与分析精化，不能当作四组新增独立观测或扭矩相关首次发现。</p>
+<p><strong>可借鉴之处</strong>：可借鉴直接拟合积分后的自转频率，避免三点微分放大噪声，同时传播轨道历元、相关噪声及不同爆发的误差。替代计时模型、周期域拟合和2008年Swift周期均支持轨道结果；PINT复核使用同一285个到达时刻，检验的是实现和噪声处理。2021年NICER给出的自旋增长减缓与亮度下降相容，但其轨道历元依赖所用扭矩形状。</p>
+<p><strong>局限与关注点</strong>：较陡斜率排斥简单慢转子$6/7$标度，却也能由含快度参数的既有Ghosh–Lamb模型拟合，尚未唯一识别新制动机制。BAT宽带换算跨爆发散布约16%，2024年亮度范围窄，扭矩距离仍受模型系统误差主导。2027–2030年近星点误差约0.07天要求周期和近星点方向近似不变；允许周期导数后末期约0.12天，且历表不预言下一次爆发何时发生。</p>
+<p><strong>图7</strong></p>
+<p><img alt="图7" src="../assets/figures/2026-12-24/2612.39665/S4.F7-complete.png" /></p>
+<p>图注：2S 1553−542在2008–2024年的自转演化和扭矩—亮度关系。（a）用本文16年历表校正轨道后的RXTE/PCA与Fermi/GBM自转频率；纵轴为相对0.10770 Hz的差值，单位微赫兹，横轴为MJD，上轴为年份。连接爆发的点线标出静默期平均自旋下降率。（b）自旋增长率对BAT校准的3–79 keV光度，光度取距离20 kpc；局部增长率由三个连续GBM频率、2008年五个连续RXTE频率估计，仅显示大于$2\sigma$的点。黑线及灰带为共同幂律拟合和68%区间，灰虚线为固定$\alpha=6/7$，橙点划线为含快度的Ghosh–Lamb扭矩模型。（c）各爆发及联合拟合的扭矩指数$\alpha$后验，峰值归一为1；竖参考线标出$6/7$和1。各颜色对应2008、2015、2021和2024年，黑线为联合结果。</p>
+<p><strong>怎么看这张图</strong>：中间亮度范围的黑色联合关系比灰色6/7关系陡，但橙色既有快度模型也可解释数据；右下2024年的宽后验说明该次爆发单独约束较弱。局部微分点用于展示，主要参数来自积分频率拟合。长静默期的点线只是端点平均自旋下降，不是连续监测。 完整三面板同时展示长时标自转收支、共同扭矩拟合与各爆发的约束强弱，支持简报的结果和模型非唯一性；不需额外重复图。</p>
+<p>来源与置信度：arXiv original PDF figure；source PDF full-frame visually verified；https://arxiv.org/pdf/2612.39665</p>
+<h2 id="_2">说明</h2>
+<p>评分由 LLM 给出初评，再由本地阈值策略过滤；IACT、TeV 伽马射线和高能中微子天文学按重点方向处理。</p>
+    </main>
+  </div>
+</body>
+</html>
