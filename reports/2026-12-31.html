@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天文论文日报 2026-12-31</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #eef3fb;
+      --panel: #ffffff;
+      --panel-soft: #f8fbff;
+      --text: #172033;
+      --muted: #65758b;
+      --line: #dce6f2;
+      --blue: #2563eb;
+      --blue-dark: #1e40af;
+      --cyan: #0891b2;
+      --amber: #d97706;
+      --shadow: 0 18px 50px rgba(30, 64, 175, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.16), transparent 32rem),
+        radial-gradient(circle at top right, rgba(8, 145, 178, 0.12), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    a { color: var(--blue); text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; word-break: break-word; }
+    a:hover { color: var(--blue-dark); }
+    .page { max-width: 1080px; margin: 0 auto; padding: 32px 18px 56px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, #12213f 0%, #1d4ed8 52%, #0891b2 100%);
+      color: #fff;
+      box-shadow: var(--shadow);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -80px -150px auto;
+      width: 320px;
+      height: 320px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .report-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 18px 0 0; }
+    .report-nav a,
+    .report-nav span { flex: 1; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, 0.86); box-shadow: 0 10px 24px rgba(30, 64, 175, 0.08); text-decoration: none; font-weight: 700; }
+    .report-nav .home { text-align: center; }
+    .report-nav .next { text-align: right; }
+    .report-nav span { color: var(--muted); background: rgba(248, 251, 255, 0.78); }
+    .eyebrow { margin: 0 0 10px; color: rgba(255, 255, 255, 0.78); font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 { position: relative; margin: 0; max-width: 760px; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
+    .subtitle { position: relative; max-width: 760px; margin: 16px 0 0; color: rgba(255, 255, 255, 0.86); font-size: 1.05rem; }
+    main {
+      margin-top: 22px;
+      padding: 28px;
+      border: 1px solid rgba(220, 230, 242, 0.9);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+    main > p:first-child,
+    main > p:nth-child(2) { color: var(--muted); }
+    h2 {
+      margin: 2.4rem 0 1rem;
+      padding: 0.8rem 1rem;
+      border: 1px solid var(--line);
+      border-left: 6px solid var(--blue);
+      border-radius: 16px;
+      background: linear-gradient(90deg, #eff6ff, #ffffff);
+      font-size: 1.45rem;
+      line-height: 1.35;
+    }
+    h2:first-child { margin-top: 0; }
+    h3 {
+      margin: 2rem 0 1rem;
+      padding: 1.15rem 1.25rem;
+      border: 1px solid #bfdbfe;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #f8fbff, #eef6ff);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.08);
+      font-size: 1.18rem;
+      line-height: 1.45;
+    }
+    h4 { margin: 1.25rem 0 0.5rem; color: #0f3b7a; font-size: 1.02rem; }
+    ul, ol { padding-left: 1.35rem; }
+    li { margin: 0.3rem 0; }
+    main > ul {
+      padding: 1rem 1.2rem 1rem 2.2rem;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel-soft);
+    }
+    strong { color: #0f2f5f; }
+    blockquote {
+      margin: 1rem 0;
+      padding: 0.9rem 1rem;
+      border: 1px solid #fed7aa;
+      border-left: 5px solid #f97316;
+      border-radius: 12px;
+      background: #fff7ed;
+      color: #7c2d12;
+    }
+    code { background: #eaf1fb; padding: 0.12rem 0.3rem; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; overflow: hidden; border-radius: 12px; }
+    th, td { padding: 0.75rem; border: 1px solid var(--line); vertical-align: top; }
+    th { background: #eff6ff; }
+    mjx-container { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: 0.25rem 0; }
+    .math-display { margin: 1rem 0; overflow-x: auto; padding: 0.75rem 1rem; border: 1px solid #dbeafe; border-radius: 14px; background: #f8fbff; }
+    main p { overflow-wrap: anywhere; }
+    main img { max-width: 100%; height: auto; display: block; margin: 1rem auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 24px rgba(15, 47, 95, 0.12); }
+    main img[src$=".svg"] { width: min(100%, 650px); }
+    details.paper-detail {
+      margin: 1.25rem 0 1.9rem;
+      border: 1px solid #b9d7ff;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #fbfdff, #f3f8ff);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.08);
+      overflow: hidden;
+    }
+    details.paper-detail[open] { border-color: #60a5fa; }
+    details.paper-detail > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 1rem 1.15rem;
+      background: linear-gradient(90deg, #dbeafe, #ecfeff);
+      color: #173b73;
+      font-weight: 800;
+    }
+    details.paper-detail > summary::-webkit-details-marker { display: none; }
+    details.paper-detail summary::before { content: "展开"; display: inline-block; margin-right: 0.65rem; padding: 0.12rem 0.5rem; border-radius: 999px; background: #2563eb; color: #fff; font-size: 0.78rem; }
+    details.paper-detail[open] summary::before { content: "收起"; background: #0891b2; }
+    details.paper-detail > *:not(summary) { margin-left: 1.15rem; margin-right: 1.15rem; }
+    details.paper-detail > :last-child { margin-bottom: 1.2rem; }
+    details.paper-detail h4 {
+      margin-top: 1.15rem;
+      padding-top: 1rem;
+      border-top: 1px dashed #bfdbfe;
+    }
+    details.paper-subdetail {
+      margin: 1rem 1.15rem 1.35rem;
+      border: 1px solid #d8e8ff;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.72);
+      overflow: hidden;
+    }
+    details.paper-subdetail[open] { border-color: #93c5fd; }
+    details.paper-subdetail > summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 0.75rem 0.9rem;
+      background: #f1f7ff;
+      color: #234d83;
+      font-weight: 750;
+    }
+    details.paper-subdetail > summary::-webkit-details-marker { display: none; }
+    details.paper-detail details.paper-subdetail > summary::before { content: "展开"; display: inline-block; margin-right: 0.55rem; padding: 0.08rem 0.42rem; border-radius: 999px; background: #64748b; color: #fff; font-size: 0.74rem; }
+    details.paper-detail details.paper-subdetail[open] > summary::before { content: "收起"; background: #2563eb; }
+    details.paper-subdetail > *:not(summary) { margin-left: 0.95rem; margin-right: 0.95rem; }
+    details.paper-subdetail > :last-child { margin-bottom: 1rem; }
+    @media (max-width: 720px) {
+      .page { padding: 18px 10px 36px; }
+      .hero { padding: 24px 20px; border-radius: 22px; }
+      .report-nav { flex-direction: column; }
+      .report-nav .home { text-align: left; }
+      .report-nav .next { text-align: left; }
+      main { padding: 18px 14px; border-radius: 20px; }
+      h2 { font-size: 1.25rem; }
+      h3 { font-size: 1.05rem; }
+    }
+  </style>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="eyebrow">Astro Daily</p>
+      <h1>天文论文日报 2026-12-31</h1>
+      <p class="subtitle">面向天文与物理专业读者的每日论文筛选、中文解读与延伸阅读。</p>
+    </header>
+    <!-- REPORT_NAV_START -->
+    <nav class="report-nav" aria-label="日报前后导航" data-report-date="2026-12-31">
+      <a class="previous" href="2026-12-30.html">← 上一期：2026-12-30</a>
+      <a class="home" href="../index.html">⌂ 返回主页</a>
+      <span class="next">没有更新的报告 →</span>
+    </nav>
+    <!-- REPORT_NAV_END -->
+    <main>
+      <p>生成时间：2026-12-31T17:31:33+08:00<br />
+今日保留论文数：15<br />
+内容构成：今日新文 15 篇；补充推荐 0 篇；经典旧文精读 0 篇<br />
+阅读分层：重点精读 1 篇；相关简报 14 篇。精读依据科学贡献筛选，简报保留方法、结论及局限。</p>
+<h2 id="_1">高能天体物理重点</h2>
+<h3 id="1-orbital-orientation-and-black-hole-mass-of-cygnus-x-1-with-gaia-dr4-and-vlba">1. Orbital orientation and black hole mass of Cygnus X-1 with Gaia DR4 and VLBA</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48759</li>
+<li>作者：Zheng-Long Wang, Bo Zhang, Yi-Zhong Fan</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：重点精读</li>
+<li>评分：novelty 8/10，importance 8/10，relevance 8/10，final 9.00/10</li>
+<li>推荐理由：在已有Gaia DR4扫描和11个旧VLBA位置上，用重新测量的Gaia Paschen速度独立锚定轨道相位，联合两分量几何运动给出不依赖供体模型但误差仍大的黑洞质量，并量化精确Roche质量对消光律的主导系统依赖。投影喷流—轨道差仅为约2.7σ提示且依赖所选喷流轴；贡献在于几何、供体先验和射电核位移的明确拆分，非首次轨道或确定自旋失配发现。</li>
+</ul>
+<p><strong>中文题目</strong>：天鹅座 X-1 的轨道几何与质量：Gaia 相位信息收紧取向，精确质量仍受消光限制</p>
+<p><strong>做了什么</strong>：作者把Gaia DR4中供体星的77个沿扫描方向位置、从39次Gaia光谱重新测量的径向速度，与既有11个VLBA射电核位置和297个地面径向速度结合。近圆、低倾角的轨道在天球上容易把相位变化误认成节点方向变化；光谱给出靠近或远离我们的时刻，使Gaia单独即可测得升交点经度$\Omega=84.4^{+13.5}_{-12.4}$度，而不借助喷流方向。光学与射电联合的纯开普勒解为$\Omega=90.5^{+10.5}_{-9.8}$度、黑洞质量$14.7^{+8.3}_{-5.9}M_\odot$；这里的质量不需要供体恒星模型，但仍假定光心和径向速度追踪供体、垂直喷流方向的射电核位置追踪黑洞。</p>
+<p>再加入供体的潮汐形变光变和紫外至红外能谱，参考Roche模型得到$\Omega=89.7^{+9.1}_{-9.0}$度、$i=28.8\pm1.1$度和$M_{\rm BH}=19.5\pm1.0M_\odot$。这个窄质量误差建立在Gordon等2023年的消光律、TLUSTY恒星大气和无盘光假设上；同样37个通量点改用Fitzpatrick 1999消光律，质量变为$16.22\pm1.09M_\odot$。因此本文同时给出两种强度不同的认识：轨道方向得到更直接的约束，精确质量则已经进入消光系统误差大于统计误差的阶段。</p>
+<p><strong>为什么重要</strong>：Cygnus X-1的质量影响高金属丰度大质量恒星能留下多重的黑洞，轨道与喷流是否对齐则关系到塌缩反冲及内吸积流的方向。本文把这两件事拆开检验：添加VLBA几乎不改变Roche质量，却能收紧节点；添加Gaia视差显著压低半径误差，却不能决定采用哪条消光律。轨道极与2016年表观喷流投影相差24.4度，对应单侧后验尾概率的约2.7σ提示；这既不是黑洞自旋方向的直接测量，也不是确定的三维失配发现。此前同DR4原作已有Gaia轨道，2021年VLBA工作也给过自由节点解，当前进展在于独立相位锚定、联合几何质量和系统误差拆分。</p>
+<p><strong>理论 / 观测 / 仪器方法价值</strong>：最值得借鉴的是先用互不重叠的数据组合建立几何解，再用包含恒星物理的联合模型观察答案如何变化。重新拟合被流水线标记为不可靠的热星Paschen谱线，能恢复与位置轨道互补的相位信息；只投影射电位置中垂直喷流的一维分量，则压低沿喷流的吸收和核位移污染。后续通过删去一种天体测量、释放盘光、切换大气与消光律，辨认哪个数据真正约束质量、哪个只约束方向。应用这一方法时必须保留投影后仍可能存在的横向核位移、光心稀释和跨数据集校准协方差。</p>
+<p><strong>为什么应该关注</strong>：用Cygnus X-1的质量、倾角或喷流作为高能辐射模型输入时，不能把$19.5\pm1.0M_\odot$当成不依赖恒星物理的动力学称重，也不能预先锁定喷流等于轨道极后再检验二者。本文的射电数据仍是2009—2010和2016年的旧测量；需要更精确的双轨道天体测量与同时射电成像，才能把风弯曲、发射光球位移和真实发射轴倾斜分开。对于质量，独立测量供体角直径或约束视线消光形状，比单纯增加现有模型下的MCMC样本更能减少目前的主要误差。</p>
+<details class="paper-detail">
+<summary>展开详细解读：文章讲解、背景、理论、重点章节、图表与相关工作</summary>
+<h4 id="_2">文章详细讲解</h4>
+<p>本文的科学问题有两条相连但并不等价的线。第一条是轨道在三维空间中怎样摆放，能否与射电喷流独立比较。第二条是黑洞有多重，称重是否必须先知道那颗O型超巨星的半径、表面温度和光度贡献。前者需要在天球上确定轨道方向和前后关系，后者还需要轨道的绝对尺度及两分量绕共同质心运动的比例。只看一条漂亮的投影椭圆，无法同时解决所有未知量。</p>
+<p>Gaia主要看供体占主导的光学光心，VLBA看黑洞附近的射电核，两者原则上给出反相运动的两个尺度。作者先做Gaia位置加Gaia径向速度的圆轨道，再做VLBA位置加地面径向速度的圆轨道，最后组合所有资料并释放小偏心率。这一步没有把喷流与轨道极对齐写进节点先验。Gaia谱线独立测出的周期为$5.59972\pm0.00029$天，确定了光学位置在何时处于远离我们的半周，因而把低倾角情况下的相位—方向退化明显压缩。</p>
+<p>纯几何联合模型给黑洞质量的68%区间为8.8—23.0太阳质量，95%为4.8—33.7太阳质量；它涵盖原先较重与较轻的文献估计，并没有高精度裁决二者。误差主要来自射电轨道半长轴$71.6^{+20.3}_{-20.1}\,\mu\mathrm{as}$，而不是Gaia视差。加入Roche供体、光变及能谱后，供体半径与潮汐光变把分离尺度和倾角锁得更紧，质量才收缩到$19.5\pm1.0M_\odot$。删去VLBA仍得到几乎相同的质量，清楚表明这一精度主要来自供体模型链。</p>
+<p>在这个参考模型中，节点靠近90度，故投影轨道极接近南北方向；2016年表观喷流位置角约为−24.64度，二者出现约24.4度差异。但喷流会被恒星风弯曲，内外尺度也可以有不同方向。若改用历史内喷流的−17度，投影差降为14.9度，95%区间跨过零。即便采用参考轴，三维最小倾角11.5度也只是后验中位几何的最小值，不是整个后验的硬下界；是否对应黑洞自旋—轨道失配，还需假设喷流确实追踪自旋。</p>
+<p>质量方面的结论比一个新的中心值更有用。Gaia把参考视差从删去其扫描数据时的约463微角秒收紧到502微角秒，距离变短、供体半径缩小，使无盘模型的黑洞质量从21.7降到19.5太阳质量；但切换消光律可再改变约3.24太阳质量。更好的视差把原先隐藏在统计误差里的大气、消光和盘光依赖显露出来，不能因此宣称原有大质量恒星风处方已由本文唯一确定。</p>
+<h4 id="_3">关键结果是怎么做出来的</h4>
+<p>先确定实际数据及测量方向。77个Gaia扫描来自101次归档过境，经CCD质量、时间、有效采样与近对源筛选保留，没有按轨道残差剔点；中位单次误差38微角秒。VLBA沿用2009—2010年的五点和2016年的六点。作者先把射电东、北坐标投影到垂直表观喷流的方向，再联合拟合共同视差及轨道，光学与射电各有自己的位置和自行，容纳相对参考系漂移。这样避免把跨波段的坐标零点差误认成轨道运动。</p>
+<p>其次重新建立光谱时钟。全部39次Gaia径向速度都有热星系统标记，作者没有直接照搬目录速度，而是在每次光谱中共同拟合Pa13与Pa14两条宽吸收线。两线共用速度和宽度，连续谱与深度分别自由；在2—20天搜索周期后，围绕主峰拟合周期、幅度和相位。谱线局域曲率给出的正式速度误差中位数7.4 km/s，仍不包含像素相关；联合模型为各速度系列另加散度，因此不能把目录标记被绕开解释成所有热星系统误差已消失。</p>
+<p>第三步比较彼此独立的数据组合。Gaia位置与39条Paschen速度得到$\Omega=84.4^{+13.5}_{-12.4}$度；VLBA横向位置与297条地面速度在顺时针分支给$106.6^{+28.0}_{-31.4}$度。VLBA的一维投影存在镜像解，另一支在68%上不重叠但95%仍可与Gaia重叠；故顺时针的偏好并非在所有置信水平都完全排除了镜像。组合所有资料的开普勒模型得到节点90.5度、$i=31.0^{+8.4}_{-5.6}$度，并保留两条半长轴各自的宽误差。</p>
+<p>第四步才加入恒星表面。ELC把供体作为Roche等势面，考虑潮汐形变、重力昏暗、非同步自转及其造成的光心和速度中心偏移；UBV/G光变约束椭球调制，紫外—红外通量决定角半径。参考模型在Gaia沿扫描和VLBA横向的残差均方根分别为38.9和20.7微角秒。图1展示拟合吻合，但其中每个位置点的未测正交坐标由模型补入，不能将画成二维的符号重新作为独立二维测量。</p>
+<p>第五步利用删数据检验归因。参考Roche模型去掉VLBA，质量仍为19.5太阳质量、倾角28.9度，却使节点区间变宽；去掉Gaia，视差与供体半径明显变差。释放盘光后，加Gaia反而使质量从13.2升到18.1太阳质量，因为距离、供体分得的通量、光心轨道稀释与椭球调制一起调整。两个方向相反的例子说明，不能只用“更近所以质量更小”解释所有拟合分支。</p>
+<p>最后在同一波段范围内比较系统模型。用相同37个点至$K_s$，G23到F99使角半径49.5降至43.4微角秒，供体物理半径21.2降至18.6太阳半径；倾角与节点变化不到0.5度，黑洞质量却从19.46降到16.22太阳质量。把中红外加入G23只改变约0.04太阳质量，说明这次差异主要不是覆盖点数不同造成。换大气或允许弱盘也会移动答案，但所试分支下消光律的影响最大。</p>
+<details class="paper-subdetail">
+<summary>展开背景、理论、公式、模型和章节导读</summary>
+<h4 id="_4">背景知识</h4>
+<p>Cygnus X-1是由O型超巨星HDE 226868向黑洞提供恒星风的高质量X射线双星，周期约5.6天。可见光主要来自恒星，高能辐射和射电喷流来自黑洞附近的吸积流。因而不同波段看见的不是同一个质点：光学是表面亮度加权的光心，谱线是可见吸收层的速度加权中心，射电则是随吸收而移动的发射光球。把它们视为两个理想质点只是第一层动力学近似。</p>
+<p>轨道取向由倾角和升交点方向共同决定。倾角描述轨道极与视线的夹角，节点给出轨道平面与天球相交的方向；没有径向速度时，常无法确定哪一侧在远离我们。对于近圆且接近正面看的轨道，在轨道上把相位平移一小段，看起来很像把整条轨道在天球上转动。增加更多同类位置点未必有效，明确的速度相位才提供缺少的前后信息。</p>
+<p>质量同样需要区分最低假设与精确建模。单线双星的速度幅度和周期给质量函数，里面有倾角和供体质量的退化。若真正测到两分量围绕质心的轨道及视差，就可用质量比和开普勒定律直接称重；若其中一条轨道不精确，通常借供体半径、潮汐光变和旋转速度来收紧。后者可以很精密，但消光和表面模型会进入质量答案，误差不能只按一个MCMC分支的宽度衡量。</p>
+<p>2021年Miller-Jones等把新旧VLBA数据合并，得到约2.22 kpc距离，再用供体光变和速度模型得到$21.2\pm2.2M_\odot$。其常用节点解采用喷流对齐先验，但补充材料也试过完全自由节点，已得到$95\pm18$度。Gaia DR4处理原作随后用同一颗源的扫描数据给出光学轨道及$111^{+49}_{-85}$度节点，并在采用供体质量先验时推得$21.8\pm7.6M_\odot$。本文不是首次测轨道或首次解除节点先验，而是在这些已有资料上用新的相位信息和联合方案推进约束。</p>
+<h4 id="_5">基础理论 / 方法脉络</h4>
+<p>两分量绕共同质心反相运动，轨道尺度之比等于对方质量之比。光学供体较重，所以绕质心的轨道较小；射电黑洞轨道较大。只要角尺度除以视差便能转成以天文单位计的线性尺度，再配周期使用开普勒定律。由此得到的几何质量不需要恒星演化轨道，但仍需要检验实际发光中心是不是相应天体的质心，以及扫描方向和射电核系统有没有被正确处理。</p>
+<p>Gaia一次沿扫描位置只有一维约束，随着扫描角改变才逐渐重建天球运动。作者还拟合三倍和五倍扫描角谐波、固定DR4暂定视差偏置，并用控制星估计微弱的扫描相关协方差。轨道周期很短但信号只有几十微角秒，任何与扫描角相关的误差都可能与小轨道竞争。允许这些项降低形式上很漂亮、物理上却混入校准结构的轨道风险。</p>
+<p>射电核的主要困难是自由—自由吸收。黑洞位于供体背后时，视线穿过更长的电离恒星风，靠近黑洞的射电辐射被吸收，能看见的核心可能向喷流下游移动。投影到喷流垂直方向会去掉理想的沿轴位移，却不会去掉风弯曲、横向不对称或错误的参考喷流轴。因此这是一种有物理动机的降污染方法，不是直接测到了黑洞视界的位置。</p>
+<p>Roche模型则把供体看成受引力、潮汐和自转决定的非球对称表面。不同轨道相位看见的投影面积和亮度变化产生椭球光变；它能约束倾角、质量比和相对轨道尺度的半径，但三者相互关联。盘光既减小相对调制幅度，也把光心拉向反相运动的黑洞，两个作用必须同时放进位置和光度模型。仅在光变中加一个常数盘光比例，会漏掉天体测量中更敏感的稀释。</p>
+<p>观测能谱还叠加了星际尘埃消光：同一颗恒星的内禀表面谱乘角面积，再按波长衰减。更精确的距离只确定“给定角半径对应多少物理半径”，并不自动确定角半径本身。消光律的形状、总消光、温度及盘/风成分都能改变去消光后的恒星通量；本文通过同一波段点集下切换两条经验律，量化了这一退化如何传入质量。</p>
+<h4 id="_6">公式与推导</h4>
+<p>下面沿原文式(1)、(2)、(4)、(6)—(9)及附录A.2解释测量链；消光的通量写法和半径立方标度为原文物理关系的标准教学展开，不是新增拟合结果。首先，若$E,N$为射电位置的东、北偏移，喷流位置角从北向东计，则垂直分量为</p>
+<div class="math-display">\[x_\perp=E\cos\mathrm{PA}_{\rm jet}-N\sin\mathrm{PA}_{\rm jet}.\]</div>
+<p>所有量用相同角单位。这个线性投影只消除平行选定轴的位移；改变轴会同时改变投影测量和比较用的喷流方向，不能仅在最后做角度相减。</p>
+<p>对圆轨道，定义光谱相位$\phi$、扫描角$\psi$和$\delta=\psi-\Omega$，原文沿扫描位移为</p>
+<div class="math-display">\[y_{\rm orb}=a_G[\sin(2\pi\phi)\cos\delta-\cos I\cos(2\pi\phi)\sin\delta].\]</div>
+<p>$a_G$是光心角半长轴，$I$是包含顺/逆时针信息的有向倾角，本文汇报$i=\min(I,180^\circ-I)$。当接近正面看且轨道近圆，改变$\phi$和改变$\Omega$会相互补偿。光谱测出$\phi$便能固定天球轨道的朝向及远离我们的节点。</p>
+<p>把角半长轴换成线性半长轴，还要满足速度幅度关系</p>
+<div class="math-display">\[\frac{a_G\sin i}{\varpi}=\frac{KP\sqrt{1-e^2}}{2\pi\,\mathrm{au}}.\]</div>
+<p>$K$是供体质心径向速度半幅，$P$用与速度匹配的时间单位，$a_G$与视差$\varpi$用同一角单位，所以两边均无量纲；左边相当于以au为单位的投影轨道尺度。此式假设光心追踪供体，含盘光时需改用真正供体半长轴。</p>
+<p>若$a_R$也追踪黑洞，质心关系给$q=M_\star/M_{\rm BH}=a_R/a_G$。令周期以年计，角尺度以相同单位计，开普勒定律与质量比分配给</p>
+<div class="math-display">\[\(\frac{M_{\rm tot}}{M_\odot}=\left(\frac{a_G+a_R}{\varpi}\right)^3\left(\frac{P}{\mathrm{yr}}\right)^{-2},\qquad\)
+\frac{M_{\rm BH}}{M_\odot}=\frac{a_G(a_G+a_R)^2}{\varpi^3}\left(\frac{P}{\mathrm{yr}}\right)^{-2}.\]</div>
+<p>这解释射电半长轴误差为何重要：它进入总尺度的平方，而几何模型并没有用光度先验替它提供精度。$a_R$的不确定度约20微角秒，远大于参考Roche模型中的几微角秒。</p>
+<p>径向速度本身提供的质量函数是</p>
+<div class="math-display">\[f(M)=\frac{PK^3(1-e^2)^{3/2}}{2\pi G_N}=\frac{(M_{\rm BH}\sin i)^3}{(M_{\rm BH}+M_\star)^2}.\]</div>
+<p>这里$P$用秒、$K$用cm/s、$G_N$用cgs时，结果为克，再换为太阳质量。速度幅度约75 km/s使$f(M)$仅约0.24太阳质量，并不意味着黑洞只有这个质量；低倾角中的$\sin^3i$及供体质量解释了差别。供体模型收紧$i,M_\star$后，这个函数才把信息传入窄黑洞质量后验。</p>
+<p>真实光心还混入表面和盘光。原文设风、盘的G波段通量相对瞬时恒星通量为$w_G,d_G$，表面一阶矩偏移为$\boldsymbol\epsilon_\star$，则</p>
+<div class="math-display">\[\(\boldsymbol\) r_G=\frac{(1+w_G)\boldsymbol \(r_\star+d_G\boldsymbol\) r_{\rm BH}+\boldsymbol\epsilon_\star}{1+w_G+d_G},\qquad
+\boldsymbol r_{\rm BH}=-q\boldsymbol r_\star.\]</div>
+<p>忽略表面项，供体轨道系数成为$1-(1+q)f_{d,G}$，其中$f_{d,G}=d_G/(1+w_G+d_G)$。因为$q$约2，只有3.86%的盘光也能把轨道幅度减小11.4%；所以“盘在总光度中很暗”不等于“盘对光心可以忽略”。</p>
+<p>能谱到半径的教学展开为</p>
+<div class="math-display">\[F_{\lambda,\rm obs}=\theta_\star^2F_{\lambda,\rm surf}10^{-0.4A_\lambda},\qquad R_\star=d\theta_\star.\]</div>
+<p>$\theta_\star$是角半径，以弧度计，$d$与$R_\star$取一致长度；式中先只写恒星，实际拟合另加风和盘并共用消光。若光变固定相对半径$R_\star/a$，周期和距离不变，则$a\propto\theta_\star$，从而$M_{\rm tot}\propto\theta_\star^3$。这是灵敏度标度；实际重拟时倾角、质量比等也调整，不能据立方律精确替代表中拟合值。</p>
+<p>把取向转成失配诊断，需要保留投影与空间角的区别：</p>
+<div class="math-display">\[\Delta\mathrm{PA}=(\Omega-90^\circ)-\mathrm{PA}_{\rm jet}\(\pmod{180^\circ},\qquad\)
+\theta_{\min}=\arcsin(\sin i\,|\sin\Delta\mathrm{PA}|).\]</div>
+<p>$\Delta\mathrm{PA}$折到$[-90^\circ,90^\circ)$；$\theta_{\min}$是在喷流视线倾角尚未知时允许的最小空间角。代入参考中位$i=28.8^\circ$与投影24.4度得11.5度，而非24.4度的三维倾斜。后验尾概率对应的2.7σ也不能直接当成$\theta_{\min}$的显著性。</p>
+<p>最后，校准和额外散度必须进入似然，而不是在拟合后统一放大误差。Gaia位置的原文协方差为</p>
+<div class="math-display">\[\(C_{jk}=s_js_k\)[(1-\rho)\delta_{jk}+\rho\mathcal \(K_{jk}\)],\(\quad\)
+\mathcal K_{jk}=\exp\{[\cos(\psi_j-\psi_k)-1]/(\pi/3)^2\}.\]</div>
+<p>$s_j$是每次正式角误差，控制星给$\rho=0.01$；$\mathcal K$为无量纲扫描相关核，和速度幅度$K$不是同一量。谱能分布的协方差另含BP/RP传播误差、共同标定项与自由超额散度，并保留$\ln\det C$，避免随意增大误差让任何模型都显得拟合良好。</p>
+<h4 id="_7">模型拟合 / 应用方法</h4>
+<p>应分别读开普勒与Roche两套推断。前者对取向采用各向同性先验，节点覆盖完整360度，半长轴限制在0—500微角秒，释放偏心率；它将速度后验中的周期、幅度和相位等参数传播到位置似然，质量由几何关系得到。后者加入供体表面、光变、能谱及表面速度修正，并假定顺时针运动，不能把它更窄的质量误差称为前者自然多加数据后的无模型精度。</p>
+<p>Roche参考拟合对$i$给20—37度、供体质量11—68太阳质量、填充因子0.79—0.9998等有限均匀边界，另约束$e&lt;0.045$。温度和表面重力采用$29000\pm1000$ K与$\log g=3.20\pm0.10$的高斯先验，并把PoWR内边界量近似对应到ELC量。ELC用70×30表面网格、重力昏暗指数0.25，恒星自旋与轨道对齐但旋转速率自由。这里约束的是供体自旋，不是提前强制黑洞自旋或喷流对齐。</p>
+<p>能谱参考分支采用TLUSTY非局域热平衡大气、45个紫外至28.7微米通量点、G23消光及风自由—自由辐射。对比F99时限定共同的37个点，防止把波段差误当消光差。IUE、BP/RP、2MASS、WISE和Spitzer各有独立/相关标定误差；BP/RP还有可拟合的超额散度。G23在同37点下的额外散度约1.90%，F99约3.17%，提示前者描述这些数据较好，但不构成沿该视线独立验证了某条真实消光律。</p>
+<p>各径向速度系列有自己的零点与额外散度，ELC给一条所有系列共用的相位表面速度修正。Gaia系列参考额外散度约10 km/s，大于把局域线形正式误差单独当成全部误差时的乐观预期。位置残差、谱能散度和光变拟合都能检查所用模型是否描述已有数据，但作者没有给完整的风吸收逐相位谱线模型或独立的横向射电核校准；残差接近误差尺度不等于这些物理系统已排除。</p>
+<p>数值上作者用表面模型网格训练低阶多项式代理，留一检验报告毫星等、约0.1微角秒量级的插值误差，再运行56个walker、5000步的系综采样。样本有效量约数千说明特定分支上的数值采样可用，不衡量分支间系统误差。真正决定结论稳健性的比较是自由盘、2%弱盘、不同大气/消光、删去Gaia或VLBA以及替换喷流轴：这些检验分别揭示光心、供体半径和射电投影的不同失败方式，不能合并成一个更小的“总误差”。</p>
+<h4 id="_8">重点章节 / 结果段落怎么读</h4>
+<p>先读§2.1—2.2及附录B.1—B.3，围绕“相位信息从哪里来”理解77个一维扫描、39条重新测得的谱线速度和VLBA镜像分支。尤其比较Gaia-only与VLBA-only使用的速度样本，确认前者的取向没有借用喷流角；图1位置面板也需同时读其模型补坐标的原注。</p>
+<p>然后把§2.3、§3.2和表1连读，逐列比较纯开普勒与Roche结果。注意从14.7的宽质量到19.5的窄质量时增加的不只是曝光，还增加了供体结构、能谱和先验；再读删去VLBA质量不变的句子，辨认谁提供了所谓精确称重的信息。</p>
+<p>第三个节点是§3.3与附录C.1/C.5。自由盘分支加Gaia后质量反而上升，是理解光心稀释、角半径和椭球振幅联动的最好例子。先看反相轨道如何让很小的盘光削减较多光心幅度，再看参数一起移动，避免只用距离的一维比例解释。</p>
+<p>最后读§4.1—4.2、附录A.2及表2/5。前一部分需要分清投影差、最小空间角和喷流等于自旋三层条件；后一部分需在相同37个通量点下比较G23/F99。把这两条证据链合起来，才能看出节点较稳健而质量仍依赖消光的主结论，以及何种新增观测最有价值。</p>
+</details>
+<h4 id="_9">关键图表与解读</h4>
+<p><strong>图1：双轨道与一维位置、速度残差</strong></p>
+<p><img alt="图1：双轨道与一维位置、速度残差" src="../assets/figures/2026-12-31/2612.48759/S2.F1-1.svg" /></p>
+<p>图注：TLUSTY大气、G23消光参考拟合。(a)黑洞外轨道（蓝）与光学光心内轨道（红）围绕共同质心（黑十字）顺时针运动；北向上、东向左，两轴为微角秒，带为逐点68%法向区间，灰虚线为表观喷流。红点为Gaia沿扫描测量、蓝空方点为VLBA横向测量，线段为其一维±1σ误差；正交位置由模型补入，绝非独立二维观测。(b)一维位置O−C残差（微角秒）随年份，插图放大2016年VLBA历元距5月29日的天数。(c)去掉各零点后的297条地面速度与39条Gaia速度（橙空心环），上图为速度、下图为O−C，单位km/s，横轴轨道相位；黑曲线含供体表面修正，误差为条件总误差。</p>
+<p><strong>怎么看这张图</strong>：先看两条模型轨道反相且尺度不同，再用(b)(c)核对真正拟合的是一维位置和速度。红点画得像二维散点，其另一坐标实际由轨道提供，不能凭图像的视觉闭合再增加一份轨道证据。此图采用含供体假设的参考解，不代表19.5太阳质量来自纯几何。 完整呈现双分量输入和实际残差，同时暴露一维测量的可视化条件。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48759v1/fig1.svg</p>
+<p><strong>图2：投影方向与最小空间倾角</strong></p>
+<p><img alt="图2：投影方向与最小空间倾角" src="../assets/figures/2026-12-31/2612.48759/S2.F2-1.svg" /></p>
+<p>图注：轨道几何及投影轴比较。(a)参考倾角i=28.8°和投影偏移给出的喷流—轨道极最小空间角11.5°。(b)天球投影北上东左，蓝阴影为参考轨道极68%区间；橙线为VLBA表观/模型发射轴，绿线为偏振，紫线为间接轨道极估计。(c)横轴为由北向东计、模180°的位置角（度）；蓝为天体测量轨道极Ω−90°，橙为喷流，绿为X射线/光学偏振电矢量，紫为间接极。误差为文献1σ或本文68%区间，但表观喷流用历元标准差，Z23用b=0.5及−17°喷流的90%区间，A26区间口径未指定。MJ21为仍含光学约束的自由节点解；CW为顺时针、gRV为地面速度；G23/F99对应不同消光律的零盘TLUSTY分支。</p>
+<p><strong>怎么看这张图</strong>：比较同为蓝色的Gaia-only、VLBA-only和联合解，看到新相位信息如何收紧方向；再比较末两条蓝点，消光律几乎不动轨道极，不能据此推论质量也稳健。橙线与蓝点之间有投影差，空间角还受视线倾角控制；(a)11.5°是中位参考几何，不是95%排除下限。 直接检验节点相位约束与失配条件，同时保留既有自由节点原结果避免新颖性夸大。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48759v1/fig2.svg</p>
+<h4 id="_10">强相关工作</h4>
+<p>Miller-Jones等2021年的《Cygnus X-1 contains a 21-solar mass black hole—implications for massive star winds》（<a href="https://arxiv.org/abs/2102.09091">2102.09091</a>）是直接的数据和方法前作。本文使用的11个射电位置即来自该文合并的旧五点与2016年六点；垂直喷流投影也已有先例。其补充§1.5—1.7在强对齐节点先验以外试过均匀节点，已有$95\pm18$度，而精确21.2太阳质量来自供体光变、速度和半径模型。当前与这一自由节点相容且约收紧一半，不能称为首次不假定对齐的轨道方向测量，更不能把重用的射电位置算成新的独立确认。</p>
+<p>Arenou等《Gaia DR4: Astrometric Binary Processing》（<a href="https://arxiv.org/abs/2612.04623">2612.04623</a>）§4.1已以同一源2059383668236814720展示短周期目录外的Gaia轨道，得到约507微角秒视差、43.4微角秒光心半长轴，节点误差很宽；其黑洞质量21.8±7.6太阳质量还假设供体为40.6±7.7太阳质量。本文的独立Paschen相位与光学—射电双轨道关系是具体新增信息，而不是独立的另一批Gaia天体测量。本轮核读范围不能认证双波段联合策略的全领域优先权。</p>
+<p>Prabu等《A jet bent by a stellar wind in the black hole X-ray binary Cygnus X-1》（<a href="https://arxiv.org/abs/2512.09645">2512.09645</a>，2026年Nature Astronomy发表）用射电轨迹和风弯曲模型得到约5.2度发射轴失配，并保守限制大于约8度的倾斜；原文也说明12小时历元平均可能影响轨迹。当前轨道几何的中位最小倾角与之有张力，但其后验仍允许较小角度，而且二者对表观轴、发射轴和风形状的假设不同。应把这当作可由同时成像和更好轨道测量检验的条件张力，不能将2.7σ投影提示写成已推翻风模型或证明较大出生踢速。</p>
+<p><strong>同一事件 / 同类源线索</strong>：</p>
+<ul>
+<li><a href="https://arxiv.org/html/2612.48759">https://arxiv.org/html/2612.48759</a></li>
+</ul>
+<p><strong>相似工作</strong>：</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2102.09091">https://arxiv.org/abs/2102.09091</a></li>
+<li><a href="https://arxiv.org/abs/2612.04623">https://arxiv.org/abs/2612.04623</a></li>
+<li><a href="https://arxiv.org/abs/2512.09645">https://arxiv.org/abs/2512.09645</a></li>
+</ul>
+<p><strong>基础理论 / 方法工作</strong>：</p>
+<p>（未提供）</p>
+<p><strong>相反观点 / 张力线索</strong>：</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2512.09645">https://arxiv.org/abs/2512.09645</a></li>
+</ul>
+</details>
+<h2 id="_11">相关简报</h2>
+<h3 id="1-impact-of-interstellar-emission-model-on-fermi-lat-unassociated-sources">1. Impact of interstellar emission model on Fermi-LAT unassociated sources</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48029</li>
+<li>作者：Jean Ballet, Jean-Marc Casandjian, Matthew Kerr for the Fermi-LAT Collaboration</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 8/10，relevance 10/10，final 9.40/10</li>
+<li>推荐理由：两种新的全天星际辐射模型在同一16年LAT目录流程中减少约950个显著源，并将银道附近约3°尺度残差由约3%降至约2%或以下，直接显示软未对应源对背景结构的敏感性。新意在背景建模与尺度诊断，非首次发现此敏感性；源表减少不等于逐个证明假源，扩展源的吸收风险尚未检验。</li>
+</ul>
+<p><strong>中文题目</strong>：Fermi弥散背景升级测试：约950个源对新模型失去显著性</p>
+<p><strong>问题、方法与结论</strong>：银河系气体与宇宙线相互作用产生的弥散辐射若拟合不足，会被源表吸收到点源中。作者在既有16年LAT数据和FL16Y种子上，测试两种新星际辐射模型：交替调整空间模板与能谱的直接似然法，以及用相关场调节四成分空间能谱的IFT法。IFT方案比FL16Y少约950个显著源，约占13%；消失者80%未有可靠对应体或分类不确定，主要位于银道附近、谱较软且TS较低。</p>
+<p><strong>意义与贡献</strong>：早先未对应源研究已发现，放松旧背景参数可使约三成软未对应源掉出源表；本文新增的是两条更灵活的全天背景建模路线及16年目录重拟合。约3°尺度的相对残差由旧组合约3%降至直接似然约2%、IFT低于2%，但不能据此宣布这950个源全部虚假，也未确定每个源的物理归属。</p>
+<p><strong>可借鉴之处</strong>：可借鉴的是同时比较源数、谱分布和残差角尺度：只看总似然改善不足以说明弥散结构与点源被正确分离。用已知泊松噪声扣除后的傅里叶功率检查残差，可定位哪些尺度仍受模型限制；源识别结果应随背景替代方案一并报告。</p>
+<p><strong>局限与关注点</strong>：两个模型仍是初步版本，并非正式5FGL目录。比较没有重新盲搜源，只使用既有FL16Y种子；区域拟合的各向同性背景自由度也较原FL16Y有所改变，不能把差异全归于单一模板。新模型使用LAT数据本身增加灵活度，可能吸收真实度尺度扩展辐射，而本文尚未检验这种影响。去掉|b|&lt;5°后相对残差仍约3%，背景系统误差并未在全天统一降至2%。</p>
+<p><strong>图3</strong></p>
+<p><img alt="图3" src="../assets/figures/2026-12-31/2612.48029/S3.F3-1.png" /></p>
+<p>图注：新旧弥散背景下的初步源显著性分布。横轴为似然检验统计量TS（无量纲，对数刻度），纵轴为各对数TS箱中的源数（对数刻度）。虚线为FL16Y，实线为IFT背景MK May26；绿色为|b|&lt;10°，红色为|b|&gt;10°。图中未画误差棒。</p>
+<p><strong>怎么看这张图</strong>：最明显的是低TS绿色实线低于虚线，即银道附近较弱源对背景替代最敏感。红色整体差别较小。这是同一LAT数据在不同背景与相同种子池中的重分析，不能将两条曲线的差直接解释为已确认的假源数。 直接支持软弱银道源在新模型下减少的主结果。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48029v1/Figures/MK0526_TShist.png</p>
+<p><strong>图6</strong></p>
+<p><img alt="图6" src="../assets/figures/2026-12-31/2612.48029/S3.F6-1.png" /></p>
+<p>图注：0.1—10 GeV FRONT事件、|b|&lt;30°区域的初步相对残差尺度诊断。横轴为空间波数（2π/度，对数刻度），纵轴为相对残差RMS水平（无量纲，对数刻度），由扣除泊松噪声后的残差功率与总信号功率之比得到。加号为FL16Y，空菱形为直接似然JMC0226，星号为IFT MK0526；有垂直误差棒，正文未给其分量。水平虚线为现行3%残差参考。波数1对应6.28°，波数10对应0.63°。</p>
+<p><strong>怎么看这张图</strong>：在波数约2即3°尺度比较三种符号，可见旧模型约3%、新模型约2%或更低。更右侧小尺度的总功率受点源主导，因此陡升不能全归罪于弥散模型；此图也不能代表剔除银道后的全天残差均降到2%。 把目录变化与角尺度残差改善联系，提供实质建模诊断。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48029v1/Figures/relresFFT_16years_Front_mk0526.png</p>
+<h3 id="2-enhancing-low-energy-sensitivity-in-iacts-a-deep-learning-approach-with-gammalearn-and-lst-1">2. Enhancing Low-Energy Sensitivity in IACTs: A Deep Learning Approach with GammaLearn and LST-1</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48196</li>
+<li>作者：G. Grolleron, C. Plard, M. Dell'aiera, T. François, V. Pollet, J. Talpaert, S. Caroff, T. Vuillaume</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 8/10，relevance 10/10，final 9.40/10</li>
+<li>推荐理由：在既有GammaLearn低能收益和DVR域匹配方法上，新增70°指向训练、相机坐标重建及34.1小时Crab基准验证；同一低天顶角数据比较得到30GeV—6TeV约1—3倍灵敏度改善和更高伽马保留。收益具有实用价值，但80GeV三倍已见于此前6小时结果，高天顶角和背景系统误差缩减尚未获实测确认。</li>
+</ul>
+<p><strong>中文题目</strong>：GammaLearn扩大LST-1低能重建验证：34小时Crab样本与相机坐标模型</p>
+<p><strong>问题、方法与结论</strong>：低能切伦科夫图像较暗，随机森林依赖少量图像形状参数，卷积网络则可共同利用电荷和逐像素峰值时间。本文把γ-PhysNet训练扩展至天顶角70°、模拟簇射统计加倍，并将方向重建改在相机坐标系中进行。用既有LST-1性能论文的34.1小时Crab星云数据、天顶角低于35°验证，30 GeV至6 TeV的灵敏度较同样处理的随机森林提高约1—3倍，最大收益仍在80 GeV附近；6 TeV以上基本相当。</p>
+<p><strong>意义与贡献</strong>：这不是首次在实测数据上得到三倍收益：2026年较早工作已在约6小时Crab数据中报告相近的80 GeV改善，并完成DVR、夜天光与相对时间处理。本次有价值的增量是更宽指向训练、相机坐标模型与较大基准样本；80—110 GeV下信号/背景比由约24%升至73%，给低能背景控制提供了更具体的证据。</p>
+<p><strong>可借鉴之处</strong>：可借鉴的是将模拟与实测域差异纳入重建设计：使用DVR像素而非直接保留全部噪声像素，匹配夜天光，按三最亮像素的平均时间对齐并作时间裁剪和训练扰动。灵敏度截断条件在奇偶事件间交叉优化，两种重建用同一程序，能减少用同一批事件寻优和评估造成的偏乐观。</p>
+<p><strong>局限与关注点</strong>：70°是训练覆盖，不是实测验证范围；本文高于35°的表现仅检验了模拟。34小时样本来自既有性能研究，不能当成新的独立天体探测。80—110 GeV相似背景数下，网络保留的超额为6096、随机森林为2041，说明主要收益是更高的有效伽马保留，而不能仅归因于背景数下降。更高信背比有望减轻背景系统误差，但本文没有量出系统误差实际缩减，也未证明其他源、月光或更大天顶角都取得同样收益。</p>
+<p><strong>图3</strong></p>
+<p><img alt="图3" src="../assets/figures/2026-12-31/2612.48196/S4.F3-1.jpg" /></p>
+<p>图注：34.1小时LST-1 Crab星云数据的初步性能。横轴为重建能量E_reco（TeV，对数刻度）。上面板纵轴为灵敏度（Crab流量单位，越低越好），蓝色γ-PhysNet-DVR与橙色随机森林使用同一34.1小时样本；灰色点划线为MAGIC双望远镜，粉色为2023年LST-1源无关分析。蓝橙数据带误差棒和阴影，原文未分别给出其统计/系统组成。下面板为对应最优截断处的信号/背景比SBR（无量纲，对数刻度）。原图PRELIMINARY水印保留。</p>
+<p><strong>怎么看这张图</strong>：先比较同一数据的蓝橙曲线，低能蓝线更低且SBR更高；不可把MAGIC或粉色不同条件的参考曲线视为受控算法比较。80GeV附近的最大收益此前已出现，本图新增较大基准样本与新模型验证。SBR优势本身没有测出系统误差降低多少。 用同样真实观测比较算法，是文章最直接的核心证据。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48196v1/Figures/sensitivity_34h_slide.jpg</p>
+<p><strong>图4</strong></p>
+<p><img alt="图4" src="../assets/figures/2026-12-31/2612.48196/S4.F4-1.jpg" /></p>
+<p>图注：80—110 GeV的Crab星云角距离平方分布。左右分别为γ-PhysNet-DVR与随机森林；横轴θ²（平方度），纵轴为事件数。蓝点为源区ON，橙点为背景区OFF，均带误差棒；绿色虚线是分别由奇、偶事件优化的θ²截断。文字框给出截断内超额、背景、gammaness与θ²条件以及Li—Ma显著性。</p>
+<p><strong>怎么看这张图</strong>：比较绿色线内蓝橙差：网络超额6096而随机森林2041，背景均约8300。因此主要表现为相近背景下保留更多伽马；不应把“信背比三倍”改写为背景事件单独减少三倍。两面板纵轴范围不同，不能只凭峰高目测倍率。 支持提升来源与低能信背比边界，避免误将结果解释为背景率下降。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48196v1/Figures/theta2_80-110GeV_slide.jpg</p>
+<h3 id="3-spatially-dependent-multi-wavelength-modeling-of-the-ss-433-jets">3. Spatially Dependent Multi-wavelength Modeling of the SS 433 Jets</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48691</li>
+<li>作者：Tatsuki Fujiwara, Yoshiyuki Inoue, Dmitry Khangulyan, Naomi Tsuji</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 8/10，relevance 10/10，final 9.40/10</li>
+<li>推荐理由：以两个电子注入区和沿程变化的喷流参数连接X射线谱及TeV空间轮廓，直接服务于微类星体加速与输运研究；既有一维模型之后的有用扩展，扩散、GeV超额和统计模型比较仍未解决。</li>
+</ul>
+<p><strong>中文题目</strong>：SS 433东喷流的双注入模型：连接X射线与TeV形态，尚未解释GeV辐射</p>
+<p><strong>问题、方法与结论</strong>：作者建立沿东喷流的一维稳态电子输运模型，把喷流截面积、减速速度及磁场随距离的变化放入平流、绝热损失和辐射冷却。在距中心投影26.8及52.4 pc处设置两个加速区，电子最高能量分别取2 PeV和0.2 PeV，再计算同步X射线与逆康普顿伽马射线。模型能大致同时描述XMM的谱软化、e2处再次变亮和H.E.S.S.的三个能段轮廓；所需电子功率约1.1×10³⁶ erg/s，是假定喷流功率的约千分之一。</p>
+<p><strong>意义与贡献</strong>：贡献是把两个注入区与整段喷流的形态放在同一个物理框架中比较，不是首次对SS 433做空间输运：此前已有含平流、扩散和冷却的H.E.S.S.分析，也有包含绝热损失的结区模型。当前工作给出第二注入区如何改变低能轮廓的具体示例，但尚未给出两区相对单区的统计偏好。</p>
+<p><strong>可借鉴之处</strong>：高能电子冷却更快，所以超高能辐射主要留在各注入点之后约10 pc内；低能电子则能随喷流走得更远。这使空间轮廓与能谱互相约束。若按扩散激波加速且由同步损失限定最高能量，2 PeV要求接近玻姆极限的加速效率；这一判断依赖选定磁场和激波速度，不能当成独立测出的扩散系数。</p>
+<p><strong>局限与关注点</strong>：对LACT，值得检验的是不同能段的双峰、外层延展及与X射线硬化位置的对应，而非只拟合整源能谱。本文忽略空间扩散，速度和磁场采用现象学参数化；超过60 pc的X射线软化偏快，GeV东侧超额又比模型高逾一个数量级。图中多波段点还采用不同积分区域，因此不能称为已统一解释从GeV到PeV的全部观测。</p>
+<p><strong>图3</strong></p>
+<p><img alt="图3" src="../assets/figures/2026-12-31/2612.48691/S2.F3-1.svg" /></p>
+<p>图注：三能段沿SS 433东喷流的伽马射线通量轮廓。横轴为距中心的投影距离（pc），纵轴为各能段积分通量（10⁻¹⁴ cm⁻² s⁻¹）；三行依次为0.8—2.5、2.5—10及≥10 TeV。黑线为总模型，蓝虚线与橙点线分别为内、外注入区贡献，灰色阴影标出e0/head与e2/lenticular结区，注入则设在固定位置；模型已按H.E.S.S.角分辨率平滑后与数据比较。</p>
+<p><strong>怎么看这张图</strong>：较低能轮廓由外侧注入区增强，高能轮廓更接近内侧贡献；误差较大，图本身不能给出双区模型的统计偏好。水平误差表示空间分箱宽度，不是加速点的位置误差。 支撑核心方法或适用边界的完整论文原图。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48691v1/vhe_profiles_3band_east.svg</p>
+<p><strong>图5</strong></p>
+<p><img alt="图5" src="../assets/figures/2026-12-31/2612.48691/S2.F5-1.png" /></p>
+<p>图注：SS 433东喷流的整体谱能分布。横轴为光子能量（eV），纵轴为能量通量（erg cm⁻² s⁻¹）；黑线为总模型，灰实线、灰虚线分别为e0与e2注入贡献；彩色实线、虚线对应两者在约5 pc宽分箱内的贡献，色条给出分箱中心距离（pc）。点及上限汇集不同仪器资料，各资料积分区域并不完全一致。</p>
+<p><strong>怎么看这张图</strong>：X射线与TeV段能大致衔接，但GeV东侧超额明显高于模型。应把它读作轻子输运模型的适用范围及失配，不能把整图各区域的点当成同一孔径下的联合优良拟合。 支撑核心方法或适用边界的完整论文原图。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48691v1/global_sed_east.png</p>
+<h3 id="4-preliminary-veritas-investigation-of-energy-dependent-morphology-in-the-cta-1-pulsar-wind-nebula">4. Preliminary VERITAS Investigation of Energy-Dependent Morphology in the CTA 1 Pulsar Wind Nebula</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.49019</li>
+<li>作者：Svanik Tandon, VERITAS Collaboration</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 10/10，final 9.05/10</li>
+<li>推荐理由：117.4小时VERITAS曝光和三维前向拟合更新CTA 1的延展及0.8—10 TeV能谱，提供连接LAT与LHAASO、检查壳缺口附近粒子输运的资料。能段图提示收缩，但本次尚无定量尺寸—能量检验；此前LHAASO已有2.5σ跨波段迹象，贡献以新增曝光及谱/模板更新为主。</li>
+</ul>
+<p><strong>中文题目</strong>：CTA 1 的更深 VERITAS 观测：低能延展提示粒子输运，尚待定量形态检验</p>
+<p><strong>问题、方法与结论</strong>：作者把2010—2011和2023—2024年的VERITAS数据合并，得到117.4小时有效曝光，在0.8—10 TeV以空间和能量三维前向似然拟合脉冲星风星云。椭圆高斯优于椭圆盘，AIC差为−15；高斯的1σ半轴为0.29°±0.03°、0.19°±0.03°，质心距脉冲星约1.2角分。光子指数为1.90±0.05，2 TeV归一化为(5.56±0.38)×10⁻¹³ TeV⁻¹ cm⁻² s⁻¹，所列误差仅为统计误差。五个能段的显著性图显示，最低能段向射电壳西北缺口延伸，高能图像较紧凑。</p>
+<p><strong>意义与贡献</strong>：新增曝光填补LAT与LHAASO之间的能谱和空间尺度，但“能量越高尺寸越小”在本文仍是图像提示，尚无本次尺寸—能量关系的统计检验。LHAASO此前已联合邻近波段报告2.5σ的能量依赖迹象，不能把本稿当作首次发现。</p>
+<p><strong>可借鉴之处</strong>：可借鉴的是把扩展模板与能谱共同折入有效面积、能散和PSF，避免固定积分孔径遗漏外层辐射。新结果在3 TeV高于旧结果约2.8倍，作者归因为模板纳入更多延展辐射；这不是源变亮的证据。原图共同色标有助于检查延展方位，真正的尺寸仍需逐能段结合响应拟合，才能检验粒子输运。</p>
+<p><strong>局限与关注点</strong>：反向激波从东南推移老电子、或低能粒子向低密度缺口逃逸，都可解释西北延展。各能段PSF由约0.127°变到0.075°，共同平滑后的显著性也依赖计数和背景，不能直接读成本征尺寸，更不能据此认定TeV晕或测出扩散系数。需等待逐能段响应建模、系统误差和输运模型比较。</p>
+<p><strong>图2</strong></p>
+<p><img alt="图2" src="../assets/figures/2026-12-31/2612.49019/S3.F2-1.png" /></p>
+<p>图注：CTA 1脉冲星风星云五个能段的VERITAS显著性图，采用0.25°相关半径。横轴为J2000赤经（时、分），纵轴为J2000赤纬（度、角分）；色标为共同的显著性σ，约−4至7。各面板能段依次为0.8—1.4、1.4—2.2、2.2—3.7、3.7—6.1及6.1—10.0 TeV。黑十字为PSR J0007+7303，白线为射电遗迹壳。图上PRELIMINARY表示初步结果。</p>
+<p><strong>怎么看这张图</strong>：最低能段向西北壳缺口伸展，高能端更集中于脉冲星附近。应先比较方向和位置，再记住显著性不是表面亮度：能段的计数、PSF和背景均变化；本文未给把视觉差异转成收缩显著性的本次定量拟合。 核心新迹象及其解释边界；原始完整五面板。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.49019v1/energy_dependent.png</p>
+<h3 id="5-impacts-of-the-eddington-ratio-distribution-on-high-energy-neutrino-and-gamma-ray-emission-from-coronae-of-active-galactic-nuclei">5. Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.49088</li>
+<li>作者：Yu-Jia Wei, Demma Al-Fadhel, Kohta Murase</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 10/10，final 9.05/10</li>
+<li>推荐理由：将已有日冕中微子模型的单一代表吸积率扩展为光度、红移相关的Eddington比分布，量化高能尾部及源间散布的系统误差；结果受人口外推、日冕半径和可调加速参数约束，属于有用的源族建模扩展。</li>
+</ul>
+<p><strong>中文题目</strong>：AGN日冕的Eddington比分布：高能中微子尾部对低吸积率源更敏感</p>
+<p><strong>问题、方法与结论</strong>：Eddington比是总辐射光度与黑洞Eddington光度之比，同一X射线光度的AGN可有不同黑洞质量与吸积状态。作者把星系质量函数、比吸积率分布及黑洞—宿主质量关系变换成X射线光度、Eddington比、红移的联合分布，再重归一到既有X射线光度函数；接入随机质子加速、强子反应及电磁级联的日冕模型。代表参数可大体覆盖数十TeV至PeV背景谱，低吸积率、较低光度源主要改变100 TeV以上尾部，并在中微子与X射线光度关系中引入散布。</p>
+<p><strong>意义与贡献</strong>：新意在用显式源族分布替代每个光度仅赋一个代表Eddington比，量化该人口假设带来的系统差异。前作已解释谱弯曲、低光度源的高能贡献及Eddington比导致的散布，也已有磁化分布模型延至PeV；本篇进一步细化条件预言，没有独立确认日冕主导背景。</p>
+<p><strong>可借鉴之处</strong>：可借鉴先建立与具体辐射机制分开的联合源族分布，再按各能段贡献加权，比较点源和弥散预期。模型约10 TeV贡献峰偏向Eddington比0.1–1、X光度10⁴³–10⁴⁴ erg s⁻¹和红移约1；更高能量转向附近低光度、低吸积率源，有助设计物理排序的AGN搜索。</p>
+<p><strong>局限与关注点</strong>：联合分布的低吸积率形状由近邻样本外推到高红移，质量关系校准允许0.7 dex偏差；X光度函数由构造强制再现，不能当独立验证。比较日冕半径处方时，作者重调质子注入使10 TeV强度相同；MeV电子功率也为改善背景符合而选，MeV强度仍约为观测背景的一半。两倍带是系统示意，非联合拟合置信区间。磁化与湍流效率退化、固定注入/磁化不随吸积率变等假设限制高能预测，10 PeV以上通常仍不足。</p>
+<p><strong>图11a</strong></p>
+<p><img alt="图11a" src="../assets/figures/2026-12-31/2612.49088/S4.F11.sf1-1.svg" /></p>
+<p>图注：模型A′的全天多信使背景与日冕半径处方。横轴为观测能量E（GeV），纵轴为E²Φ（GeV cm⁻² s⁻¹ sr⁻¹）。实线、虚线、点线分别采用随Eddington比变化的幂律半径、阶跃半径和固定半径Rcor/Rs=30；蓝色为全味中微子、黑色为总光子、红色为非热光子，淡红色去掉初级非热电子注入。灰曲线及其系统示意带为既有参考模型。彩色光子点来自Swift/BAT、SMM、Nagoya、COMPTEL、INTEGRAL与Fermi-LAT；误差条和向下箭头按原数据展示。蓝空心圆为IceCube MESE，黑菱形为Combined Fit。不同处方已分别重调质子注入，使10 TeV中微子强度相同，灰带不是本次参数后验置信区间。</p>
+<p><strong>怎么看这张图</strong>：比较10⁵ GeV以上蓝线的形状，而非把10⁴ GeV处相交视作独立验证。全Eddington分布即使保持固定半径也可比旧单代表值模型延长高能尾部；幂律/阶跃半径进一步改变形状，说明人口与微物理仍有退化，不能仅凭曲线覆盖数据确认日冕占比。 直接展示此篇联合分布与半径处方对高能尾部的条件增量，并公开说明人为匹配的归一化；保留图11两完整原面板。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.49088v1/diffuse_flux_model_A_coronal_size_scaling.svg</p>
+<p><strong>图11b</strong></p>
+<p><img alt="图11b" src="../assets/figures/2026-12-31/2612.49088/S4.F11.sf2-1.svg" /></p>
+<p>图注：模型C′的全天多信使背景与日冕半径处方。横轴为观测能量E（GeV），纵轴为E²Φ（GeV cm⁻² s⁻¹ sr⁻¹）。实线、虚线、点线分别采用随Eddington比变化的幂律半径、阶跃半径和固定半径Rcor/Rs=30；蓝色为全味中微子、黑色为总光子、红色为非热光子，淡红色去掉初级非热电子注入。灰曲线及其系统示意带为既有参考模型。彩色光子点来自Swift/BAT、SMM、Nagoya、COMPTEL、INTEGRAL与Fermi-LAT；误差条和向下箭头按原数据展示。灰空心方点为IceCube starting-track，黑菱形为Combined Fit。不同处方已分别重调质子注入，使10 TeV中微子强度相同，灰带不是本次参数后验置信区间。</p>
+<p><strong>怎么看这张图</strong>：比较10⁵ GeV以上蓝线的形状，而非把10⁴ GeV处相交视作独立验证。全Eddington分布即使保持固定半径也可比旧单代表值模型延长高能尾部；幂律/阶跃半径进一步改变形状，说明人口与微物理仍有退化，不能仅凭曲线覆盖数据确认日冕占比。 直接展示此篇联合分布与半径处方对高能尾部的条件增量，并公开说明人为匹配的归一化；保留图11两完整原面板。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.49088v1/diffuse_flux_model_C_coronal_size_scaling.svg</p>
+<h3 id="6-how-much-of-the-ultrahigh-energy-cosmic-ray-flux-can-come-from-nearby-active-galaxies">6. How much of the ultrahigh-energy cosmic-ray flux can come from nearby active galaxies?</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.49128</li>
+<li>作者：Iulia Moroz, Oleg Kalashev</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 8/10，relevance 9/10，final 9.05/10</li>
+<li>推荐理由：用能量—方向图神经网络对同Auger≥32EeV公开样本的六个近邻AGN逐一给出模型条件下的事件份额界限，明确背景谱和银河场对结果的影响。Cen A偏离各向同性约2.5—3σ；半人马区三个候选可响应同一过量，界限不能相加或解释成三个已识别源，筛选后覆盖率与河外磁场仍限制物理归属。</li>
+</ul>
+<p><strong>中文题目</strong>：近邻活动星系可贡献多少超高能宇宙线：共享过量下的条件份额界限</p>
+<p><strong>问题、方法与结论</strong>：作者重分析Auger公开的2635个重建能量≥32 EeV事件，逐一令10 Mpc内六个活动星系提供部分事件，其余来自各向同性背景。SimProp处理核素传播，CRPropa回溯两种银河磁场；图神经网络利用到达方向与能量，在模拟天空上校准统计量。经六目标校正，采用拟合背景谱时Cen A的各向同性偏离达到约3σ；固定真实能量、随机配各向同性方向后降为2.5—2.7σ。</p>
+<p><strong>意义与贡献</strong>：在所测银河场、注入组成和背景条件下，若Cen A单独产生各向异性，其单侧名义2σ下界始终高于样本的1%，五个湍流实现的上界中位数约8.4%或12.3%。NGC 4945和Circinus上界约7%—9%。这是同一历史事件集的物理模板再分析，不能据此宣布发现三个宇宙线源。</p>
+<p><strong>可借鉴之处</strong>：真正有用的是用模拟分布把分类器分数转成份额检验，并显式检查背景能谱和方向抽样。图4表明，任何一个半人马区候选单独贡献约5%，就能使另外两个输出也升高；三个候选的下界和上界是共享过量的替代解释，不能相加。</p>
+<p><strong>局限与关注点</strong>：界限忽略河外磁偏转，依赖注入核素与银河场；五个湍流实现的极差没有置信水平。显著性稳健性只检查背景，表4份额界限仍用拟合谱。二分法假定尾概率单次跨阈，筛选后覆盖率未校准，所报双尾也不是统一95%区间。M81连零份额也被上尾检验排斥，故无数值上界，不能读成零贡献或完全不受限。</p>
+<p><strong>图4</strong></p>
+<p><img alt="图4" src="../assets/figures/2026-12-31/2612.49128/pdf-F4.png" /></p>
+<p>图注：单个源能引起三个半人马区分类器的共同响应。横轴为注入的单源事件份额（%），纵轴为Cen A、NGC 4945和Circinus三个分数都达到或超过各自Auger实测值的模拟天空比例（%）。蓝实线圆点、橙虚线方点和绿点划线三角分别只注入NGC 4945、Cen A及Circinus；其余事件均来自背景W，采用KST24银河场。点和误差棒为S1/S2及湍流R4/R5的中位数和极差，横向略错开仅便于看图；极差不是置信区间。</p>
+<p><strong>怎么看这张图</strong>：看约5%这一列：三个不同的单源设定都能同时抬高三个输出，说明网络响应相关。纵轴不是三个源真实存在的概率，也不是实际源份额；需多源模拟才能推断如何分摊过量。 直接支撑论文最重要的源身份退化与界限不可相加边界。</p>
+<p>来源与置信度：Original PDF complete figure frame；source verified；https://arxiv.org/pdf/2612.49128</p>
+<h3 id="7-the-nearest-black-hole-in-interstellar-gas-of-measured-density">7. The nearest black hole in interstellar gas of measured density</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.47442</li>
+<li>作者：Yu Wang</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 8/10，relevance 8/10，final 8.70/10</li>
+<li>推荐理由：把已有Gaia BH27轨道、pc尺度尘埃反演供气与多区MHD/相对论内流连接，量化磁俘获、外流和电子加热对ngVLA射电预言的影响。参考27GHz通量5.2nJy低于100小时设计阈值约16倍；0.6%的视界流率是模拟结果，受AU尺度环境、旋转和内区映射限制，尚非吸积探测或效率实测。</li>
+</ul>
+<p><strong>中文题目</strong>：Gaia BH27 的星际吸积预言：尘埃反演约束供气，视界流率仍依赖模拟</p>
+<p><strong>问题、方法与结论</strong>：Gaia BH27是129 pc处已有轨道确证的黑洞—磁白矮星系统。本文把三维尘埃图的消光密度，经尘埃—气体转换，估为黑洞附近秒差距尺度的氢密度0.13 cm⁻³（95%范围0.03—0.23），结合轨道与系统径向速度得相对气速约42 km/s。14层多区磁流体模拟接到880个施瓦西半径，再映射至广义相对论内流；参考模型捕获约26%的Bondi–Hoyle–Lyttleton供气，外流进一步把视界流率降至0.6%（含中性气体与映射不确定性后0.1%—2.9%）。</p>
+<p><strong>意义与贡献</strong>：它把有位置、质量和环境线索的真实目标与跨尺度吸积预言连接。热流模型给27 GHz通量中位数5.2 nJy，低于ngVLA预期100小时5σ阈值85 nJy约16倍；100小时检出概率约0.8%。这是模型预言和未来灵敏度比较，没有探测到星际吸积，也没有观测测出0.6%的效率。</p>
+<p><strong>可借鉴之处</strong>：值得借鉴的是分开传播供气、磁俘获、内流损失和电子加热的不确定性。白矮星引入角动量，旋转热流与无旋流在同流率下的密度和射电亮度不同，不能直接把BH27当所有孤立黑洞的标准烛光。</p>
+<p><strong>局限与关注点</strong>：密度不是对约8 AU俘获区的直接测量；尘埃转换、低消光反演和未分辨结构仍可能增加系统误差。白矮星宽谱线使速度误差大，而供气近似随速度的负三次方变化；内区映射、旋转与加热处方也影响亮度。预期100小时可检出的17或72个近邻黑洞分别对应无旋/旋转模型、人口及已知位置假设，并非可立即开展的盲巡天源数。</p>
+<p><strong>图3</strong></p>
+<p><img alt="图3" src="../assets/figures/2026-12-31/2612.47442/S4.F3-1.svg" /></p>
+<p>图注：Gaia BH27的预言谱及望远镜灵敏度。下横轴为频率ν（Hz），上横轴为波长（μm，射电处标cm/mm），纵轴为νFν（erg s⁻¹ cm⁻²）。绿实线/深浅绿带为模拟内流模型的中位数和68%/95%范围；红实线为所有已捕获气体到达视界的反事实模型，暗红点线为完整BHL供气都到视界。灰线及点线分别为白矮星光球和其3%。空心黑三角为WISE/Legacy z的3σ超额上限，黑点线为ROSAT。黑/蓝横线为现役/规划设施通常10小时5σ点源阈值，蓝空心三角特指ngVLA100小时，FAST受混淆限制；X射线横线旁另标各自曝光。</p>
+<p><strong>怎么看这张图</strong>：先在射电区比较绿带与ngVLA蓝阈值，再看红线到绿线的亮度下降，辨认供气损失如何进入可检出性。红外绿谱峰仍被白矮星淹没；这些曲线不是观测SED点，未来阈值也不是已取得上限。带宽由作者传播的模型参数决定，未囊括全部AU尺度系统。 一图直接呈现预言、现有非探测及未来设施之间的差距。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.47442v1/fig3_spectrum.svg</p>
+<h3 id="8-the-high-energy-neutrino-halo-of-the-sun">8. The high-energy neutrino halo of the Sun</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.47981</li>
+<li>作者：Seong Chan Park</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 9/10，final 8.70/10</li>
+<li>推荐理由：把既有日冕强子中微子计算扩展到太阳风与核聚变中微子的上散射，明确外晕形态退化及极低亮度；地球穿透性的能流界依赖相互作用和能量平均条件，提供有用可行性约束，尚非可探测信号。</li>
+</ul>
+<p><strong>中文题目</strong>：太阳高能中微子晕：太阳风延展结构很暗，上散射分量更弱</p>
+<p><strong>问题、方法与结论</strong>：作者把太阳盘外的高能中微子分为宇宙线撞击日冕及太阳风气体、宇宙线把核聚变中微子上散射两类，用三种气体密度和薄靶产额积分计算谱与角分布。1 TeV时，日缘至5°的气体晕缪子味能流为(0.29–2.6)×10⁻¹⁴ GeV cm⁻² s⁻¹；太阳风占4–40%。在外晕，太阳风气体与聚变中微子靶密度均近似随日心距平方反比下降，外晕面亮度因此约随角距反比下降，单凭外晕形态难以区分。</p>
+<p><strong>意义与贡献</strong>：日冕强子中微子已有2017年计算，本篇增量是显式接入太阳风、比较密度模型，并量化核聚变中微子的上散射晕。标准模型全味上散射能流在1 TeV仅7×10⁻²⁸ GeV cm⁻² s⁻¹，远低于气体晕；这是一项背景和可行性计算，没有太阳中微子晕探测。</p>
+<p><strong>可借鉴之处</strong>：可借鉴把局地靶密度转为视线柱密度、再卷积宇宙线谱及产额的方法。外晕等角宽环带贡献近似相同，因此5°外仍可包含很多总通量，但更大积分区也带来背景。地球穿透性与两参考系能量转移的联系，可约束特定新相互作用的能量预算。</p>
+<p><strong>局限与关注点</strong>：文中4×10⁻¹⁹ GeV cm⁻² s⁻¹是1–10 TeV对数平均全味能流的条件性上限，无一般新物理统计置信度，不能当1 TeV点值上限。它要求Lorentz不变且耦合不随环境变、地球中能损可见，并依赖味再生和高能截面外推；e±产生的二级中微子主导该宽松界。气体计算假设直线宇宙线、固定核增强因子及近似味混合，未覆盖日周期/纬度结构；气体晕仍比现有盘模板灵敏度低约六至七个量级。</p>
+<p><strong>图2</strong></p>
+<p><img alt="图2" src="../assets/figures/2026-12-31/2612.47981/S2.F3.fig1-1.png" /></p>
+<p>图注：太阳周围5°内的中微子能流。横轴为中微子能量E（TeV），纵轴为E²Φ（GeV cm⁻² s⁻¹）。红实线是太阳大气盘谱，黑实/虚线将同一谱形按IceCube七年/十年盘上限在1 TeV归一化。绿带是日缘外三种日冕和太阳风气体模型的缪子味结果，绿点划线为Banik等日冕模型在振荡前的谱。蓝虚线为标准模型全味上散射谱；蓝实线是横轴E到10E十倍能区的对数平均全味能流条件上界。倒三角标记上限/上界；蓝色填充没有统计置信含义。</p>
+<p><strong>怎么看这张图</strong>：先比较绿带与红黑线的数量级：气体晕已远低于现有盘搜索，而蓝虚线还低十余个量级。蓝实线与其他曲线的能量口径不同，不能逐点当成对同一微分谱的统计排除曲线；它的条件和平均区间是结论的一部分。 一图展示气体背景、SM上散射与条件界，支持核心可行性判断且能揭示最易混淆的口径。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.47981v1/fig2.png</p>
+<h3 id="9-limits-on-detecting-hellings-downs-correlations-with-gamma-ray-pulsars">9. Limits on Detecting Hellings-Downs Correlations with Gamma-Ray Pulsars</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48569</li>
+<li>作者：Jianli Zhang, Yunlong Zhang, Ran Duan</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 9/10，final 8.70/10</li>
+<li>推荐理由：从逐光子信息量给出固定Fermi样本识别HD角关联的检出率上界，并用模拟区分幅度约束与空间关联发现；这一诊断比幅度上限小幅收紧更有价值，但受信号频谱、自转信息和固定样本条件限制。</li>
+</ul>
+<p><strong>中文题目</strong>：Fermi脉冲星能限幅度，却难辨空间关联：HD检出概率的条件上界</p>
+<p><strong>问题、方法与结论</strong>：作者用Fermi-LAT的24颗脉冲星、18.1年共103万光子，以逐光子周期相位似然搜索纳赫兹引力波背景，并把“约束共同谱幅度”与“识别Hellings–Downs角关联”分开。对固定12个谐波、已知其他计时延迟、应变A=3.1×10⁻¹⁵的模拟，二次统计量在5%假警率下仅有19.47%检出概率；从光子相位的Fisher信息推得任何同数据检验的检出概率不超过30.85%。现有相位没有显著角关联。</p>
+<p><strong>意义与贡献</strong>：上限接近射电PTA的幅度，不等于已具备验证其角关联的能力。本篇的实质增量是定量约束还能靠改进统计量获得多少检出率，而非首次逐光子相关搜索；既有2026年工作已实现该方法，Xia等也用高度重叠的17.6年LAT资料给出相近幅度界。</p>
+<p><strong>可借鉴之处</strong>：可借鉴在相同单源谱功率下比较相关背景与不相关红噪声，避免把拒绝零背景误作发现空间关联。最精确的两颗星参与的45对贡献弱信号信息约79%，提示应看星对共享频率的计时能力。射电自转拟合会吸收同一引力波的低频分量，联合分析应保留原射电数据。</p>
+<p><strong>局限与关注点</strong>：A&lt;3.53×10⁻¹⁵为在1 yr⁻¹定义、假定特征应变随频率按−2/3次方变化且log A均匀先验的95%后验可信界；改用A均匀先验变为6.87×10⁻¹⁵，固定幅度注入的覆盖仅32–33/64，不能称95%频率学排除。30.85%界也只适用于该样本、固定轮廓/权重和12谐波实验；放宽到更长周期会改变界，并依赖自转先验。它不约束保留射电测量的联合搜索，也非所有未来伽马PTA的普适极限。</p>
+<p><strong>图1</strong></p>
+<p><img alt="图1" src="../assets/figures/2026-12-31/2612.48569/S0.F1-1.svg" /></p>
+<p>图注：固定24星、12个谐波、A=3.1×10⁻¹⁵且其他计时延迟已知时，识别Hellings–Downs（HD）关联的能力。左图横轴为无量纲二次统计量R，纵轴为概率密度；蓝线为HD模拟，灰虚线为相同功率但星间不相关的红噪声，阈值R=0.6093对应名义5%假警率，右侧蓝尾含20000次HD实现中的3894次。右图横轴为假警概率（%），纵轴为检出概率（%）；蓝实线为二次检验，橙虚线为所有同光子相位检验的信息上界，灰点线为随机判决。5%处蓝点19.47%、橙框30.85%；蓝误差条为含阈值不确定性的95%蒙特卡洛区间。</p>
+<p><strong>怎么看这张图</strong>：左图两分布大量重叠，使拒绝“不相关但同功率”很困难；右图橙线只是最优检验也不能超过的界，不表示某方法已经达到。这里的概率针对固定模拟实验，不能替代实际数据的发现显著性，也不能与95%应变后验界混为一谈。 核心新意在空间关联检出功率及其信息上界，此原图比单独比较幅度界更直接。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48569v1/fig1.svg</p>
+<h3 id="10-ground-level-signatures-of-gamma-and-proton-induced-extensive-air-showers-in-the-pev-range">10. Ground-Level Signatures of Gamma- and Proton-Induced Extensive Air Showers in the PeV Range</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48705</li>
+<li>作者：Luis Recabarren Vergara, Michele Doro, Cornelia Arcaro, Tommaso Dorigo, Tommaso Guercio, Riccardo Lui, Marinella Visentini</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 9/10，final 8.70/10</li>
+<li>推荐理由：在2023年SWGO簇射模拟基础上增加固定能量/角度的系统基准、高统计稀有μ子尾和条件方差诊断，揭示伽马μ子过离散会影响仅按平均值估计的误判。给出的μ子/电磁比拒斥可指导阵列模拟，但依赖真能已知、完美μ标记和随机5%粒子采样，未经过实际探测器响应；不把通用μ子判别原理或有限统计下限计为新突破。</li>
+</ul>
+<p><strong>中文题目</strong>：PeV簇射的μ子尾部与判别极限：SWGO型高海拔模拟基准</p>
+<p><strong>问题、方法与结论</strong>：作者在4770米海拔，以CORSIKA/QGSJetII-04等模型模拟70、700 TeV及7 PeV的伽马和质子簇射，比较地面粒子分布、μ子数及μ子/电磁粒子比。延伸2023年初步工作后，本次用约10万事例/配置研究稀有尾部和判别：15°天顶角、真能已知且μ子识别完美时，90%伽马效率下，完整地面粒子的μ子/电磁比给出质子拒斥不低于约5万；独立保留5%粒子后，70 TeV约6700，7 PeV仍为不低于约5万。</p>
+<p><strong>意义与贡献</strong>：μ子贫乏用于识别伽马早已是地面阵列常规方法，本文贡献是系统基准、稀有尾部及对早先横向形状说法的澄清。7 PeV伽马簇射平均仅0.41个大于1 TeV的μ子，却有约22%的事例含此类μ子，低于同均值泊松预期34%；μ子聚集于少数事例，使仅凭平均μ子数预测误判率偏乐观。</p>
+<p><strong>可借鉴之处</strong>：可借鉴的是把判别平均值与尾部涨落分开验证。作者用Fano因子量化过离散，并按首次相互作用高度分组：该高度解释约42%的7 PeV质子非泊松方差，对伽马不到0.3%。后者符合沿电磁级联中稀有光核相互作用产生μ子簇的图像，但这一统计关系本身不唯一识别产生机制。</p>
+<p><strong>局限与关注点</strong>：结果是单一强子模型的生成器层上限，没有真实水箱响应、μ子误标、重建能量迁移或阵列布局；5%随机保留也不能代表某个已建阵列。拒斥大于1万处少于十个质子幸存，是有限模拟量给出的下限，不能宣称已精确测得十万拒斥；5%结果还只用一次抽样实现。论文12月19日已正式发表于Universe，本次arXiv不是另一项独立研究。</p>
+<p><strong>图14</strong></p>
+<p><img alt="图14" src="../assets/figures/2026-12-31/2612.48705/S4.F14-1.png" /></p>
+<p>图注：15°天顶角、固定真能量下的生成器层伽马/质子判别。横轴为伽马保留效率εγ（0—1），纵轴为质子拒斥因子Rp=1/εp（无量纲，对数刻度）。蓝、橙、红分别为70 TeV、700 TeV、7 PeV；实线为1000米内μ子/电磁粒子数比，点线为仅用μ子数；圆点标示90%伽马效率。水平灰虚线为LCm文献约1万的参考值。灰色区域Rp&gt;1万只有少于十个模拟质子幸存，实线高度在该区应视为有限统计下限；图未给误差棒。本图是完整粒子足迹，不是5%采样。</p>
+<p><strong>怎么看这张图</strong>：先在εγ=0.9处比较实线与点线，可见按电磁大小归一化比单用μ子数更强。但顶部平台来自模拟统计耗尽，不能读成精确测量到十万拒斥；LCm参考线也不构成统一响应条件下的受控对比。真实阵列的μ标记误差与能量迁移会降低此理想表现。 核心性能与统计上限同图呈现，适合解释生成器结果到仪器性能的边界。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48705v1/Figures/task1_roc.png</p>
+<h3 id="11-soft-x-ray-spectra-of-the-supernova-remnant-cassiopeia-a-with-the-micro-x-sounding-rocket">11. Soft X-ray Spectra of the Supernova Remnant Cassiopeia A with the Micro-X Sounding Rocket</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.49112</li>
+<li>作者：Micro-X Collaboration, Joshua Fuhrman, Joseph S. Adams, Robert Baker, Simon R. Bandler, Noëmie Bastidon, Daniel Castro, Meredith E. Danowski</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 8/10，relevance 8/10，final 8.70/10</li>
+<li>推荐理由：公布首次TES空间天体观测的飞行响应、软X射线光谱及丢帧处理，具有明确仪器验证价值；仙后座A的丰度和连续谱解释仍受整体空间混合、增益及窄能段退化限制。</li>
+</ul>
+<p><strong>中文题目</strong>：Micro-X首次TES空间天体观测：仙后座A软X射线谱与飞行响应检验</p>
+<p><strong>问题、方法与结论</strong>：本文公布Micro-X在2022年8月21日探空火箭飞行中取得的仙后座A数据：328.4秒窗口内记录17,899个科学能段事件，折合有效曝光237.5秒。128像素超导转变边缘传感器（TES）与SQUID时分复用读出，在0.7—2.5 keV提供最高约11.9 eV的合并半高全宽；8.4 eV仅对应按天体计数加权的定标线响应。作者同时给出丢帧和堆积脉冲处理、响应矩阵、整遗迹等离子体拟合及阵列符合事件分析。</p>
+<p><strong>意义与贡献</strong>：这是TES及其复用读出在空间取得天体数据的关键实证，不是微量热计首次入太空，也不是2026年的新飞行。2018年已验证TES在轨工作，但指向故障未观测到目标。新数据补充XRISM目前受关闭闸阀限制的2 keV以下谱段，展示从飞行温控、增益到天体解释的完整误差链。</p>
+<p><strong>可借鉴之处</strong>：拟合用逆向激波抛射物、额外富铁非平衡等离子体与固定指数3.1的幂律连续谱，得到主成分温度约1.92 keV；Mg/Si与S/Si质量比分别约0.158和0.76，在包含非热成分的连续谱模型测试中变化不超过约6%，Ne/Si则有约20%的模型依赖。氧没有独立测出。模型需要超出单一热等离子体的连续谱，但窄能段不能判定它究竟是更热等离子体还是同步辐射，电荷交换也未获得确证。</p>
+<p><strong>局限与关注点</strong>：对空间高能仪器，可复用的是在缺失采样时用噪声协方差子矩阵拟合脉冲，以及将逐像素增益误差折进合并响应。约1900 km/s的线宽混合了整源膨胀与空间平均，不能直接读成湍流速度；2.4角分点扩散也无法像Resolve小区域那样分开成分。未来与硬X射线和同孔径CCD谱联合拟合，才能约束富铁温度、连续谱分解及软能段定标。</p>
+<p><strong>图15</strong></p>
+<p><img alt="图15" src="../assets/figures/2026-12-31/2612.49112/S4.F15-1.png" /></p>
+<p>图注：Micro-X仙后座A的0.7—2.5 keV整源谱拟合。横轴为能量（keV），上图纵轴为计数率密度（s⁻¹ keV⁻¹），黑点为数据；红线为总谱，蓝线为反向激波加热抛射物的主bvpshock成分，绿线为富铁成分，青线为幂律。下图显示（数据−模型）除以误差的残差。</p>
+<p><strong>怎么看这张图</strong>：Si、Mg及Fe-L线群被能量响应和整源速度共同展宽。不同颜色是模型分解，并非直接独立测量；窄能段内更热热谱与幂律可近似互换，因此红线贴合并不证明连续谱已判定为非热。 支撑核心方法或适用边界的完整论文原图。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.49112v1/sections/Cas-A_Observation/figures/Model_Full_Large.png</p>
+<h3 id="12-the-long-term-impact-of-large-amplitude-initial-magnetic-fields-in-binary-neutron-star-mergers">12. The long-term impact of large-amplitude initial magnetic fields in binary neutron star mergers</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.47263</li>
+<li>作者：T. Celora, C. Palenzuela, D. Viganò, R. Aguilera-Miret, A. Guseva</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 8/10，final 8.35/10</li>
+<li>推荐理由：在既有小尺度强场替代方案上，用Kazantsev谱、200毫秒演化及谱能量转移量化初磁场选择的持续影响；幅度和植场时刻也不同，且无中微子输运、磁化仍低，结果约束模拟捷径而非测定真实喷流延迟。</li>
+</ul>
+<p><strong>中文题目</strong>：强初始磁场留下百毫秒记忆：并合模拟的种子谱会改变极区演化</p>
+<p><strong>问题、方法与结论</strong>：为节省解析并合初期湍流放大的成本，模拟常直接植入很强的大尺度极向磁场。作者为总质量2.525太阳质量、等质量DD2双中子星构造小尺度Kazantsev型磁谱，并按既有大涡模拟校准；与传统强极向场在相同120米网格和理想广义相对论磁流体框架下比较。小尺度谱组直到约150毫秒才达到极向组约50毫秒已有的磁压占优极区、相近Poynting光度和约10千米磁场尺度，早期光度约低一量级。</p>
+<p><strong>意义与贡献</strong>：2024年前作已提出强小尺度初场比纯极向场更接近湍流结果，并发现喷流条件延迟；本篇增加Kazantsev谱处方、延长强场组至200毫秒，并用极向/环向谱能量转移说明差异可持续百毫秒。它支持检验强种子捷径的系统误差，没有确定真实并合的喷流发射时刻。</p>
+<p><strong>可借鉴之处</strong>：可借鉴从矢势生成近似无散磁场、按磁能谱而非总磁能校准初态，再同时检查谱尺度、极区磁压与能流。非线性感应项的谱转移比只看总磁能更能区分两组；但该诊断忽略部分几何项，不是完整协变磁能守恒账本。</p>
+<p><strong>局限与关注点</strong>：比较同时改变磁场最大值（5×10¹⁶与10¹⁶ G）和植入时刻（接触前/后1毫秒），不能把约100毫秒差异全归于纯拓扑。既有大涡参照还用不同质量和状态方程，仅宜定性比较。新模拟没有中微子输运，附录显示磁压虽超过气压，磁化σ仍小，未证明已形成高Lorentz因子喷流。60米网格检验只覆盖低幅组前25毫秒，未验证200毫秒演化的收敛。</p>
+<p><strong>图3</strong></p>
+<p><img alt="图3" src="../assets/figures/2026-12-31/2612.47263/S4.F3-1.png" /></p>
+<p>图注：并合后轴向各向同性等效Poynting光度。两面板分别在距中心垂直高度|z|=150与280千米处，对上下双锥横截面计算电磁能流并除以双锥立体角份额。横轴为并合后的时间（毫秒），纵轴为Liso（erg s⁻¹）。圆点实线为Kazantsev组，方点虚线为强极向场组；色标为双锥半开角θ₀（10°、20°、30°）。曲线没有统计误差条。</p>
+<p><strong>怎么看这张图</strong>：相同颜色比较线型：前100毫秒Kazantsev组能流约低一量级，约150毫秒后才接近极向组的平台。两高度趋势相近，说明该诊断的延迟并非只在某个截面出现。Poynting光度是电磁能流，不是观测伽马光度，亦不证明流体已达到相对论喷流所需高磁化。幅度和植场时刻同时变化，曲线差异不能独占归因于拓扑。 用一个完整原图展示延迟与幅度，并能直接限定喷流解读；保留双高度、角度色标、线型和单位。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.47263v1/Isopoynting_vs_t.png</p>
+<h3 id="13-a-candidate-milli-parsec-scale-supermassive-black-hole-binary-revealed-by-optical-periodic-variability-with-a-phase-flip">13. A candidate milli-parsec-scale supermassive black hole binary revealed by optical periodic variability with a phase flip</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48068</li>
+<li>作者：Yang Huang, Di Luo, Yangwei Zhang, Junqiang Ge, Yuguang Chen, Youjun Lu, Shaoming Hu, Jifeng Liu</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 8/10，final 8.35/10</li>
+<li>推荐理由：长基线光变给出约299天周期及后段近半周期相位变化，适合作为近距离超大质量黑洞双星候选跟踪；计入周期搜索后显著性约3σ，轨道尺度与三黑洞解释依赖噪声、质量及光变机制假设。</li>
+</ul>
+<p><strong>中文题目</strong>：J0933+2114的约299天调制与半周期相位变化：毫秒差距黑洞双星候选</p>
+<p><strong>问题、方法与结论</strong>：作者拼合2005—2025年CSS、Gaia和ZTF测光，在J0933+2114东北活动核中找到约299.05天的观测周期，覆盖约24个周期，并在后段识别近半周期的相位变化。去趋势后，用随机游走噪声加周期模型比较，允许相位翻转比不翻转的模型更合适。作者提出：两个迷你吸积盘的多普勒调制相反，当主导亮度从一方转到另一方，总光变便发生约半周期翻转。</p>
+<p><strong>意义与贡献</strong>：有价值的是将长基线周期和相位变化作为同一个候选的可检验线索，而非把任何周期直接等同于双黑洞。多普勒解释已有前作；本次新增的是该目标的时序行为。按作者两分量阻尼随机游走模拟，计入周期搜索后约为3σ，图中的约4σ是局部标尺；这仍依赖所选红噪声模型，未确证双星。</p>
+<p><strong>可借鉴之处</strong>：将299天观测周期按红移0.172换为约255天源静止系周期，并解释为圆轨道周期，再结合单历元宽线给出的总质量约10⁸·¹⁹太阳质量，开普勒关系得到约2.05毫秒差距的间距。质量自身有约0.49 dex不确定性，质量比、倾角和亮度交换也退化，因此该尺度是条件推断，不是成像或动力学测量。原已知约12 kpc外另有西南活动核；只有内双星成立时才构成三黑洞系统。</p>
+<p><strong>局限与关注点</strong>：后续最关键的是让新测光预报周期、相位和颜色的联合变化，并用更多AGN噪声模型检验。CSS把两核及宿主混合，Gaia/ZTF的分辨率与定标不同；图上的经验平移不等于物理交叉定标。相位变化可能历时约两年，不能说已看见瞬时轨道翻转。论文没有测到轨道衰减或引力波，第三黑洞弹射的回溯也高度依赖未测三维运动，均应保留为模型解释。</p>
+<p><strong>图2</strong></p>
+<p><img alt="图2" src="../assets/figures/2026-12-31/2612.48068/S2.F2-1.svg" /></p>
+<p>图注：J0933+2114的长基线光变及周期分析。a图横轴为约化MJD并标年份，纵轴为星等；Gaia和ZTF部分曲线作经验星等平移便于比较。b—e图为各时期按约299天折叠的光变；f图横轴为周期（天），纵轴为GLS功率，彩色虚线是阻尼随机游走模拟中随周期变化的局部显著性阈值曲线。</p>
+<p><strong>怎么看这张图</strong>：后期ZTF的相位与早期近乎相反，支持研究相位变化；经验平移不消除不同仪器的混光和定标差别。图中局部约4σ不能直接当成全局检出：计入周期范围搜索，作者得到约3σ，且仍以特定红噪声模型为条件。 支撑核心方法或适用边界的完整论文原图。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48068v1/Fig2.svg</p>
+<h3 id="14-kadanes-algorithm-for-fast-boxcar-pulse-detection">14. Kadane's algorithm for fast boxcar pulse detection</h3>
+<ul>
+<li>来源：arXiv / astro-ph.HE</li>
+<li>链接：https://arxiv.org/abs/2612.48271</li>
+<li>作者：Dotan Gazith, Pravir Kumar, Eran Assaf, Barak Zackay</li>
+<li>公告 / 来源日期：2026-12-31</li>
+<li>阅读层级：相关简报</li>
+<li>评分：novelty 7/10，importance 7/10，relevance 8/10，final 8.35/10</li>
+<li>推荐理由：把有偏置的Kadane扫描用作矩形脉冲寻源的低成本候选器，经原始信噪比再评分和双偏置标定，在同一CPU框架中给出有用的速度—宽度灵敏度折中。新意在标定与工程应用，非首个线性子段算法或首发现降采样损失；全注入恢复只适用于指定白噪声/信噪比条件，未证实匹配全局虚警率或生产GPU流水线的普适改进。</li>
+</ul>
+<p><strong>中文题目</strong>：偏置Kadane搜索FRB脉冲：用少量线性扫描替代宽度模板组</p>
+<p><strong>问题、方法与结论</strong>：在去色散后的时间序列中找未知宽度脉冲，通常需扫描许多矩形模板。作者先逐样本减去偏置，使Kadane最大子段和算法线性惩罚长窗口，再把返回区间按原始信噪比重新评分。一个全分辨率扫描加一个四倍降采样扫描，经标定覆盖1—128采样点宽度；在指定白噪声矩形脉冲试验中，两遍组合恢复全部32768次测试注入。同一AMD EPYC单核、同一SIMD重实现下，每样本0.14纳秒，较Heimdall式二幂宽度组的0.53纳秒快约3.7倍。</p>
+<p><strong>意义与贡献</strong>：宽度网格和降采样造成的漏检早在2015年及2020年研究中已被量化，最大子段和也不是新算法。本次增量是偏置候选再评分、双偏置最差宽度标定及同框架的速度—灵敏度对照，为大量时间序列提供一种实用替代；它不是严格求最大信噪比的Kadane算法。</p>
+<p><strong>可借鉴之处</strong>：值得借鉴的是在同一噪声上成对比较不同搜索，并同时报告最差宽度表现。偏置必须随操作阈值重新标定；附录在阈值8附近重新标定后，双全分辨率版本保留约97%的最差宽度90%检出灵敏度，较快的四倍降采样组合约93%，比“全部恢复”更能揭示速度代价。</p>
+<p><strong>局限与关注点</strong>：主试验把实现信噪比钉在10、阈值设8，并剔除密集搜索超过10.2的有利噪声，不能当作真实FRB完备度。论文没有匹配各算法的全局虚警率；再评分的单侧保证仅针对不限制宽度的密集搜索。没有红噪声、射频干扰、非矩形脉冲和GPU测试，每块只返回一个最强区间，强事件还可遮蔽弱事件。3.7倍是搜索内核比较，不是生产流水线端到端加速。</p>
+<p><strong>图G1</strong></p>
+<p><img alt="图G1" src="../assets/figures/2026-12-31/2612.48271/A6.F5-1.svg" /></p>
+<p>图注：同一AMD EPYC 9654单核SIMD框架中的成本—灵敏度比较。两面板横轴均为每时间序列采样点耗时（纳秒，对数刻度）。左纵轴是在注入实现信噪比10下，最差宽度的平均信噪比保留比例Rmin(10)；右面板左纵轴Q90是各宽度的η90,dense/η90,m之最小值（不超过1），其中η90是达到90%检出率所需注入信噪比，右纵轴Q90的3/2次方只是欧氏体积示意。右图阈值固定8、带95%成对bootstrap区间；开菱形为按信噪比10标定的双遍Kadane，实菱形为在信噪比8附近重新标定者，向上箭头显示同方法重新标定的收益。红圆为全偏移boxcar组，橙方为降采样组，空心蓝星为仅在白噪声下有此速度的无损gate。所有宽度范围、单遍/双遍标签均按原图保留。</p>
+<p><strong>怎么看这张图</strong>：右图比“注入全恢复”更有判别力：阈值附近重新标定后，双全分辨率扫描约保留97%的最差宽度灵敏度，四倍降采样组合约93%，显示速度与阈值损失仍需权衡。这里没有匹配全局虚警率，体积轴也不是实测FRB巡天体积；gate速度不能外推到高干扰触发占用。原生GPU流水线的速度排序可能不同。 同时展示阈值依赖、与更多既有方案的比较及同框架速度，避免仅用饱和恢复率论证普适优势。</p>
+<p>来源与置信度：arXiv HTML；source verified；https://arxiv.org/html/2612.48271v1/fig_walle_comparators.svg</p>
+<h2 id="_12">说明</h2>
+<p>评分由 LLM 给出初评，再由本地阈值策略过滤；IACT、TeV 伽马射线和高能中微子天文学按重点方向处理。</p>
+    </main>
+  </div>
+</body>
+</html>
